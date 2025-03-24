@@ -1,0 +1,7 @@
+# godot
+*.godot/
+*.import/
+*.vulkan.cache
+*.md5
+*.ctex
+.editor/
