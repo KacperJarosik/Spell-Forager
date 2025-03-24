@@ -4,4 +4,10 @@
 *.vulkan.cache
 *.md5
 *.ctex
+
+# editor
 .editor/
+.editor_settings-*
+
+# other 
+.vscode/
