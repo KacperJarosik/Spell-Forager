@@ -1,13 +1,13 @@
 # godot
-*.godot/
-*.import/
-*.vulkan.cache
-*.md5
-*.ctex
+# *.godot/
+# *.import/
+# *.vulkan.cache
+# *.md5
+# *.ctex
 
 # editor
-.editor/
-.editor_settings-*
+# .editor/
+# .editor_settings-*
 
 # other 
-.vscode/
+# .vscode/
