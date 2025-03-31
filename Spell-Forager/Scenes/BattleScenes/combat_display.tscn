@@ -1,0 +1,164 @@
+[gd_scene load_steps=10 format=3 uid="uid://smvlyjyosdym"]
+
+[ext_resource type="Script" uid="uid://c7ani0f7n27rw" path="res://Scripts/BattleScripts/battle_tile_handler.gd" id="2_8i1xp"]
+[ext_resource type="Texture2D" uid="uid://cjym1md65lwit" path="res://Sprites/CombatBackground.png" id="3_tfdhb"]
+[ext_resource type="PackedScene" uid="uid://bv4l0552nahg3" path="res://Scenes/BattleScenes/tile.tscn" id="3_wcdpk"]
+[ext_resource type="Script" uid="uid://b38avu80h5706" path="res://Scenes/BattleScenes/player_handler.gd" id="4_wcdpk"]
+[ext_resource type="Script" uid="uid://2sbde83ekwl6" path="res://Scenes/BattleScenes/card_hand_area.gd" id="6_dh2oh"]
+
+[sub_resource type="GDScript" id="GDScript_a68vr"]
+script/source = "extends Node2D
+
+
+	
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5b8vq"]
+size = Vector2(1920, 864)
+
+[sub_resource type="Curve" id="Curve_tfdhb"]
+_data = [Vector2(0.111702, 0.213483), 0.0, 0.0, 0, 0, Vector2(0.505319, 0.52809), 0.0, 0.0, 0, 0, Vector2(0.888298, 0.224719), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Curve" id="Curve_a68vr"]
+
+[node name="CombatDisplay" type="Node2D"]
+script = SubResource("GDScript_a68vr")
+
+[node name="CombatBackground" type="Sprite2D" parent="."]
+show_behind_parent = true
+position = Vector2(960, 540)
+scale = Vector2(5.05263, 6)
+texture = ExtResource("3_tfdhb")
+
+[node name="BattleTileHandler" type="Node2D" parent="."]
+script = ExtResource("2_8i1xp")
+
+[node name="f_x0_y0" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(710, 390)
+
+[node name="f_x1_y0" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(810, 390)
+
+[node name="f_x2_y0" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(910, 390)
+
+[node name="f_x0_y1" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(710, 490)
+
+[node name="f_x1_y1" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(810, 490)
+
+[node name="f_x2_y1" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(910, 490)
+
+[node name="f_x0_y2" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(710, 590)
+
+[node name="f_x1_y2" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(810, 590)
+
+[node name="f_x2_y2" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(910, 590)
+
+[node name="e_x0_y0" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(1010, 390)
+
+[node name="e_x1_y0" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(1110, 390)
+
+[node name="e_x2_y0" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(1210, 390)
+
+[node name="e_x0_y1" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(1010, 490)
+
+[node name="e_x1_y1" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(1110, 490)
+
+[node name="e_x2_y1" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(1210, 490)
+
+[node name="e_x0_y2" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(1010, 590)
+
+[node name="e_x1_y2" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(1110, 590)
+
+[node name="e_x2_y2" parent="BattleTileHandler" instance=ExtResource("3_wcdpk")]
+position = Vector2(1210, 590)
+
+[node name="CombatHandler" type="Node2D" parent="."]
+
+[node name="PlayerHandler" type="Node2D" parent="."]
+script = ExtResource("4_wcdpk")
+
+[node name="CardDropArea" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CardDropAreaShape" type="CollisionShape2D" parent="CardDropArea"]
+position = Vector2(960, 432)
+shape = SubResource("RectangleShape2D_5b8vq")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="DrawCardButton" type="Button" parent="UI"]
+offset_left = 5.0
+offset_top = 4.0
+offset_right = 55.0
+offset_bottom = 35.0
+text = "Draw"
+
+[node name="DiscardCardButton" type="Button" parent="UI"]
+offset_left = 65.0
+offset_top = 4.0
+offset_right = 132.0
+offset_bottom = 35.0
+text = "Discard
+"
+
+[node name="ResetHandButton" type="Button" parent="UI"]
+offset_left = 142.0
+offset_top = 4.0
+offset_right = 193.0
+offset_bottom = 35.0
+text = "Reset"
+
+[node name="CardHandArea" type="Container" parent="UI"]
+custom_minimum_size = Vector2(1280, 216)
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -640.0
+offset_top = -216.0
+offset_right = 640.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("6_dh2oh")
+hand_y_curve = SubResource("Curve_tfdhb")
+hand_rotation_curve = SubResource("Curve_a68vr")
+y_min = 25
+y_max = -25
+
+[node name="AddCardAToPileButton" type="Button" parent="UI"]
+offset_left = 200.0
+offset_top = 4.0
+offset_right = 322.0
+offset_bottom = 35.0
+text = "AddCardAToPile"
+
+[node name="AddCardBToPileButton" type="Button" parent="UI"]
+offset_left = 340.0
+offset_top = 5.0
+offset_right = 473.0
+offset_bottom = 36.0
+text = "AddCardBToPile"
+
+[connection signal="pressed" from="UI/DrawCardButton" to="PlayerHandler" method="_on_draw_card_button_pressed"]
+[connection signal="pressed" from="UI/DiscardCardButton" to="PlayerHandler" method="_on_discard_card_button_pressed"]
+[connection signal="pressed" from="UI/ResetHandButton" to="PlayerHandler" method="_on_reset_hand_button_pressed"]
+[connection signal="card_hand_size_changed" from="UI/CardHandArea" to="UI/CardHandArea" method="_on_card_hand_size_changed"]
+[connection signal="pressed" from="UI/AddCardAToPileButton" to="PlayerHandler" method="_on_add_card_a_to_pile_button_pressed"]
+[connection signal="pressed" from="UI/AddCardBToPileButton" to="PlayerHandler" method="_on_add_card_b_to_pile_button_pressed"]

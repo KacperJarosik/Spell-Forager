@@ -1,0 +1,7 @@
+res://Scenes/BattleScenes/combat_display.tscn
+res://Scenes/hand_rotation_curve.tres
+res://card_data.gd
+res://Scenes/BattleScenes/player_handler.gd
+res://Scenes/card.gd
+res://card_pile_data.gd
+res://Scenes/BattleScenes/card_hand_area.gd

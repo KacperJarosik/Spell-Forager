@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bkn8uglpc7it"]
+
+[ext_resource type="Texture2D" uid="uid://dhnj7tbcc1mqi" path="res://Sprites/BattleSprites/EntitySprites/ObjectSprites/RockSprite.png" id="1_vmrb8"]
+
+[node name="Object" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_vmrb8")
