@@ -1,7 +1,9 @@
-Container
-Node2D
 Button
+Node2D
+CanvasLayer
 Sprite2D
+Label
+Container
 CollisionShape2D
 Area2D
 HBoxContainer

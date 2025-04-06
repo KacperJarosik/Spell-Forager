@@ -1,74 +1,131 @@
 extends Node
 
-const PLAYER_SCENE="res://Scenes/BattleScenes/EntityScenes/Player.tscn"
-var PLAYER_SPAWN_COORDINATES = Vector2i(1,1)
+enum SIDE { player, opponent }
+enum REGION { forrest }
+enum DIFFICULTY { easy, normal, hard }
+enum OPPONENT_NAME { green_slime, blue_slime }
+enum FEATURE_NAME { rock }
 
-# Types of entities
 const ENTITIES = {
-	"object":OBJECTS,
-	"enemies":ENEMIES
+	"player"    : PLAYER,
+	"opponents" : OPPONENTS_BY_REGION,
+	"featurets" : FEATURES_BY_REGION
 }
 
-# All objects
-const OBJECTS = {
-	"null":"res://Scenes/BattleScenes/EntityScenes/ObjectScenes/rock.tscn",
-	"rock":"res://Scenes/BattleScenes/EntityScenes/ObjectScenes/rock.tscn"
-}
-
-# All enemies by regions
-const ENEMIES = {
-	"forrestEnemies":FORREST_ENEMIES
-	#Add more enemy regions
-}
-
-# Forrest enemies by difficulty
-const FORREST_ENEMIES={	
-	"novice":FORREST_ENEMIES_NOVICE,
-	"trained":FORREST_ENEMIES_TRAINED,
-	"veteran":FORREST_ENEMIES_VETERAN,
-	"champion":FORREST_ENEMIES_CHAMPION
-}
-
-# Scenes for forrest enemies
-const FORREST_ENEMIES_NOVICE = {
-	"greenSlime":"res://Scenes/BattleScenes/EntityScenes/EnemyScenes/greenSlime.tscn",
-}
-
-const FORREST_ENEMIES_TRAINED = {
-	"blueSlime":"res://Scenes/BattleScenes/EntityScenes/EnemyScenes/blueSlime.tscn"
-}
-
-const FORREST_ENEMIES_VETERAN = {
+const PLAYER = {
+	'scene' : "res://Scenes/Entity/Player/player.tscn",
 	
+	'spawn' : ActionData.AREA_PATTERNS[1]
 }
 
-const FORREST_ENEMIES_CHAMPION = {
-	
+
+const OPPONENTS_BY_REGION = {
+	REGION.forrest: FORREST_ENEMIES_BY_DIFFICULTY
 }
 
-# Available positions for enemy spawning (rangers should spawn further etc.)
-const ENTITY_SPAWN_POSSITIONS = {
-	"greenSlime":[
-		[1,1,0],
-		[1,1,0],
-		[1,1,0]],
-	"blueSlime":[
-		[1,0,0],
-		[1,0,0],
-		[1,0,0]]
+const FEATURES_BY_REGION = {
+	REGION.forrest: FORREST_FEATURES_BY_DIFFICULTY
 }
 
-# A
-const ENEMY_ATTRIBUTES = {
-	"greenSlime":{
-		BattleGlobals.BattleDifficulty.Novice:  {"health":10,"resistances":{"bleed" : 10,"poison" : 60,"move" : 20}},
-		BattleGlobals.BattleDifficulty.Trained: {"health":12,"resistances":{"bleed" : 20,"poison" : 70,"move" : 20}},
-		BattleGlobals.BattleDifficulty.Veteran: {"health":14,"resistances":{"bleed" : 30,"poison" : 80,"move" : 30}},
-		BattleGlobals.BattleDifficulty.Champion:{"health":16,"resistances":{"bleed" : 40,"poison" : 80,"move" : 30}}},
+# forrest enemies by difficulty
+const FORREST_ENEMIES_BY_DIFFICULTY = {	
+	DIFFICULTY.easy   : FORREST_ENEMIES_EASY_BY_NAME,
+	DIFFICULTY.normal : FORREST_ENEMIES_NORMAL_BY_NAME,
+	DIFFICULTY.hard   : FORREST_ENEMIES_HARD_BY_NAME,
+}
+
+const FORREST_FEATURES_BY_DIFFICULTY = {
+	DIFFICULTY.easy   : FORREST_FEATURES_EASY,
+	DIFFICULTY.normal : FORREST_FEATURES_NORMAL,
+	DIFFICULTY.hard   : FORREST_FEATURES_HARD,
+}
+
+const FORREST_ENEMIES_EASY_BY_NAME = {
+	OPPONENT_NAME.green_slime : {
+		'scene'  : "res://Scenes/Entity/Opponent/green_slime.tscn",
+			
+		'spawn' : ActionData.AREA_PATTERNS[1],
 		
-	"blueSlime":{
-		BattleGlobals.BattleDifficulty.Novice:  {"health":12,"resistances":{"bleed" : 20,"poison" : 70,"move" : 20}},
-		BattleGlobals.BattleDifficulty.Trained: {"health":14,"resistances":{"bleed" : 30,"poison" : 80,"move" : 30}},
-		BattleGlobals.BattleDifficulty.Veteran: {"health":16,"resistances":{"bleed" : 40,"poison" : 90,"move" : 40}},
-		BattleGlobals.BattleDifficulty.Champion:{"health":18,"resistances":{"bleed" : 50,"poison" : 90,"move" : 40}}}
+		'actions' : [],
+		
+		'health' : 0,
+		
+		'resistances' : {}
+	},
+	
+	OPPONENT_NAME.blue_slime : {
+		'scene'  : "res://Scenes/Entity/Opponent/blue_slime.tscn",
+			
+		'spawn' : ActionData.AREA_PATTERNS[2],
+		
+		'actions' : [],
+		
+		'health' : 0,
+		
+		'resistances' : {}
+	}
+}
+
+const FORREST_ENEMIES_NORMAL_BY_NAME = {
+	OPPONENT_NAME.green_slime : {
+		'scene'  : "res://Scenes/Entity/Opponent/green_slime.tscn",
+			
+		'spawn' : ActionData.AREA_PATTERNS[1],
+		
+		'actions' : [],
+		
+		'health' : 0,
+		
+		'resistances' : {}
+	}
+}
+
+const FORREST_ENEMIES_HARD_BY_NAME = {
+	OPPONENT_NAME.green_slime : {
+		'scene'  : "res://Scenes/Entity/Opponent/green_slime.tscn",
+			
+		'spawn' : ActionData.AREA_PATTERNS[1],
+		
+		'actions' : [],
+		
+		'health' : 0,
+		
+		'resistances' : {}
+	}
+}
+
+const FORREST_FEATURES_EASY = {
+	FEATURE_NAME.rock : {
+		'scene'  : "res://Scenes/Entity/Feature/rock.tscn",
+	
+		'spawn' : ActionData.AREA_PATTERNS[13],
+				
+		'health' : 0,
+		
+		'resistances' : {}
+	}
+}
+
+const FORREST_FEATURES_NORMAL = {
+	FEATURE_NAME.rock : {
+		'scene'  : "res://Scenes/Entity/Feature/rock.tscn",
+		
+		'spawn' : ActionData.AREA_PATTERNS[13],
+				
+		'health' : 0,
+		
+		'resistances' : {}
+	}
+}
+
+const FORREST_FEATURES_HARD = {
+	FEATURE_NAME.rock : {
+		'scene'  : "res://Scenes/Entity/Feature/rock.tscn",
+		
+		'spawn' : ActionData.AREA_PATTERNS[13],
+				
+		'health' : 0,
+		
+		'resistances' : {}
+	}
 }
