@@ -1,0 +1,4 @@
+res://Assets/MainMapAssets/MainMapTileSet.tres
+res://Scenes/MainMapScenes/main_map.tscn
+res://Scenes/MainMapScenes/player.tscn
+res://Scripts/MainMap/player.gd

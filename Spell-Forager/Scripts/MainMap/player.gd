@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-const SPEED = 100
+const SPEED = 300
 var current_direction = "none"
 
 func _ready() -> void:
