@@ -1,9 +1,9 @@
 ea4bc82a6ad023ab7ee23ee620429895
-::res://::1744208998
+::res://::1744224540
 icon.svg::CompressedTexture2D/CompressedTexture2D::4694558419394756320::1743438142::1743438280::1::::<><><>0<>0<>e6195d02d4c3f8b7f294a4a6d75e648e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 ::res://Assets/::1744054481
-::res://Assets/MainMapAssets/::1744119617
-MainMapTileSet.tres::TileSet::4404015457444194669::1744119617::0::1::::<><><>0<>0<><>::uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png<>uid://j024ipkay5q6::::res://Assets/MainMapAssets/punyworld-overworld-tileset5.png
+::res://Assets/MainMapAssets/::1744212638
+MainMapTileSet.tres::TileSet::4404015457444194669::1744212638::0::1::::<><><>0<>0<><>::uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png<>uid://j024ipkay5q6::::res://Assets/MainMapAssets/punyworld-overworld-tileset5.png
 player_animation.png::CompressedTexture2D/CompressedTexture2D::9005585951236351634::1744054810::1744054810::1::::<><><>0<>0<>78c97c5635265b1ac077bab72b98e849<>res://.godot/imported/player_animation.png-0ce68dfeb11a2151a6ad5a26975e3456.ctex::
 Props-All-new.png::CompressedTexture2D/CompressedTexture2D::3949014652030509124::1743539195::1743539195::1::::<><><>0<>0<>3da543353bcb8d6eb495e0c6be8984bd<>res://.godot/imported/Props-All-new.png-d356b3024ca01511d1c7d67a7403c6d8.ctex::
 punyworld-overworld-tileset5.png::CompressedTexture2D/CompressedTexture2D::685000627235922551::1743539195::1743539195::1::::<><><>0<>0<>bf5042e6a8ef4fcff5dc2c49700aced7<>res://.godot/imported/punyworld-overworld-tileset5.png-f88ac15df840e0e056810d9c09f84faa.ctex::
@@ -22,9 +22,9 @@ blueSlime.tscn::PackedScene/PackedScene::6018865869525722383::1743438142::0::1::
 greenSlime.tscn::PackedScene/PackedScene::4365470915245856831::1743438142::0::1::::<><><>0<>0<><>::uid://c1jh6wkjb15ss::::res://Sprites/BattleSprites/EntitySprites/EnemySprites/greenSlimeSprite.png<>uid://bsab0ecb5kotn::::res://Scripts/BattleScripts/enemy.gd
 ::res://Scenes/BattleScenes/EntityScenes/ObjectScenes/::1743438142
 Rock.tscn::PackedScene/PackedScene::91681933539235715::1743438142::0::1::::<><><>0<>0<><>::uid://dhnj7tbcc1mqi::::res://Sprites/BattleSprites/EntitySprites/ObjectSprites/RockSprite.png
-::res://Scenes/MainMapScenes/::1744119708
-main_map.tscn::PackedScene::5781102027498065263::1744119708::0::1::::<><><>0<>0<><>::uid://b30lqx1evai1j::::res://Assets/MainMapAssets/MainMapTileSet.tres<>uid://cbusj37ubhiy1::::res://Scenes/MainMapScenes/player.tscn
-player.tscn::PackedScene::4885428265118245810::1744119620::0::1::::<><><>0<>0<><>::uid://5o1vxsx1oxln::::res://Scripts/MainMap/player.gd<>uid://d1kmxjyxsb3xm::::res://Assets/MainMapAssets/player_animation.png
+::res://Scenes/MainMapScenes/::1744213173
+main_map.tscn::PackedScene::5781102027498065263::1744213173::0::1::::<><><>0<>0<><>::uid://b30lqx1evai1j::::res://Assets/MainMapAssets/MainMapTileSet.tres<>uid://cbusj37ubhiy1::::res://Scenes/MainMapScenes/player.tscn
+player.tscn::PackedScene::4885428265118245810::1744212644::0::1::::<><><>0<>0<><>::uid://5o1vxsx1oxln::::res://Scripts/MainMap/player.gd<>uid://d1kmxjyxsb3xm::::res://Assets/MainMapAssets/player_animation.png
 ::res://Scripts/::1743700171
 ::res://Scripts/BattleScripts/::1743438142
 battle_tile_handler.gd::GDScript/GDScript::7019689293340622016::1743438142::0::1::::<>Node2D<><>0<>0<><>::
@@ -33,7 +33,7 @@ entity.gd::GDScript/GDScript::680879979950600413::1743438142::0::1::::<>Node2D<>
 player.gd::GDScript/GDScript::826846539220070080::1743438142::0::1::::<>Node2D<><>0<>0<><>::
 tile.gd::GDScript/GDScript::5465332708091163297::1743438142::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Scripts/MainMap/::1744118219
-player.gd::GDScript::2136183978105608783::1744118219::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.gd::GDScript/GDScript::2136183978105608783::1744118219::0::1::::<>CharacterBody2D<><>0<>0<><>::
 ::res://Sprites/::1743438142
 ::res://Sprites/BattleSprites/::1743438142
 ::res://Sprites/BattleSprites/BattleUiSprites/::1743438280
