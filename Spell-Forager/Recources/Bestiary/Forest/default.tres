@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BestiaryEntry" load_steps=3 format=3 uid="uid://bdh8r1m48a3te"]
+
+[ext_resource type="Script" uid="uid://d8gyidfcntyb" path="res://Scripts/MenuScripts/Bestiary/bestiary_entry.gd" id="1_06mbp"]
+[ext_resource type="Texture2D" uid="uid://ctghvfdtmoywn" path="res://icon.svg" id="2_tkv0m"]
+
+[resource]
+script = ExtResource("1_06mbp")
+name = "Slime"
+texture = ExtResource("2_tkv0m")
+life = 120
+region = "Las"
+attributes = Array[String](["Woda"])
+description = "Jakis tam sobie slime"
+metadata/_custom_type_script = "uid://d8gyidfcntyb"

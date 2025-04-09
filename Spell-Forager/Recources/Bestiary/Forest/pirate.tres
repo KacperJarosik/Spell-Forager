@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BestiaryEntry" load_steps=3 format=3 uid="uid://eqhmy1j8is6u"]
+
+[ext_resource type="Script" uid="uid://d8gyidfcntyb" path="res://Scripts/MenuScripts/Bestiary/bestiary_entry.gd" id="1_rbybg"]
+[ext_resource type="Texture2D" uid="uid://cev1i5t0s3u2p" path="res://Idle 01.png" id="2_4j208"]
+
+[resource]
+script = ExtResource("1_rbybg")
+name = "Pirat"
+texture = ExtResource("2_4j208")
+life = 250
+region = "Las"
+attributes = Array[String](["Woda", "Ogień"])
+description = "Jakiś losowy pirat"
+metadata/_custom_type_script = "uid://d8gyidfcntyb"

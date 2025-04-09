@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 EntityData="*res://Data/entity_data.gd"
 BattleGlobals="*res://Data/battle_globals.gd"
 AttacksData="*res://Data/attacks_data.gd"
+SignalBus="*res://Scripts/signal_bus.gd"
 
 [display]
 
