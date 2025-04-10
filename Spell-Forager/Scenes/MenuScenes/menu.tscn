@@ -1,7 +1,6 @@
-[gd_scene load_steps=4 format=3 uid="uid://c3twv6h58ffnb"]
+[gd_scene load_steps=3 format=3 uid="uid://c3twv6h58ffnb"]
 
 [ext_resource type="Script" uid="uid://c7k7wscw4pe4e" path="res://Scripts/MenuScripts/menu.gd" id="1_cn5j2"]
-[ext_resource type="PackedScene" uid="uid://bitaiu52flbph" path="res://Scenes/MenuScenes/Bestiary/bestiary.tscn" id="2_lal4r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3uixi"]
 bg_color = Color(0, 0, 0, 0.294118)
@@ -34,9 +33,6 @@ offset_bottom = 972.0
 [node name="Book" type="Panel" parent="HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
-
-[node name="Bestiary" parent="HBoxContainer/Book" instance=ExtResource("2_lal4r")]
-layout_mode = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="HBoxContainer"]
 layout_mode = 2

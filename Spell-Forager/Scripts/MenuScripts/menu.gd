@@ -4,31 +4,51 @@ extends Control
 @onready var exitButton = $Panel/VBoxContainer/HBoxContainer/exit
 
 @onready var forestButton = $HBoxContainer/MarginContainer/VBoxContainer/Forest
-@onready var bestiaryScene = $BestiaryRegions
+@onready var settingsButton = $HBoxContainer/MarginContainer/VBoxContainer/Settings
+@onready var inventoryButton = $HBoxContainer/MarginContainer/VBoxContainer/Inventory
+@onready var book = $HBoxContainer/Book
+@onready var forestBestiaryInstance = preload("res://Scenes/MenuScenes/Bestiary/bestiary.tscn").instantiate()
+@onready var bestiaryDeatailsInstance = preload("res://Scenes/MenuScenes/Bestiary/bestiary_details.tscn").instantiate()
 
 func _ready() -> void:
-	forestButton.pressed.connect(_on_bestiary_press)
-	SignalBus.menu_close.connect(_menu_close)
-	SignalBus.forest_open.connect(_on_forest_open)
-	
+	forestBestiaryInstance.regionName = EntityData.REGION.forrest
+	forestBestiaryInstance.slot_clicked.connect(_on_bestiary_details_pressed)
+	book.add_child(forestBestiaryInstance)
+	book.add_child(bestiaryDeatailsInstance)
+	_hide_everything()
+	forestButton.pressed.connect(_on_forest_press)
+	settingsButton.pressed.connect(_on_settings_press)
+	inventoryButton.pressed.connect(_on_inventory_press)
+
+
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("ui_cancel"):
 		if self.visible:
-			SignalBus.menu_close.emit()
+			self.visible = false
 		else:
 			self.visible = true
 
-func _on_bestiary_press():
-	bestiaryScene.visible = true
-	
-func _menu_close():
-	self.visible = false
-	
-func _on_forest_open():
-	var bestiaryList = preload("res://Scenes/MenuScenes/Bestiary/bestiary_list.tscn").instantiate()
-	add_child(bestiaryList)
-	
-func _open_details(item):
-	var bestiaryEntryDetails = preload("res://Scenes/MenuScenes/Bestiary/bestiary_details.tscn").instantiate()
-	bestiaryEntryDetails.bestiaryEntry = item
-	add_child(bestiaryEntryDetails)
+
+func _hide_everything():
+	forestBestiaryInstance.visible = false
+	bestiaryDeatailsInstance.visible = false
+
+
+func _on_forest_press():
+	_hide_everything()
+	forestBestiaryInstance.visible = true
+
+
+func _on_settings_press():
+	_hide_everything()
+
+
+func _on_inventory_press():
+	_hide_everything()
+
+
+func _on_bestiary_details_pressed(enemy: Array, id: int):
+	_hide_everything()
+	bestiaryDeatailsInstance.enemyId = id
+	bestiaryDeatailsInstance.tiers = enemy
+	bestiaryDeatailsInstance.visible = true

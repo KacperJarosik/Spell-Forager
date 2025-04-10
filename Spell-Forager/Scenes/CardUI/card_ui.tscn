@@ -1,0 +1,96 @@
+[gd_scene load_steps=10 format=3 uid="uid://1jvljw71ey2w"]
+
+[ext_resource type="Script" uid="uid://d17x4e51jyb7y" path="res://Scenes/CardUI/card_ui.gd" id="1_vxiou"]
+[ext_resource type="Script" uid="uid://hnqojbwh2yq1" path="res://Scenes/CardUI/CardState/card_state_machine.gd" id="2_ba8y5"]
+[ext_resource type="Script" uid="uid://dw4qesnhpw3hv" path="res://Scenes/CardUI/CardState/card_base_state.gd" id="3_lp0xi"]
+[ext_resource type="Script" uid="uid://bpxeodcn2plo3" path="res://Scenes/CardUI/CardState/card_clicked_state.gd" id="4_hx05n"]
+[ext_resource type="Script" uid="uid://bxlqgee0vtn6q" path="res://Scenes/CardUI/CardState/card_dragging_state.gd" id="5_ebngb"]
+[ext_resource type="Script" uid="uid://b3u5a2am25grc" path="res://Scenes/CardUI/CardState/card_realised_state.gd" id="6_fdp7n"]
+[ext_resource type="LabelSettings" uid="uid://cqxscnmx2yige" path="res://Scenes/CardUI/card_ui.tres" id="8_ebngb"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_6u4wf"]
+font_color = Color(0.219608, 0.219608, 0.219608, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sy11y"]
+size = Vector2(51, 54)
+
+[node name="CardUI" type="Control"]
+custom_minimum_size = Vector2(125, 200)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_vxiou")
+
+[node name="Color" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(125, 200)
+layout_mode = 0
+offset_right = 74.0
+offset_bottom = 120.0
+mouse_filter = 2
+color = Color(0.776471, 0.870588, 0.945098, 1)
+
+[node name="Status" type="Label" parent="."]
+custom_minimum_size = Vector2(125, 200)
+layout_mode = 0
+offset_right = 74.0
+offset_bottom = 120.0
+text = "State"
+label_settings = SubResource("LabelSettings_6u4wf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardDropPointDetector" type="Area2D" parent="."]
+collision_mask = 2
+monitorable = false
+
+[node name="CardDropPointDetectorShape" type="CollisionShape2D" parent="CardDropPointDetector"]
+position = Vector2(62.5, 100)
+shape = SubResource("RectangleShape2D_sy11y")
+
+[node name="CardStateMachine" type="Node" parent="." node_paths=PackedStringArray("initial_state")]
+script = ExtResource("2_ba8y5")
+initial_state = NodePath("CardBaseState")
+
+[node name="CardBaseState" type="Node" parent="CardStateMachine"]
+script = ExtResource("3_lp0xi")
+
+[node name="CardClickedState" type="Node" parent="CardStateMachine"]
+script = ExtResource("4_hx05n")
+state = 1
+
+[node name="CardDraggingState" type="Node" parent="CardStateMachine"]
+script = ExtResource("5_ebngb")
+state = 2
+
+[node name="CardRealisedState" type="Node" parent="CardStateMachine"]
+script = ExtResource("6_fdp7n")
+state = 3
+
+[node name="CardName" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 19.0
+offset_top = 62.0
+offset_right = 111.0
+offset_bottom = 77.0
+text = "nazwa karty"
+label_settings = ExtResource("8_ebngb")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardDescription" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 14.0
+offset_top = 125.0
+offset_right = 112.0
+offset_bottom = 170.0
+text = "opis karty"
+label_settings = ExtResource("8_ebngb")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="area_entered" from="CardDropPointDetector" to="." method="_on_drop_point_detector_area_entered"]
+[connection signal="area_exited" from="CardDropPointDetector" to="." method="_on_drop_point_detector_area_exited"]

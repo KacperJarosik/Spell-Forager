@@ -1,4 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://ckrtvca8up4q0"]
+[gd_scene load_steps=3 format=3 uid="uid://ckrtvca8up4q0"]
+
+[ext_resource type="Script" uid="uid://20kqxb6e6n6n" path="res://Scripts/MenuScripts/Bestiary/bestiary_slot.gd" id="1_hs77b"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hs77b"]
 bg_color = Color(0.48085, 0.748573, 0.599076, 1)
@@ -19,6 +21,7 @@ offset_bottom = -448.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 3
+script = ExtResource("1_hs77b")
 
 [node name="Panel" type="Panel" parent="."]
 custom_minimum_size = Vector2(234, 400)

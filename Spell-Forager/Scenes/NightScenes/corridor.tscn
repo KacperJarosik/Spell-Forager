@@ -3,7 +3,8 @@
 [ext_resource type="Script" uid="uid://cjpnlkhnnujwi" path="res://Scripts/NightScripts/corridor.gd" id="1_ngd1l"]
 [ext_resource type="Texture2D" uid="uid://hht8hsyl7f6n" path="res://Sprites/NightSprites/las.png" id="1_xg7ua"]
 [ext_resource type="PackedScene" uid="uid://7qv6g6o7xre8" path="res://Scenes/NightScenes/player_night.tscn" id="2_c87wq"]
-[ext_resource type="PackedScene" uid="uid://cmndxmnyh72hf" path="res://Scripts/NightScripts/enemy_night.tscn" id="4_3e6md"]
+[ext_resource type="PackedScene" uid="uid://cmndxmnyh72hf" path="res://Scenes/NightScenes/enemy_night.tscn" id="4_3e6md"]
+
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_c87wq"]
 b = Vector2(0, 1080)
