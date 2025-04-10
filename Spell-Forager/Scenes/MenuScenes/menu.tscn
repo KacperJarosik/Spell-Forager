@@ -1,47 +1,10 @@
-[gd_scene load_steps=10 format=3 uid="uid://c3twv6h58ffnb"]
+[gd_scene load_steps=4 format=3 uid="uid://c3twv6h58ffnb"]
 
 [ext_resource type="Script" uid="uid://c7k7wscw4pe4e" path="res://Scripts/MenuScripts/menu.gd" id="1_cn5j2"]
-[ext_resource type="PackedScene" uid="uid://bvt0wjudapdat" path="res://Scenes/MenuScenes/bestiary_regions.tscn" id="2_lal4r"]
+[ext_resource type="PackedScene" uid="uid://bitaiu52flbph" path="res://Scenes/MenuScenes/Bestiary/bestiary.tscn" id="2_lal4r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3uixi"]
 bg_color = Color(0, 0, 0, 0.294118)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1trfj"]
-bg_color = Color(0.669964, 0.599517, 0.540549, 1)
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lal4r"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cn5j2"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-border_width_left = 5
-border_width_top = 5
-border_width_right = 5
-border_width_bottom = 5
-border_color = Color(0.682304, 0.486608, 0.200093, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lal4r"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-border_width_left = 5
-border_width_top = 5
-border_width_right = 5
-border_width_bottom = 5
-border_color = Color(0.554467, 0.398731, 0.154538, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cgwsp"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-border_width_left = 5
-border_width_top = 5
-border_width_right = 5
-border_width_bottom = 5
-border_color = Color(0.836929, 0.639513, 0.360369, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_npgs0"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-border_width_left = 5
-border_width_top = 5
-border_width_right = 5
-border_width_bottom = 5
-border_color = Color(0.835294, 0.639216, 0.360784, 1)
 
 [node name="Menu" type="Control"]
 layout_mode = 3
@@ -61,125 +24,37 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_3uixi")
 
-[node name="Panel" type="Panel" parent="."]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -200.0
-offset_top = -200.0
-offset_right = 200.0
-offset_bottom = 200.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_1trfj")
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 108.0
+offset_right = 1824.0
+offset_bottom = 972.0
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -200.0
-offset_top = -200.0
-offset_right = 200.0
-offset_bottom = 200.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="HBoxContainer" type="HBoxContainer" parent="Panel/VBoxContainer"]
-layout_mode = 2
-
-[node name="back" type="Button" parent="Panel/VBoxContainer/HBoxContainer"]
-custom_minimum_size = Vector2(100, 0)
-layout_mode = 2
-size_flags_horizontal = 0
-theme_override_font_sizes/font_size = 40
-theme_override_styles/focus = SubResource("StyleBoxEmpty_lal4r")
-theme_override_styles/hover = SubResource("StyleBoxFlat_cn5j2")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_lal4r")
-theme_override_styles/normal = SubResource("StyleBoxFlat_cgwsp")
-text = "<<"
-
-[node name="PanelContainer" type="PanelContainer" parent="Panel/VBoxContainer/HBoxContainer"]
+[node name="Book" type="Panel" parent="HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_npgs0")
 
-[node name="MarginContainer" type="MarginContainer" parent="Panel/VBoxContainer/HBoxContainer/PanelContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-theme_override_constants/margin_left = 10
-theme_override_constants/margin_top = 10
-theme_override_constants/margin_right = 10
-theme_override_constants/margin_bottom = 10
-
-[node name="Label" type="Label" parent="Panel/VBoxContainer/HBoxContainer/PanelContainer/MarginContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 1
-theme_override_font_sizes/font_size = 30
-text = "Menu"
-vertical_alignment = 1
-
-[node name="exit" type="Button" parent="Panel/VBoxContainer/HBoxContainer"]
-custom_minimum_size = Vector2(100, 0)
-layout_mode = 2
-size_flags_horizontal = 0
-theme_override_font_sizes/font_size = 40
-theme_override_styles/focus = SubResource("StyleBoxEmpty_lal4r")
-theme_override_styles/hover = SubResource("StyleBoxFlat_cn5j2")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_lal4r")
-theme_override_styles/normal = SubResource("StyleBoxFlat_cgwsp")
-text = "X"
-
-[node name="bestiary" type="Button" parent="Panel/VBoxContainer"]
-custom_minimum_size = Vector2(100, 0)
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_font_sizes/font_size = 30
-theme_override_styles/focus = SubResource("StyleBoxEmpty_lal4r")
-theme_override_styles/hover = SubResource("StyleBoxFlat_cn5j2")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_lal4r")
-theme_override_styles/normal = SubResource("StyleBoxFlat_cgwsp")
-text = "Bestiariusz"
-
-[node name="something" type="Button" parent="Panel/VBoxContainer"]
-custom_minimum_size = Vector2(100, 0)
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_font_sizes/font_size = 30
-theme_override_styles/focus = SubResource("StyleBoxEmpty_lal4r")
-theme_override_styles/hover = SubResource("StyleBoxFlat_cn5j2")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_lal4r")
-theme_override_styles/normal = SubResource("StyleBoxFlat_cgwsp")
-text = "Empty"
-
-[node name="something2" type="Button" parent="Panel/VBoxContainer"]
-custom_minimum_size = Vector2(100, 0)
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_font_sizes/font_size = 30
-theme_override_styles/focus = SubResource("StyleBoxEmpty_lal4r")
-theme_override_styles/hover = SubResource("StyleBoxFlat_cn5j2")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_lal4r")
-theme_override_styles/normal = SubResource("StyleBoxFlat_cgwsp")
-text = "Empty"
-
-[node name="something3" type="Button" parent="Panel/VBoxContainer"]
-custom_minimum_size = Vector2(100, 0)
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_font_sizes/font_size = 30
-theme_override_styles/focus = SubResource("StyleBoxEmpty_lal4r")
-theme_override_styles/hover = SubResource("StyleBoxFlat_cn5j2")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_lal4r")
-theme_override_styles/normal = SubResource("StyleBoxFlat_cgwsp")
-text = "Empty"
-
-[node name="BestiaryRegions" parent="." instance=ExtResource("2_lal4r")]
-visible = false
+[node name="Bestiary" parent="HBoxContainer/Book" instance=ExtResource("2_lal4r")]
 layout_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/MarginContainer"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Forest" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "forest"
+
+[node name="Settings" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "settings"
+
+[node name="Inventory" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "inventory"

@@ -1,6 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://ckrtvca8up4q0"]
-
-[ext_resource type="Script" uid="uid://20kqxb6e6n6n" path="res://Scripts/MenuScripts/Bestiary/bestiary_slot.gd" id="1_btrva"]
+[gd_scene load_steps=2 format=3 uid="uid://ckrtvca8up4q0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hs77b"]
 bg_color = Color(0.48085, 0.748573, 0.599076, 1)
@@ -21,43 +19,25 @@ offset_bottom = -448.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 3
-script = ExtResource("1_btrva")
 
 [node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(234, 400)
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+offset_right = 234.0
+offset_bottom = 400.0
 mouse_filter = 1
 theme_override_styles/panel = SubResource("StyleBoxFlat_hs77b")
 
-[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+[node name="CenterContainer" type="CenterContainer" parent="Panel"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 10
-theme_override_constants/margin_top = 10
-theme_override_constants/margin_right = 10
-theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer"]
+[node name="TextureRect" type="TextureRect" parent="Panel/CenterContainer"]
 layout_mode = 2
-
-[node name="Label" type="Label" parent="Panel/MarginContainer/VBoxContainer"]
-custom_minimum_size = Vector2(0, 50)
-layout_mode = 2
-mouse_filter = 1
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/VBoxContainer"]
-layout_mode = 2
-size_flags_vertical = 3
 
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

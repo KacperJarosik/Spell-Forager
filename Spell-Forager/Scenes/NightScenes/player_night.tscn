@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://7qv6g6o7xre8"]
+
+[ext_resource type="Texture2D" uid="uid://cev1i5t0s3u2p" path="res://Idle 01.png" id="1_cglid"]
+[ext_resource type="Script" uid="uid://8qribon7i7ys" path="res://Scripts/NightScripts/player_night.gd" id="1_kc626"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kc626"]
+radius = 58.0
+height = 128.0
+
+[node name="PlayerNight" type="CharacterBody2D"]
+script = ExtResource("1_kc626")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+limit_left = 0
+limit_top = 0
+limit_right = 5760
+limit_bottom = 1080
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(5, 5)
+texture = ExtResource("1_cglid")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_kc626")

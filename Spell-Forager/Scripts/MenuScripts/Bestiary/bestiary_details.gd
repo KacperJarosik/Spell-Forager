@@ -1,6 +1,6 @@
 extends Control
 
-@export var bestiaryEntry: BestiaryEntry
+@export var bestiaryEntry = null
 @onready var label = $Panel/VBoxContainer/HBoxContainer/PanelContainer/MarginContainer/Label
 @onready var exitButton = $Panel/VBoxContainer/HBoxContainer/exit
 @onready var backButton = $Panel/VBoxContainer/HBoxContainer/back

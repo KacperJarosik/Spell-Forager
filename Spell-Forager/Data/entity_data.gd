@@ -17,32 +17,32 @@ const OBJECTS = {
 
 # All enemies by regions
 const ENEMIES = {
-	"forrestEnemies":FORREST_ENEMIES
+	"forestEnemies":FOREST_ENEMIES
 	#Add more enemy regions
 }
 
 # Forrest enemies by difficulty
-const FORREST_ENEMIES={	
-	"novice":FORREST_ENEMIES_NOVICE,
-	"trained":FORREST_ENEMIES_TRAINED,
-	"veteran":FORREST_ENEMIES_VETERAN,
-	"champion":FORREST_ENEMIES_CHAMPION
+const FOREST_ENEMIES={	
+	"novice":FOREST_ENEMIES_NOVICE,
+	"trained":FOREST_ENEMIES_TRAINED,
+	"veteran":FOREST_ENEMIES_VETERAN,
+	"champion":FOREST_ENEMIES_CHAMPION
 }
 
 # Scenes for forrest enemies
-const FORREST_ENEMIES_NOVICE = {
+const FOREST_ENEMIES_NOVICE = {
 	"greenSlime":"res://Scenes/BattleScenes/EntityScenes/EnemyScenes/greenSlime.tscn",
 }
 
-const FORREST_ENEMIES_TRAINED = {
+const FOREST_ENEMIES_TRAINED = {
 	"blueSlime":"res://Scenes/BattleScenes/EntityScenes/EnemyScenes/blueSlime.tscn"
 }
 
-const FORREST_ENEMIES_VETERAN = {
+const FOREST_ENEMIES_VETERAN = {
 	
 }
 
-const FORREST_ENEMIES_CHAMPION = {
+const FOREST_ENEMIES_CHAMPION = {
 	
 }
 
