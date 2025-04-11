@@ -1,4 +1,9 @@
-res://Scenes/MenuScenes/menu.tscn
-res://Scenes/MenuScenes/Bestiary/bestiary_slot.tscn
-res://Scenes/MenuScenes/Bestiary/bestiary.tscn
-res://Scenes/MenuScenes/Bestiary/bestiary_details.tscn
+res://Scenes/NightScenes/enemy_night.tscn
+res://Scenes/NightScenes/corridor.tscn
+res://Scenes/NightScenes/player_night.tscn
+res://Scripts/NightScripts/enemy_night.gd
+res://Scenes/NightScenes/room.tscn
+res://Scripts/NightScripts/player_night.gd
+res://Scripts/NightScripts/room.gd
+res://Scripts/NightScripts/corridor.gd
+res://Scenes/NightScenes/ui_night.tscn

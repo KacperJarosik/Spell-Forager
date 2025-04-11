@@ -1,5 +1,5 @@
 ea4bc82a6ad023ab7ee23ee620429895
-::res://::1744315201
+::res://::1744357922
 icon.svg::CompressedTexture2D/CompressedTexture2D::4694558419394756320::1744244791::1744276112::1::::<><><>0<>0<>e6195d02d4c3f8b7f294a4a6d75e648e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 Idle 01.png::CompressedTexture2D/CompressedTexture2D::5098543209149606613::1744285218::1744285246::1::::<><><>0<>0<>2846cf5ffb020e3e88a1dd47c49f28f9<>res://.godot/imported/Idle 01.png-29f7bbf54c4631324e358f18c7010736.ctex::
 inventory-slot.png::CompressedTexture2D/CompressedTexture2D::3133371706761963764::1744285218::1744285246::1::::<><><>0<>0<>6e82f54ac09b12056ae37496042a859c<>res://.godot/imported/inventory-slot.png-13df0dff808034e79d190eb1d0575b31.ctex::
@@ -36,13 +36,13 @@ blue_slime.tscn::PackedScene/PackedScene::6018865869525722383::1744285072::0::1:
 green_slime.tscn::PackedScene/PackedScene::4365470915245856831::1744285072::0::1::::<><><>0<>0<><>::uid://c1jh6wkjb15ss::::res://Sprites/BattleSprites/EntitySprites/EnemySprites/greenSlimeSprite.png<>uid://bsab0ecb5kotn::::res://Scripts/Entity/opponent.gd
 ::res://Scenes/Entity/Player/::1744285099
 player.tscn::PackedScene/PackedScene::433961486304884271::1744285072::0::1::::<><><>0<>0<><>::uid://b75cxrehrn353::::res://icon.svg<>uid://l1sbog4oka05::::res://Scripts/Entity/player.gd
-::res://Scenes/MenuScenes/::1744303969
+::res://Scenes/MenuScenes/::1744315212
 bestiary_regions.tscn::PackedScene/PackedScene::3901167293447125111::1744285218::0::1::::<><><>0<>0<><>::uid://bto73dp8h8axv::::res://Scripts/MenuScripts/bestiary_regions.gd
-menu.tscn::PackedScene::6778727082535959559::1744303969::0::1::::<><><>0<>0<><>::uid://c7k7wscw4pe4e::::res://Scripts/MenuScripts/menu.gd
-::res://Scenes/MenuScenes/Bestiary/::1744303969
-bestiary.tscn::PackedScene::2987169994520742545::1744303969::0::1::::<><><>0<>0<><>::uid://b3je1h17keqr2::::res://Scripts/MenuScripts/Bestiary/bestiary.gd
-bestiary_details.tscn::PackedScene::3873132990930598795::1744303969::0::1::::<><><>0<>0<><>::uid://bk0ivqwko4xhf::::res://Scripts/MenuScripts/Bestiary/bestiary_details.gd
-bestiary_slot.tscn::PackedScene::5511015456693527429::1744303969::0::1::::<><><>0<>0<><>::uid://20kqxb6e6n6n::::res://Scripts/MenuScripts/Bestiary/bestiary_slot.gd
+menu.tscn::PackedScene::6778727082535959559::1744315212::0::1::::<><><>0<>0<><>::uid://c7k7wscw4pe4e::::res://Scripts/MenuScripts/menu.gd
+::res://Scenes/MenuScenes/Bestiary/::1744315212
+bestiary.tscn::PackedScene::2987169994520742545::1744315212::0::1::::<><><>0<>0<><>::uid://b3je1h17keqr2::::res://Scripts/MenuScripts/Bestiary/bestiary.gd
+bestiary_details.tscn::PackedScene::3873132990930598795::1744315212::0::1::::<><><>0<>0<><>::uid://bk0ivqwko4xhf::::res://Scripts/MenuScripts/Bestiary/bestiary_details.gd
+bestiary_slot.tscn::PackedScene::5511015456693527429::1744315212::0::1::::<><><>0<>0<><>::uid://20kqxb6e6n6n::::res://Scripts/MenuScripts/Bestiary/bestiary_slot.gd
 ::res://Scenes/NightScenes/::1744285317
 corridor.tscn::PackedScene/PackedScene::1595257421747579087::1744285317::0::1::::<><><>0<>0<><>::uid://cjpnlkhnnujwi::::res://Scripts/NightScripts/corridor.gd<>uid://hht8hsyl7f6n::::res://Sprites/NightSprites/las.png<>uid://7qv6g6o7xre8::::res://Scenes/NightScenes/player_night.tscn<>uid://cmndxmnyh72hf::::res://Scenes/NightScenes/enemy_night.tscn
 enemy_night.tscn::PackedScene/PackedScene::5642168277547232655::1744285218::0::1::::<><><>0<>0<><>::uid://dtr383s1olie0::::res://Scripts/NightScripts/enemy_night.gd<>uid://b75cxrehrn353::::res://icon.svg
@@ -63,8 +63,8 @@ player.gd::GDScript/GDScript::826846539220070080::1744285189::0::1::::Player<>En
 ::res://Scripts/MenuScripts/::1744285285
 menu.gd::GDScript/GDScript::7041511322127110390::1744285218::0::1::::<>Control<><>0<>0<><>::
 ::res://Scripts/MenuScripts/Bestiary/::1744303968
-bestiary.gd::GDScript::4370577413252978013::1744303968::0::1::::<>Control<><>0<>0<><>::
-bestiary_details.gd::GDScript::3140442676372582871::1744303618::0::1::::<>Control<><>0<>0<><>::
+bestiary.gd::GDScript/GDScript::4370577413252978013::1744303968::0::1::::<>Control<><>0<>0<><>::
+bestiary_details.gd::GDScript/GDScript::3140442676372582871::1744303618::0::1::::<>Control<><>0<>0<><>::
 bestiary_slot.gd::GDScript/GDScript::1947345175705447479::1744285218::0::1::::<>Control<><>0<>0<><>::
 ::res://Scripts/NightScripts/::1744285314
 corridor.gd::GDScript/GDScript::5436316127734270568::1744285218::0::1::::<>Node2D<><>0<>0<><>::

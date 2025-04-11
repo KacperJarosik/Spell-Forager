@@ -1,10 +1,14 @@
 extends Node2D
 
+@onready var playerInstance = preload("res://Scenes/NightScenes/player_night.tscn").instantiate()
+
 @onready var rightWall = $RightWall
 @export var size = 2
 
 func _ready() -> void:
-	pass # Replace with function body.
+	playerInstance.cameraLimit = 1920 * size
+	playerInstance.position = Vector2(400, 800)
+	self.add_child(playerInstance)
 
 
 func _process(delta: float) -> void:
