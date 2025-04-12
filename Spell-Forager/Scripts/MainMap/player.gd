@@ -64,3 +64,6 @@ func play_animation(movement):
 			animation.play("walk_back")
 		elif movement == 0:
 			animation.play("idle_back")
+
+func player():
+	pass

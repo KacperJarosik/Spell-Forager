@@ -1,4 +1,10 @@
+res://Scripts/MainMap/Collectable Objects/beetroot
 res://Assets/MainMapAssets
-res://Scenes/MainMapScenes
+res://Scripts/MainMap/Collectable Objects/potato
+res://Scripts/MainMap/Collectable Objects/parsley
+res://Scripts/MainMap/Collectable Objects/onion
+res://Scenes/MainMapScenes/Collectable Objects/onion
+res://Scripts/MainMap/Collectable Objects/lettuce
 res://Scripts/MainMap
+res://Scenes/MainMapScenes
 res://Assets
