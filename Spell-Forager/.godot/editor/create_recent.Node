@@ -1,3 +1,4 @@
+CenterContainer
 Button
 CanvasLayer
 Panel
@@ -10,5 +11,4 @@ GridContainer
 Label
 TextureRect
 VBoxContainer
-CenterContainer
 Control
