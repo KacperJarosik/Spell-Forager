@@ -6,7 +6,7 @@ uniform float outline_thickness = 1.0;
 void fragment() {
     vec2 size = vec2(textureSize(TEXTURE, 0));
     vec2 pixel = vec2(1.0) / size;
-    
+
     float alpha = texture(TEXTURE, UV).a;
 
     // Jeżeli piksel jest przezroczysty, szukamy sąsiadów z alfą

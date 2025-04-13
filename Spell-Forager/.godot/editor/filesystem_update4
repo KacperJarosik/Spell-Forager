@@ -1,32 +1,6 @@
-res://Assets/MainMapAssets/MainMapTileSet.tres
-res://Scripts/MainMap/carrot.gd
-res://Scenes/MainMapScenes/player.tscn
-res://Scripts/MainMap/player.gd
-res://Scenes/MainMapScenes/carrot.tscn
 res://Scenes/MainMapScenes/main_map.tscn
-res://Scenes/MainMapScenes/carrot_collectable.tscn
-res://Scripts/MainMap/carrot_collectable.gd
+res://Assets/MainMapAssets/MainMapTileSet.tres
 res://Assets/MainMapAssets/pickable.gdshader
-res://Scenes/MainMapScenes/Collectable Objects/carrot/carrot.tscn
-res://Scenes/MainMapScenes/Collectable Objects/carrot/carrot_collectable.tscn
-res://Scenes/MainMapScenes/Collectable Objects/lettuce/lettuce.tscn
-res://Scripts/MainMap/Collectable Objects/lettuce/lettuce.gd
-res://Scripts/MainMap/Collectable Objects/lettuce/lettuce_collectable.gd
-res://Scenes/MainMapScenes/Collectable Objects/lettuce/lettuce_collectable.tscn
-res://Scripts/MainMap/Collectable Objects/carrot/carrot_collectable.gd
-res://Scenes/MainMapScenes/Collectable Objects/onion/onion_collectable.tscn
-res://Scenes/MainMapScenes/Collectable Objects/onion/onion.tscn
-res://Scripts/MainMap/Collectable Objects/onion/onion.gd
-res://Scenes/MainMapScenes/Collectable Objects/onion/onion_collectable.gd
-res://Scenes/MainMapScenes/Collectable Objects/parsley/parsley_collectable.tscn
-res://Scripts/MainMap/Collectable Objects/parsley/parsley_collectable.gd
-res://Scenes/MainMapScenes/Collectable Objects/parsley/parsley.tscn
-res://Scripts/MainMap/Collectable Objects/parsley/parsley.gd
-res://Scenes/MainMapScenes/Collectable Objects/potato/potato_collectable.tscn
-res://Scripts/MainMap/Collectable Objects/potato/potato_collectable.gd
 res://Scenes/MainMapScenes/Collectable Objects/potato/potato.tscn
-res://Scripts/MainMap/Collectable Objects/potato/potato.gd
-res://Scenes/MainMapScenes/Collectable Objects/beetroot/beetroot_collectable.tscn
-res://Scripts/MainMap/Collectable Objects/beetroot/beetroot_collectable.gd
-res://Scenes/MainMapScenes/Collectable Objects/beetroot/beetroot.tscn
-res://Scripts/MainMap/Collectable Objects/beetroot/beetroot.gd
+res://Scenes/MainMapScenes/player.tscn
+res://Scenes/MainMapScenes/cart.tscn
