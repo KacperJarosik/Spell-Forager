@@ -1,0 +1,54 @@
+[gd_scene load_steps=8 format=3 uid="uid://c47hnscjf7667"]
+
+[ext_resource type="Script" uid="uid://cv154dfpqfwp6" path="res://Scripts/MainMap/cart.gd" id="1_s0evu"]
+[ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_j257b"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s0evu"]
+atlas = ExtResource("2_j257b")
+region = Rect2(192, 400, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i3pyg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s0evu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_s0evu"]
+radius = 8.0
+height = 58.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p3we2"]
+radius = 39.0
+
+[node name="cart" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_s0evu")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+y_sort_enabled = true
+material = SubResource("ShaderMaterial_ha7ij")
+sprite_frames = SubResource("SpriteFrames_i3pyg")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+rotation = 1.5708
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(11, 1)
+shape = SubResource("CapsuleShape2D_s0evu")
+
+[node name="pickable_area" type="Area2D" parent="."]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pickable_area"]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_p3we2")
+
+[connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
+[connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
