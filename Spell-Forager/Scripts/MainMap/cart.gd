@@ -23,7 +23,7 @@ func _process(delta: float) -> void:
 func _on_pickable_area_body_entered(body: Node2D) -> void:
 	if body.has_method("player"):
 		player_in_area = true
-
+		
 
 func _on_pickable_area_body_exited(body: Node2D) -> void:
 	if body.has_method("player"):
