@@ -1,7 +1,11 @@
 [gd_scene load_steps=5 format=3 uid="uid://wy0wlduvikkd"]
 
 [ext_resource type="Script" uid="uid://cjpnlkhnnujwi" path="res://Scripts/NightScripts/corridor.gd" id="1_ngd1l"]
+<<<<<<< HEAD
 [ext_resource type="Texture2D" uid="uid://cj50vgsbr515d" path="res://Sprites/NightSprites/tlo skrolowane.png" id="2_c87wq"]
+=======
+[ext_resource type="Texture2D" uid="uid://hht8hsyl7f6n" path="res://Sprites/NightSprites/las.png" id="1_xg7ua"]
+>>>>>>> c419a1cf64ed8fccc456a04822bc8b6d34226003
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_c87wq"]
 b = Vector2(0, 1080)
