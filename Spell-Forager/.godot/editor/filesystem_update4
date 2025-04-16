@@ -1,7 +1,8 @@
-res://Scenes/NightScenes/night_map.tscn
-res://Scripts/NightScripts/night_map.gd
+res://Scenes/MenuScenes/menu.tscn
 res://Scenes/NightScenes/corridor.tscn
 res://Scenes/NightScenes/enemy_night.tscn
 res://Scenes/NightScenes/player_night.tscn
 res://Scenes/NightScenes/room.tscn
+res://Scenes/NightScenes/night_map.tscn
 res://Scenes/NightScenes/ui_night.tscn
+res://Scenes/NightScenes/night.tscn

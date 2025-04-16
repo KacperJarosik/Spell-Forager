@@ -1,8 +1,7 @@
-[gd_scene load_steps=6 format=3 uid="uid://wy0wlduvikkd"]
+[gd_scene load_steps=5 format=3 uid="uid://wy0wlduvikkd"]
 
 [ext_resource type="Script" uid="uid://cjpnlkhnnujwi" path="res://Scripts/NightScripts/corridor.gd" id="1_ngd1l"]
-[ext_resource type="Texture2D" uid="uid://hht8hsyl7f6n" path="res://Sprites/NightSprites/las.png" id="1_xg7ua"]
-[ext_resource type="PackedScene" uid="uid://cmndxmnyh72hf" path="res://Scenes/NightScenes/enemy_night.tscn" id="4_3e6md"]
+[ext_resource type="Texture2D" uid="uid://cj50vgsbr515d" path="res://Sprites/NightSprites/tlo skrolowane.png" id="2_c87wq"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_c87wq"]
 b = Vector2(0, 1080)
@@ -20,9 +19,9 @@ scroll_ignore_camera_zoom = true
 motion_mirroring = Vector2(2280, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
-position = Vector2(1140, 540)
+position = Vector2(4320, 540)
 scale = Vector2(6, 6)
-texture = ExtResource("1_xg7ua")
+texture = ExtResource("2_c87wq")
 
 [node name="LeftWall" type="StaticBody2D" parent="."]
 
@@ -33,6 +32,3 @@ shape = SubResource("SegmentShape2D_c87wq")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall"]
 shape = SubResource("SegmentShape2D_ngd1l")
-
-[node name="EnemyNight" parent="." instance=ExtResource("4_3e6md")]
-position = Vector2(2828, 836)

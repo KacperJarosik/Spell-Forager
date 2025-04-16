@@ -5,6 +5,9 @@ extends Node2D
 @onready var rightWall = $RightWall
 @export var size = 2
 
+signal exited_corridor(side: int)
+
+
 func _ready() -> void:
 	playerInstance.cameraLimit = 1920 * size
 	playerInstance.position = Vector2(400, 800)
@@ -13,6 +16,11 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	move_right_wall(size)
+	if Input.is_action_just_pressed("space"):
+		if playerInstance.position.x < 100:
+			exited_corridor.emit(0)
+		elif playerInstance.position.x > 1920 * size - 100:
+			exited_corridor.emit(1)
 	
 	
 func move_right_wall(corridorSize: int):

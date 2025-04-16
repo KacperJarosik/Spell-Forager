@@ -1,95 +1,163 @@
 extends Control
 
-const ROOM_COUNT = 6
-const ROOM_MIN_SIZE = 3
-const ROOM_MAX_SIZE = 3
-const MAP_WIDTH = 30
-const MAP_HEIGHT = 10
 const TILE_SIZE = 8
-const MIN_ROOM_DISTANCE = 3
-const MAX_ROOM_DISTANCE = 10
+const ROOM_SIZE = Vector2(3, 3)
+const ROOM_COUNT = 8
+const MAP_WIDTH = 30
+const MAP_HEIGHT = 20
 
-var rooms = []
+@export var room_centers = []
+@export var connections = []
+@export var rooms = []
+
+signal clicked_room(room: Vector2)
 
 func _ready():
 	randomize()
-	generate_map()
+	generate_rooms()
+	connect_rooms()
+	draw_map()
+	center_map_on_screen()
+	set_rooms_var()
 
-func generate_map():
+
+func generate_rooms():
+	room_centers.clear()
 	var tries = 0
-	var rooms_created = 0
-	var max_tries = 1000
+	var max_tries = 3000
 	
-	while rooms_created < ROOM_COUNT and tries < max_tries:
+	var start_x = align_to_grid(randi_range(3, 6), 3)
+	var start_y = align_to_grid(randi_range(3, 6), 3)
+	var start_pos = Vector2(start_x, start_y)
+	room_centers.append(start_pos)
+	
+	while room_centers.size() < ROOM_COUNT and tries < max_tries:
 		tries += 1
-		var w = align_to_grid(randi_range(ROOM_MIN_SIZE, ROOM_MAX_SIZE), 3)
-		var h = align_to_grid(randi_range(ROOM_MIN_SIZE, ROOM_MAX_SIZE), 3)
-		w = max(w, 3) 
-		h = max(h, 3)
-		var x = align_to_grid(randi_range(1, MAP_WIDTH - w - 1), 3)
-		var y = align_to_grid(randi_range(1, MAP_HEIGHT - h - 1), 3)
+		var x = align_to_grid(randi_range(1, MAP_WIDTH - 2), 3)
+		var y = align_to_grid(randi_range(1, MAP_HEIGHT - 2), 3)
+		var pos = Vector2(x, y)
 
-		var new_room = Rect2(x, y, w, h)
+		var is_valid = true
 
-		var overlaps = false
-		for room in rooms:
-			if new_room.intersects(room.grow(MIN_ROOM_DISTANCE)):
-				overlaps = true
+		for existing in room_centers:
+			var dist = existing.distance_to(pos)
+			if dist < 4 or dist > 16:
+				is_valid = false
 				break
 
-		if not overlaps and is_within_max_distance(new_room):
-			rooms.append(new_room)
-			draw_room(new_room)
+		if room_centers.is_empty():
+			# pierwszy pokój zawsze OK
+			is_valid = true
 
-			if rooms.size() > 1:
-				var prev = rooms[rooms.size() - 2].get_center()
-				var curr = new_room.get_center()
-				connect_rooms(prev, curr)
-				
-			rooms_created += 1
-			
+		if is_valid:
+			room_centers.append(pos)
+	
+	if room_centers.size() < ROOM_COUNT:
+		print("⚠️ Nie udało się wygenerować wszystkich pokojów.")
 
-func draw_room(room: Rect2):
-	for x in range(int(room.position.x), int(room.position.x + room.size.x)):
-		for y in range(int(room.position.y), int(room.position.y + room.size.y)):
-			draw_tile(Vector2(x, y), Color.WHITE)
+
+func connect_rooms():
+	connections.clear()
+	var unvisited = room_centers.duplicate()
+	var visited = [unvisited.pop_front()]
+
+	while not unvisited.is_empty():
+		var nearest_pair = null
+		var nearest_dist = INF
+		var to_add = null
+
+		for v in visited:
+			for u in unvisited:
+				var dist = v.distance_to(u)
+				if dist < nearest_dist:
+					nearest_dist = dist
+					nearest_pair = [v, u]
+					to_add = u
+
+		visited.append(to_add)
+		unvisited.erase(to_add)
+		connections.append(nearest_pair)
+
+
+func draw_map():
+	for pair in connections:
+		draw_corridor(pair[0], pair[1])
+	
+	for center in room_centers:
+		draw_room(center, Color.WHITE)
+
+
+func draw_room(center: Vector2, color: Color):
+	for x in range(-1, 2):
+		for y in range(-1, 2):
+			draw_tile(center + Vector2(x, y), color)
+
+
+func draw_corridor(from: Vector2, to: Vector2):
+	var start = from.floor()
+	var end = to.floor()
+	var color = Color.GRAY
+
+	# najpierw w poziomie, potem w pionie
+	var intermediate = Vector2(end.x, start.y)
+
+	for x in range(min(start.x, intermediate.x), max(start.x, intermediate.x) + 1):
+		draw_tile(Vector2(x, start.y), color)
+	for y in range(min(intermediate.y, end.y), max(intermediate.y, end.y) + 1):
+		draw_tile(Vector2(end.x, y), color)
+
 
 func draw_tile(pos: Vector2, color: Color):
 	var rect = ColorRect.new()
 	rect.color = color
 	rect.size = Vector2(TILE_SIZE, TILE_SIZE)
 	rect.position = pos * TILE_SIZE
+	rect.mouse_filter = Control.MOUSE_FILTER_STOP  # Blokuje eventy dla obiektów poniżej
+
+	# Podpinamy reakcję na kliknięcie
+	rect.connect("gui_input", Callable(self, "_on_tile_clicked").bind(pos))
+	
 	add_child(rect)
-
-func connect_rooms(a: Vector2, b: Vector2):
-	var x1 = int(a.x)
-	var y1 = int(a.y)
-	var x2 = int(b.x)
-	var y2 = int(b.y)
-
-	if randf() < 0.5:
-		for x in range(min(x1, x2), max(x1, x2) + 1):
-			draw_tile(Vector2(x, y1), Color.GRAY)
-		for y in range(min(y1, y2), max(y1, y2) + 1):
-			draw_tile(Vector2(x2, y), Color.GRAY)
-	else:
-		for y in range(min(y1, y2), max(y1, y2) + 1):
-			draw_tile(Vector2(x1, y), Color.GRAY)
-		for x in range(min(x1, x2), max(x1, x2) + 1):
-			draw_tile(Vector2(x, y2), Color.GRAY)
-			
-			
-func is_within_max_distance(new_room: Rect2) -> bool:
-	if rooms.is_empty():
-		return true  # pierwszy pokój zawsze ok
-
-	var new_center = new_room.get_center()
-	for room in rooms:
-		var dist = room.get_center().distance_to(new_center)
-		if dist <= MAX_ROOM_DISTANCE:
-			return true
-	return false
 	
 	
+func _on_tile_clicked(event: InputEvent, tile_pos: Vector2):
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		for room in rooms:
+			if tile_pos.distance_to(room[1]) <= 1.5:
+				clicked_room.emit(room[1])
+	
+
 func align_to_grid(val: int, grid_size: int) -> int:
 	return int(val / grid_size) * grid_size
+
+
+func get_map_center() -> Vector2:
+	var min_x = INF
+	var min_y = INF
+	var max_x = -INF
+	var max_y = -INF
+
+	for room in room_centers:
+		min_x = min(min_x, room.x)
+		min_y = min(min_y, room.y)
+		max_x = max(max_x, room.x)
+		max_y = max(max_y, room.y)
+
+	var center_x = (min_x + max_x) / 2
+	var center_y = (min_y + max_y) / 2
+	return Vector2(center_x, center_y)
+
+
+func center_map_on_screen():
+	var center = get_map_center()
+	var parent_size = get_parent().get_minimum_size()
+	var parent_center = parent_size / 2
+	self.position = parent_center - center * TILE_SIZE
+	
+	
+func set_rooms_var():
+	for room in room_centers:
+		var temp = []
+		temp.append(false)
+		temp.append(room)
+		rooms.append(temp)
