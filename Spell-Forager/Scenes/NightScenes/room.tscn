@@ -1,8 +1,7 @@
-[gd_scene load_steps=6 format=3 uid="uid://mjmxb06ext4o"]
+[gd_scene load_steps=5 format=3 uid="uid://mjmxb06ext4o"]
 
 [ext_resource type="Texture2D" uid="uid://hht8hsyl7f6n" path="res://Sprites/NightSprites/las.png" id="1_coxdd"]
 [ext_resource type="Script" uid="uid://bivj2ucaa3ee8" path="res://Scripts/NightScripts/room.gd" id="1_y3mcy"]
-[ext_resource type="PackedScene" uid="uid://bs5hxulkh2lnf" path="res://Scenes/NightScenes/ui_night.tscn" id="3_y3mcy"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_2f4uc"]
 b = Vector2(0, 1080)
@@ -28,14 +27,3 @@ shape = SubResource("SegmentShape2D_2f4uc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall"]
 shape = SubResource("SegmentShape2D_y3mcy")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
-
-[node name="UiNight" parent="CanvasLayer" instance=ExtResource("3_y3mcy")]
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_right = 1920.0
-offset_bottom = 1080.0
-grow_horizontal = 1
-grow_vertical = 1
