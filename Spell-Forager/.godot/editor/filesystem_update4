@@ -1,6 +1,10 @@
-res://Scenes/MainMapScenes/main_map.tscn
+res://Scenes/MainMapScenes/portal.tscn
 res://Assets/MainMapAssets/MainMapTileSet.tres
 res://Assets/MainMapAssets/pickable.gdshader
-res://Scenes/MainMapScenes/portal.tscn
+res://Scenes/MainMapScenes/Collectable Objects/algae/algae_light_green.tscn
+res://Scenes/MainMapScenes/Collectable Objects/algae/algae_dark_green.tscn
+res://Scenes/MainMapScenes/main_map.tscn
 res://Scenes/MainMapScenes/cart.tscn
 res://Scenes/MainMapScenes/Collectable Objects/potato/potato.tscn
+res://Scenes/MainMapScenes/player.tscn
+res://Scenes/MainMapScenes/Collectable Objects/algae/algae_red.tscn

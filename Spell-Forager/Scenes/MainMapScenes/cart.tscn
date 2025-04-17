@@ -34,9 +34,11 @@ script = ExtResource("1_s0evu")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 y_sort_enabled = true
 material = SubResource("ShaderMaterial_ha7ij")
+position = Vector2(0, -3)
 sprite_frames = SubResource("SpriteFrames_i3pyg")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(0, -3)
 rotation = 1.5708
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
