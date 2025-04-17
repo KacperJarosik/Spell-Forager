@@ -23,10 +23,15 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("ui_cancel"):
-		if self.visible:
-			self.visible = false
-		else:
-			self.visible = true
+		switch_visible()
+		print("klik")
+
+
+func switch_visible():
+	if self.visible:
+		self.visible = false
+	else:
+		self.visible = true
 
 
 func _hide_everything():

@@ -1,6 +1,7 @@
 extends Node2D
 
 @onready var miniMap = $CanvasLayer/UiNight/HBoxContainer/Panel3/NightMap
+@onready var menu = $CanvasLayer/Menu
 @onready var corridorScene = preload("res://Scenes/NightScenes/corridor.tscn")
 @onready var roomScene = preload("res://Scenes/NightScenes/room.tscn")
 
@@ -23,11 +24,13 @@ func _ready() -> void:
 	currentRoom = rooms[0][1]
 	roomInstance = roomScene.instantiate()
 	self.add_child(roomInstance)
+	menu.z_index = 100
 
 
 func _process(delta: float) -> void:
 	if currentRoom != Vector2(-1, -1):
 		miniMap.draw_tile(currentRoom, Color.BLUE)
+
 
 
 func _on_room_clicked(room: Vector2):
