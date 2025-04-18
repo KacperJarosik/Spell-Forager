@@ -1,0 +1,111 @@
+[gd_scene load_steps=13 format=3 uid="uid://benfyheihsts6"]
+
+[ext_resource type="Script" uid="uid://sgbnvnjo7jca" path="res://Scripts/MainMap/statue.gd" id="1_8kohq"]
+[ext_resource type="Texture2D" uid="uid://bx0k3fkuerbk6" path="res://Assets/MainMapAssets/statues.png" id="1_i1yru"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8kohq"]
+atlas = ExtResource("1_i1yru")
+region = Rect2(16, 32, 16, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ns84t"]
+atlas = ExtResource("1_i1yru")
+region = Rect2(32, 32, 16, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mihfa"]
+atlas = ExtResource("1_i1yru")
+region = Rect2(48, 32, 16, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bgvjm"]
+atlas = ExtResource("1_i1yru")
+region = Rect2(0, 32, 16, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i3pyg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8kohq")
+}],
+"loop": true,
+"name": &"activation1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ns84t")
+}],
+"loop": true,
+"name": &"activation2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mihfa")
+}],
+"loop": true,
+"name": &"activation_full",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bgvjm")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p3we2"]
+radius = 39.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ud6fc"]
+radius = 69.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_apehw"]
+radius = 95.0053
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dqcgm"]
+size = Vector2(14, 10)
+
+[node name="statue_big" type="Node2D"]
+z_index = 1
+script = ExtResource("1_8kohq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+material = SubResource("ShaderMaterial_ha7ij")
+position = Vector2(0, -11)
+sprite_frames = SubResource("SpriteFrames_i3pyg")
+
+[node name="pickable_area" type="Area2D" parent="."]
+position = Vector2(0, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pickable_area"]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_p3we2")
+
+[node name="activate2" type="Area2D" parent="."]
+position = Vector2(0, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="activate2"]
+shape = SubResource("CircleShape2D_ud6fc")
+
+[node name="activate1" type="Area2D" parent="."]
+position = Vector2(0, -6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="activate1"]
+position = Vector2(0, 5)
+shape = SubResource("CircleShape2D_apehw")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, 5)
+shape = SubResource("RectangleShape2D_dqcgm")
+
+[connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
+[connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
+[connection signal="body_entered" from="activate2" to="." method="_on_activate_2_body_entered"]
+[connection signal="body_exited" from="activate2" to="." method="_on_activate_2_body_exited"]
+[connection signal="body_entered" from="activate1" to="." method="_on_activate_1_body_entered"]
+[connection signal="body_exited" from="activate1" to="." method="_on_activate_1_body_exited"]
