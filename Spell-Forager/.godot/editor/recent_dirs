@@ -1,5 +1,5 @@
-res://Scripts/MainMap
 res://Assets/MainMapAssets
+res://Scripts/MainMap
 res://Scripts/MainMap/Collectable Objects/algae
 res://Scripts/MainMap/Collectable Objects/algae/collectable
 res://Scenes/MainMapScenes

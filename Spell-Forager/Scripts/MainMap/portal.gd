@@ -25,6 +25,10 @@ func _process(delta: float) -> void:
 			$AnimatedSprite2D.material = null  # Usuń efekt shaderowy
 			# Zmiana sceny na combat !!!
 			get_tree().change_scene_to_file("uid://lyifup8wm55s")
+	elif player_in_area_activation2:
+		$AnimatedSprite2D.play("activation2")
+	elif player_in_area_activation1:
+		$AnimatedSprite2D.play("activation1")
 	else:
 		$AnimatedSprite2D.play("default")
 
@@ -36,5 +40,29 @@ func _on_pickable_area_body_entered(body: Node2D) -> void:
 func _on_pickable_area_body_exited(body: Node2D) -> void:
 	if body.has_method("player"):
 		player_in_area = false
+		# Usuń shader, gdy gracz opuści obszar
+		$AnimatedSprite2D.material = null
+
+
+func _on_activate_1_body_entered(body: Node2D) -> void:
+	if body.has_method("player"):
+		player_in_area_activation1 = true
+
+
+func _on_activate_1_body_exited(body: Node2D) -> void:
+	if body.has_method("player"):
+		player_in_area_activation1 = false
+		# Usuń shader, gdy gracz opuści obszar
+		$AnimatedSprite2D.material = null
+
+
+func _on_activate_2_body_entered(body: Node2D) -> void:
+	if body.has_method("player"):
+		player_in_area_activation2 = true
+
+
+func _on_activate_2_body_exited(body: Node2D) -> void:
+	if body.has_method("player"):
+		player_in_area_activation2 = false
 		# Usuń shader, gdy gracz opuści obszar
 		$AnimatedSprite2D.material = null

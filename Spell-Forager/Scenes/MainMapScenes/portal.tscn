@@ -56,14 +56,14 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_apehw"]
-radius = 86.093
-
 [sub_resource type="CircleShape2D" id="CircleShape2D_p3we2"]
 radius = 39.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ud6fc"]
-radius = 59.0085
+radius = 69.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_apehw"]
+radius = 95.0053
 
 [node name="portal" type="Node2D"]
 z_index = 1
@@ -71,26 +71,34 @@ script = ExtResource("1_7u44p")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 material = SubResource("ShaderMaterial_ha7ij")
-position = Vector2(0, 4)
+position = Vector2(0, 22)
 sprite_frames = SubResource("SpriteFrames_i3pyg")
-animation = &"activation2"
-
-[node name="activate1" type="Area2D" parent="."]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="activate1"]
-position = Vector2(0, 1)
-shape = SubResource("CircleShape2D_apehw")
 
 [node name="pickable_area" type="Area2D" parent="."]
+visible = false
+position = Vector2(0, 22)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pickable_area"]
 position = Vector2(0, 1)
 shape = SubResource("CircleShape2D_p3we2")
 
 [node name="activate2" type="Area2D" parent="."]
+visible = false
+position = Vector2(0, 22)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="activate2"]
 shape = SubResource("CircleShape2D_ud6fc")
 
+[node name="activate1" type="Area2D" parent="."]
+position = Vector2(0, 22)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="activate1"]
+position = Vector2(0, 4)
+shape = SubResource("CircleShape2D_apehw")
+
 [connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
 [connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
+[connection signal="body_entered" from="activate2" to="." method="_on_activate_2_body_entered"]
+[connection signal="body_exited" from="activate2" to="." method="_on_activate_2_body_exited"]
+[connection signal="body_entered" from="activate1" to="." method="_on_activate_1_body_entered"]
+[connection signal="body_exited" from="activate1" to="." method="_on_activate_1_body_exited"]

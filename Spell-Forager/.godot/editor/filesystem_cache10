@@ -1,15 +1,17 @@
 ea4bc82a6ad023ab7ee23ee620429895
-::res://::1744756701
+::res://::1744995046
 icon.svg::CompressedTexture2D/CompressedTexture2D::4694558419394756320::1743438142::1743438280::1::::<><><>0<>0<>e6195d02d4c3f8b7f294a4a6d75e648e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 ::res://Assets/::1744054481
-::res://Assets/MainMapAssets/::1744756603
-MainMapTileSet.tres::TileSet::4404015457444194669::1744748292::0::1::::<><><>0<>0<><>::uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png<>uid://j024ipkay5q6::::res://Assets/MainMapAssets/punyworld-overworld-tileset5.png
-pickable.gdshader::Shader::1668053378327479876::1744756603::0::1::::<><><>0<>0<><>::
+::res://Assets/MainMapAssets/::1744994878
+collectable.png::CompressedTexture2D/CompressedTexture2D::7337469563157084266::1744809575::1744809576::1::::<><><>0<>0<>e23c55616273afeaa373387ce4452493<>res://.godot/imported/collectable.png-6bb504977491bffcc437043e755ebdef.ctex::
+MainMapTileSet.tres::TileSet/TileSet::4404015457444194669::1744987869::0::1::::<><><>0<>0<><>::uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png<>uid://j024ipkay5q6::::res://Assets/MainMapAssets/punyworld-overworld-tileset5.png
+pickable.gdshader::Shader::1668053378327479876::1744994878::0::1::::<><><>0<>0<><>::
 player_animation.png::CompressedTexture2D/CompressedTexture2D::9005585951236351634::1744054810::1744054810::1::::<><><>0<>0<>78c97c5635265b1ac077bab72b98e849<>res://.godot/imported/player_animation.png-0ce68dfeb11a2151a6ad5a26975e3456.ctex::
 portal.png::CompressedTexture2D/CompressedTexture2D::2935418765112190197::1744751251::1744751251::1::::<><><>0<>0<>4358616171d5213aa179eeaf04691026<>res://.godot/imported/portal.png-eb8416fabbba946099c4623c3f68076a.ctex::
 potato.png::CompressedTexture2D/CompressedTexture2D::1954479361081601170::1744475505::1744475505::1::::<><><>0<>0<>868470ce694a999496f185d8d3e8549b<>res://.godot/imported/potato.png-a20e79e970fcd1d816caeebfaf78a9bc.ctex::
 Props-All-new.png::CompressedTexture2D/CompressedTexture2D::3949014652030509124::1743539195::1743539195::1::::<><><>0<>0<>3da543353bcb8d6eb495e0c6be8984bd<>res://.godot/imported/Props-All-new.png-d356b3024ca01511d1c7d67a7403c6d8.ctex::
 punyworld-overworld-tileset5.png::CompressedTexture2D/CompressedTexture2D::685000627235922551::1743539195::1743539195::1::::<><><>0<>0<>bf5042e6a8ef4fcff5dc2c49700aced7<>res://.godot/imported/punyworld-overworld-tileset5.png-f88ac15df840e0e056810d9c09f84faa.ctex::
+statues.png::CompressedTexture2D/CompressedTexture2D::4053030982355860415::1744986771::1744986771::1::::<><><>0<>0<>661bc12eec34a06f934a28cec1c0fcde<>res://.godot/imported/statues.png-abb319041188dd60fb5ded27abfa029d.ctex::
 ::res://Data/::1743438142
 attacks_data.gd::GDScript/GDScript::8622236769490404578::1743438142::0::1::::<>Node<><>0<>0<><>::
 battle_globals.gd::GDScript/GDScript::3601752218749783683::1743438142::0::1::::<>Node<><>0<>0<><>::
@@ -25,24 +27,29 @@ blueSlime.tscn::PackedScene/PackedScene::6018865869525722383::1743438142::0::1::
 greenSlime.tscn::PackedScene/PackedScene::4365470915245856831::1743438142::0::1::::<><><>0<>0<><>::uid://c1jh6wkjb15ss::::res://Sprites/BattleSprites/EntitySprites/EnemySprites/greenSlimeSprite.png<>uid://bsab0ecb5kotn::::res://Scripts/BattleScripts/enemy.gd
 ::res://Scenes/BattleScenes/EntityScenes/ObjectScenes/::1743438142
 Rock.tscn::PackedScene/PackedScene::91681933539235715::1743438142::0::1::::<><><>0<>0<><>::uid://dhnj7tbcc1mqi::::res://Sprites/BattleSprites/EntitySprites/ObjectSprites/RockSprite.png
-::res://Scenes/MainMapScenes/::1744756596
-cart.tscn::PackedScene::6874827104215989546::1744756596::0::1::::<><><>0<>0<><>::uid://cv154dfpqfwp6::::res://Scripts/MainMap/cart.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
-main_map.tscn::PackedScene::5781102027498065263::1744756595::0::1::::<><><>0<>0<><>::uid://b30lqx1evai1j::::res://Assets/MainMapAssets/MainMapTileSet.tres<>uid://cbusj37ubhiy1::::res://Scenes/MainMapScenes/player.tscn<>uid://j024ipkay5q6::::res://Assets/MainMapAssets/punyworld-overworld-tileset5.png<>uid://bgfyk44hkl7sp::::res://Scenes/MainMapScenes/Collectable Objects/carrot/carrot.tscn<>uid://c047exmjyyney::::res://Scenes/MainMapScenes/portal.tscn<>uid://flcf1edy47x0::::res://Scenes/MainMapScenes/Collectable Objects/lettuce/lettuce.tscn<>uid://b04fxqq753bl0::::res://Scenes/MainMapScenes/Collectable Objects/onion/onion.tscn<>uid://qbtudsdww5eh::::res://Scenes/MainMapScenes/Collectable Objects/parsley/parsley.tscn<>uid://dp5rcd55xipb2::::res://Scenes/MainMapScenes/Collectable Objects/potato/potato.tscn<>uid://bbn31curf0yrp::::res://Scenes/MainMapScenes/Collectable Objects/beetroot/beetroot.tscn<>uid://c47hnscjf7667::::res://Scenes/MainMapScenes/cart.tscn<>uid://bbdmyh5iyk3ie::::res://Scenes/MainMapScenes/Collectable Objects/algae/algae_red.tscn
-player.tscn::PackedScene/PackedScene::4885428265118245810::1744732310::0::1::::<><><>0<>0<><>::uid://5o1vxsx1oxln::::res://Scripts/MainMap/player.gd<>uid://d1kmxjyxsb3xm::::res://Assets/MainMapAssets/player_animation.png
-portal.tscn::PackedScene::6589380727165547316::1744756596::0::1::::<><><>0<>0<><>::uid://1qtiuwu6fo5p::::res://Scripts/MainMap/portal.gd<>uid://bh266houfiqmn::::res://Assets/MainMapAssets/portal.png
-test_combat.tscn::PackedScene::822118086195791910::1744751661::0::1::::<><><>0<>0<><>::uid://b30lqx1evai1j::::res://Assets/MainMapAssets/MainMapTileSet.tres
+::res://Scenes/MainMapScenes/::1744994878
+cart.tscn::PackedScene/PackedScene::6874827104215989546::1744981463::0::1::::<><><>0<>0<><>::uid://cv154dfpqfwp6::::res://Scripts/MainMap/cart.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
+main_map.tscn::PackedScene::5781102027498065263::1744994878::0::1::::<><><>0<>0<><>::uid://b30lqx1evai1j::::res://Assets/MainMapAssets/MainMapTileSet.tres<>uid://cbusj37ubhiy1::::res://Scenes/MainMapScenes/player.tscn<>uid://j024ipkay5q6::::res://Assets/MainMapAssets/punyworld-overworld-tileset5.png<>uid://bgfyk44hkl7sp::::res://Scenes/MainMapScenes/Collectable Objects/carrot/carrot.tscn<>uid://benfyheihsts6::::res://Scenes/MainMapScenes/statue_big.tscn<>uid://c047exmjyyney::::res://Scenes/MainMapScenes/portal.tscn<>uid://flcf1edy47x0::::res://Scenes/MainMapScenes/Collectable Objects/lettuce/lettuce.tscn<>uid://b04fxqq753bl0::::res://Scenes/MainMapScenes/Collectable Objects/onion/onion.tscn<>uid://qbtudsdww5eh::::res://Scenes/MainMapScenes/Collectable Objects/parsley/parsley.tscn<>uid://dp5rcd55xipb2::::res://Scenes/MainMapScenes/Collectable Objects/potato/potato.tscn<>uid://bbn31curf0yrp::::res://Scenes/MainMapScenes/Collectable Objects/beetroot/beetroot.tscn<>uid://c47hnscjf7667::::res://Scenes/MainMapScenes/cart.tscn<>uid://bbdmyh5iyk3ie::::res://Scenes/MainMapScenes/Collectable Objects/algae/algae_red.tscn<>uid://cbeymgdvk4ws6::::res://Scenes/MainMapScenes/Collectable Objects/algae/algae_light_green.tscn<>uid://cnrrely56h5bn::::res://Scenes/MainMapScenes/Collectable Objects/algae/algae_dark_green.tscn<>uid://bbuul2g4vukcq::::res://Scenes/MainMapScenes/statue_medium.tscn<>uid://e52yhvikio81::::res://Scenes/MainMapScenes/statue_small.tscn
+player.tscn::PackedScene::4885428265118245810::1744994009::0::1::::<><><>0<>0<><>::uid://5o1vxsx1oxln::::res://Scripts/MainMap/player.gd<>uid://d1kmxjyxsb3xm::::res://Assets/MainMapAssets/player_animation.png
+portal.tscn::PackedScene/PackedScene::6589380727165547316::1744993460::0::1::::<><><>0<>0<><>::uid://1qtiuwu6fo5p::::res://Scripts/MainMap/portal.gd<>uid://bh266houfiqmn::::res://Assets/MainMapAssets/portal.png
+statue_big.tscn::PackedScene::2694359787281793999::1744994009::0::1::::<><><>0<>0<><>::uid://sgbnvnjo7jca::::res://Scripts/MainMap/statue.gd<>uid://bx0k3fkuerbk6::::res://Assets/MainMapAssets/statues.png
+statue_medium.tscn::PackedScene::2499132494746380556::1744994009::0::1::::<><><>0<>0<><>::uid://sgbnvnjo7jca::::res://Scripts/MainMap/statue.gd<>uid://bx0k3fkuerbk6::::res://Assets/MainMapAssets/statues.png
+statue_small.tscn::PackedScene::344369325513857108::1744994010::0::1::::<><><>0<>0<><>::uid://sgbnvnjo7jca::::res://Scripts/MainMap/statue.gd<>uid://bx0k3fkuerbk6::::res://Assets/MainMapAssets/statues.png
+test_combat.tscn::PackedScene/PackedScene::822118086195791910::1744751661::0::1::::<><><>0<>0<><>::uid://b30lqx1evai1j::::res://Assets/MainMapAssets/MainMapTileSet.tres
 test_wagon.tscn::PackedScene/PackedScene::1431033272859996659::1744572984::0::1::::<><><>0<>0<><>::uid://b30lqx1evai1j::::res://Assets/MainMapAssets/MainMapTileSet.tres
-::res://Scenes/MainMapScenes/Collectable Objects/::1744732901
-::res://Scenes/MainMapScenes/Collectable Objects/algae/::1744750082
+::res://Scenes/MainMapScenes/Collectable Objects/::1744995040
+::res://Scenes/MainMapScenes/Collectable Objects/algae/::1744914770
 algae_collectable.tscn::PackedScene/PackedScene::482783295741228843::1744734253::0::1::::<><><>0<>0<><>::uid://4q5c4ywkdcgj::::res://Scripts/MainMap/Collectable Objects/algae/collectable/algae_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
-algae_red.tscn::PackedScene::2463574537963792468::1744750082::0::1::::<><><>0<>0<><>::uid://5uasu1c34aa7::::res://Scripts/MainMap/Collectable Objects/algae/algae_red.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
+algae_dark_green.tscn::PackedScene/PackedScene::5721430704789245327::1744914770::0::1::::<><><>0<>0<><>::uid://5uasu1c34aa7::::res://Scripts/MainMap/Collectable Objects/algae/algae_red.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
+algae_light_green.tscn::PackedScene/PackedScene::4852766680136914755::1744914770::0::1::::<><><>0<>0<><>::uid://5uasu1c34aa7::::res://Scripts/MainMap/Collectable Objects/algae/algae_red.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
+algae_red.tscn::PackedScene/PackedScene::2463574537963792468::1744914770::0::1::::<><><>0<>0<><>::uid://5uasu1c34aa7::::res://Scripts/MainMap/Collectable Objects/algae/algae_red.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
 bottle_collectable.tscn::PackedScene/PackedScene::1961313692565895436::1744735189::0::1::::<><><>0<>0<><>::uid://bnxyyltyo4luu::::res://Scripts/MainMap/Collectable Objects/algae/collectable/bottle_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
 can_collectable.tscn::PackedScene/PackedScene::9206999639881722017::1744735296::0::1::::<><><>0<>0<><>::uid://i80bkvcft5qc::::res://Scripts/MainMap/Collectable Objects/algae/collectable/can_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
 fish1_collectable.tscn::PackedScene/PackedScene::8408559810858157156::1744735333::0::1::::<><><>0<>0<><>::uid://c5foesv5qicjt::::res://Scripts/MainMap/Collectable Objects/algae/collectable/fish_1_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
 fish2_collectable.tscn::PackedScene/PackedScene::3651691721385139856::1744735385::0::1::::<><><>0<>0<><>::uid://pvjqllbdidul::::res://Scripts/MainMap/Collectable Objects/algae/collectable/fish_2_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
 fish3_collectable.tscn::PackedScene/PackedScene::5870139864307873988::1744735449::0::1::::<><><>0<>0<><>::uid://0nlovsni2vrj::::res://Scripts/MainMap/Collectable Objects/algae/collectable/fish_3_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
 fish4_collectable.tscn::PackedScene/PackedScene::5710361829654347112::1744735505::0::1::::<><><>0<>0<><>::uid://7jwrkgrv6ldb::::res://Scripts/MainMap/Collectable Objects/algae/collectable/fish_4_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
-shoe_collectable.tscn::PackedScene::222411576606196825::1744750082::0::1::::<><><>0<>0<><>::uid://ojiol3vm5sqw::::res://Scripts/MainMap/Collectable Objects/algae/collectable/shoe_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
+shoe_collectable.tscn::PackedScene/PackedScene::222411576606196825::1744750082::0::1::::<><><>0<>0<><>::uid://ojiol3vm5sqw::::res://Scripts/MainMap/Collectable Objects/algae/collectable/shoe_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
 ::res://Scenes/MainMapScenes/Collectable Objects/beetroot/::1744476423
 beetroot.tscn::PackedScene/PackedScene::2485193081295782249::1744476423::0::1::::<><><>0<>0<><>::uid://cq0inmlweh2wr::::res://Scripts/MainMap/Collectable Objects/beetroot/beetroot.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
 beetroot_collectable.tscn::PackedScene/PackedScene::1047048083590541015::1744475672::0::1::::<><><>0<>0<><>::uid://bsn4hgghryhrn::::res://Scripts/MainMap/Collectable Objects/beetroot/beetroot_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
@@ -58,9 +65,11 @@ onion_collectable.tscn::PackedScene/PackedScene::1001102240526036586::1744474721
 ::res://Scenes/MainMapScenes/Collectable Objects/parsley/::1744475140
 parsley.tscn::PackedScene/PackedScene::1126275400246373751::1744475140::0::1::::<><><>0<>0<><>::uid://cr46cadxj4ar0::::res://Scripts/MainMap/Collectable Objects/parsley/parsley.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
 parsley_collectable.tscn::PackedScene/PackedScene::4923179399614832261::1744475140::0::1::::<><><>0<>0<><>::uid://dk3fu6x8x5mel::::res://Scripts/MainMap/Collectable Objects/parsley/parsley_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
-::res://Scenes/MainMapScenes/Collectable Objects/potato/::1744756596
-potato.tscn::PackedScene::8275062004044735081::1744756596::0::1::::<><><>0<>0<><>::uid://bnm341jdthjpc::::res://Scripts/MainMap/Collectable Objects/potato/potato.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png<>uid://2308v5is0vcs::::res://Assets/MainMapAssets/potato.png
+::res://Scenes/MainMapScenes/Collectable Objects/potato/::1744995046
+potato.tscn::PackedScene/PackedScene::8275062004044735081::1744914770::0::1::::<><><>0<>0<><>::uid://bnm341jdthjpc::::res://Scripts/MainMap/Collectable Objects/potato/potato.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png<>uid://2308v5is0vcs::::res://Assets/MainMapAssets/potato.png
 potato_collectable.tscn::PackedScene/PackedScene::6938908640321924197::1744476423::0::1::::<><><>0<>0<><>::uid://cdupwnk1a4qge::::res://Scripts/MainMap/Collectable Objects/potato/potato_collectable.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png
+::res://Scenes/MainMapScenes/Collectable Objects/tree/::1744995046
+tree.tscn::PackedScene::7395922220992910789::1744994994::0::1::::<><><>0<>0<><>::uid://bnm341jdthjpc::::res://Scripts/MainMap/Collectable Objects/potato/potato.gd<>uid://bwi6xuxff7ujs::::res://Assets/MainMapAssets/Props-All-new.png<>uid://2308v5is0vcs::::res://Assets/MainMapAssets/potato.png
 ::res://Scripts/::1743700171
 ::res://Scripts/BattleScripts/::1743438142
 battle_tile_handler.gd::GDScript/GDScript::7019689293340622016::1743438142::0::1::::<>Node2D<><>0<>0<><>::
@@ -68,13 +77,14 @@ enemy.gd::GDScript/GDScript::3649925444287017627::1743438142::0::1::::<>Node2D<>
 entity.gd::GDScript/GDScript::680879979950600413::1743438142::0::1::::<>Node2D<><>0<>0<><>::
 player.gd::GDScript/GDScript::826846539220070080::1743438142::0::1::::<>Node2D<><>0<>0<><>::
 tile.gd::GDScript/GDScript::5465332708091163297::1743438142::0::1::::<>Node2D<><>0<>0<><>::
-::res://Scripts/MainMap/::1744756440
-cart.gd::GDScript::6302354369193879997::1744753430::0::1::::<>Node2D<><>0<>0<><>::
+::res://Scripts/MainMap/::1744993621
+cart.gd::GDScript/GDScript::6302354369193879997::1744753430::0::1::::<>Node2D<><>0<>0<><>::
 player.gd::GDScript/GDScript::2136183978105608783::1744466820::0::1::::<>CharacterBody2D<><>0<>0<><>::
-portal.gd::GDScript::1859108973270649051::1744756440::0::1::::<>Node2D<><>0<>0<><>::
+portal.gd::GDScript/GDScript::1859108973270649051::1744895550::0::1::::<>Node2D<><>0<>0<><>::
+statue.gd::GDScript::1275870507824177832::1744987498::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Scripts/MainMap/Collectable Objects/::1744734107
 ::res://Scripts/MainMap/Collectable Objects/algae/::1744749333
-algae_red.gd::GDScript::2146986099273800968::1744749333::0::1::::<>Node2D<><>0<>0<><>::
+algae_red.gd::GDScript/GDScript::2146986099273800968::1744749333::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Scripts/MainMap/Collectable Objects/algae/collectable/::1744735583
 algae_collectable.gd::GDScript/GDScript::2070333152204222549::1744734253::0::1::::<>StaticBody2D<><>0<>0<><>::
 bottle_collectable.gd::GDScript/GDScript::3347857014429457136::1744735163::0::1::::<>StaticBody2D<><>0<>0<><>::
