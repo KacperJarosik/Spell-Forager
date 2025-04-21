@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-const SPEED = 300
+const SPEED = 185
 var current_direction = "none"
 
 func _ready() -> void:
@@ -10,22 +10,42 @@ func _physics_process(delta: float) -> void:
 	player_movement(delta)
 	
 func player_movement(delta):
-	if Input.is_action_pressed("ui_right"):
+	if Input.is_action_pressed("go_right") and Input.is_action_pressed("go_up"):
+		current_direction = "right"
+		play_animation(1)
+		velocity.x = sin(45)*SPEED
+		velocity.y = -sin(45)*SPEED
+	elif Input.is_action_pressed("go_left") and Input.is_action_pressed("go_up"):
+		current_direction = "left"
+		play_animation(1)
+		velocity.x = -sin(45)*SPEED
+		velocity.y = -sin(45)*SPEED
+	elif Input.is_action_pressed("go_left") and Input.is_action_pressed("go_down"):
+		current_direction = "left"
+		play_animation(1)
+		velocity.x = -sin(45)*SPEED
+		velocity.y = sin(45)*SPEED
+	elif Input.is_action_pressed("go_right") and Input.is_action_pressed("go_down"):
+		current_direction = "right"
+		play_animation(1)
+		velocity.x = sin(45)*SPEED
+		velocity.y = sin(45)*SPEED
+	elif Input.is_action_pressed("go_right"):
 		current_direction = "right"
 		play_animation(1)
 		velocity.x = SPEED
 		velocity.y = 0
-	elif Input.is_action_pressed("ui_left"):
+	elif Input.is_action_pressed("go_left"):
 		current_direction = "left"
 		play_animation(1)
 		velocity.x = -SPEED
 		velocity.y = 0
-	elif Input.is_action_pressed("ui_up"):
+	elif Input.is_action_pressed("go_up"):
 		current_direction = "up"
 		play_animation(1)
 		velocity.x = 0
 		velocity.y = -SPEED
-	elif Input.is_action_pressed("ui_down"):
+	elif Input.is_action_pressed("go_down"):
 		current_direction = "down"
 		play_animation(1)
 		velocity.x = 0
