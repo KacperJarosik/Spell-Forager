@@ -123,6 +123,7 @@ tile_set = ExtResource("1_bcsqp")
 [node name="Collectable Objects" type="Node2D" parent="."]
 z_as_relative = false
 y_sort_enabled = true
+position = Vector2(0, -1)
 
 [node name="carrots" type="Node2D" parent="Collectable Objects"]
 y_sort_enabled = true
@@ -1873,4 +1874,4 @@ position = Vector2(4168, 1899)
 [node name="player" parent="." instance=ExtResource("2_pi1rq")]
 z_as_relative = false
 y_sort_enabled = true
-position = Vector2(4204, 1759)
+position = Vector2(4165, 1703)
