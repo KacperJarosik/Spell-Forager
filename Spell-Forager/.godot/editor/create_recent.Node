@@ -1,7 +1,7 @@
-TileMapLayer
 Node2D
 CollisionShape2D
 StaticBody2D
+TileMapLayer
 Area2D
 CollisionPolygon2D
 Sprite2D
