@@ -2,13 +2,11 @@ res://Scenes/MainMapScenes/main_map.tscn
 res://Assets/MainMapAssets/MainMapTileSet.tres
 res://Assets/MainMapAssets/pickable.gdshader
 res://Scenes/MainMapScenes/player.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/cone.tscn
-res://Scripts/MainMap/Collectable Objects/tree/cone.gd
-res://Scenes/MainMapScenes/Collectable Objects/tree/gold_cone.tscn
-res://Scripts/MainMap/Collectable Objects/tree/gold_cone.gd
-res://Scenes/MainMapScenes/Collectable Objects/tree/gold_cone_collectable.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/cone_collectable.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/tree_dark_green.tscn
-res://Scripts/MainMap/Collectable Objects/tree/tree_dark_green.gd
 res://Scenes/MainMapScenes/Collectable Objects/potato/potato.tscn
 res://Scenes/MainMapScenes/Collectable Objects/potato/potato_collectable.tscn
+res://Scenes/MainMapScenes/Collectable Objects/tree/tree_dark_green.tscn
+res://Scenes/MainMapScenes/Collectable Objects/tree/cone_collectable.tscn
+res://Scenes/MainMapScenes/Collectable Objects/tree/gold_cone_collectable.tscn
+res://Scenes/MainMapScenes/Collectable Objects/tree/tree_red.tscn
+res://Scenes/MainMapScenes/Collectable Objects/tree/tree_light_green.tscn
+res://Scenes/MainMapScenes/Collectable Objects/tree/tree_snow.tscn

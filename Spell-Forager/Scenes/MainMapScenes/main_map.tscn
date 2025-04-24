@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=4 uid="uid://comn52ceek8r0"]
+[gd_scene load_steps=24 format=4 uid="uid://comn52ceek8r0"]
 
 [ext_resource type="TileSet" uid="uid://b30lqx1evai1j" path="res://Assets/MainMapAssets/MainMapTileSet.tres" id="1_bcsqp"]
 [ext_resource type="PackedScene" uid="uid://cbusj37ubhiy1" path="res://Scenes/MainMapScenes/player.tscn" id="2_pi1rq"]
@@ -18,6 +18,9 @@
 [ext_resource type="PackedScene" uid="uid://bbuul2g4vukcq" path="res://Scenes/MainMapScenes/statue_medium.tscn" id="12_u18oa"]
 [ext_resource type="PackedScene" uid="uid://e52yhvikio81" path="res://Scenes/MainMapScenes/statue_small.tscn" id="14_3226i"]
 [ext_resource type="PackedScene" uid="uid://bws2hgjcc12ma" path="res://Scenes/MainMapScenes/Collectable Objects/tree/tree_dark_green.tscn" id="18_4ka7q"]
+[ext_resource type="PackedScene" uid="uid://cugxcophgg26f" path="res://Scenes/MainMapScenes/Collectable Objects/tree/tree_red.tscn" id="19_t22ls"]
+[ext_resource type="PackedScene" uid="uid://bj7ameywvulf6" path="res://Scenes/MainMapScenes/Collectable Objects/tree/tree_snow.tscn" id="20_11ptr"]
+[ext_resource type="PackedScene" uid="uid://cu10t4tb4qpcs" path="res://Scenes/MainMapScenes/Collectable Objects/tree/tree_light_green.tscn" id="21_e2map"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lmrgc"]
 texture = ExtResource("2_qogd2")
@@ -1845,6 +1848,22 @@ position = Vector2(1389, 3730)
 [node name="algae_light_green186" parent="Collectable Objects/algae_light_green" instance=ExtResource("10_yi2oe")]
 position = Vector2(1404, 3691)
 
+[node name="trees" type="Node2D" parent="Collectable Objects"]
+z_as_relative = false
+y_sort_enabled = true
+
+[node name="tree_dark_green" parent="Collectable Objects/trees" instance=ExtResource("18_4ka7q")]
+position = Vector2(4029, 1745)
+
+[node name="tree_snow" parent="Collectable Objects/trees" instance=ExtResource("20_11ptr")]
+position = Vector2(3932, 1760)
+
+[node name="tree_red" parent="Collectable Objects/trees" instance=ExtResource("19_t22ls")]
+position = Vector2(3979, 1753)
+
+[node name="tree_light_green" parent="Collectable Objects/trees" instance=ExtResource("21_e2map")]
+position = Vector2(3888, 1769)
+
 [node name="Interactive Objects" type="Node2D" parent="."]
 y_sort_enabled = true
 
@@ -1876,6 +1895,3 @@ position = Vector2(4168, 1899)
 z_as_relative = false
 y_sort_enabled = true
 position = Vector2(4165, 1703)
-
-[node name="tree_dark_green" parent="." instance=ExtResource("18_4ka7q")]
-position = Vector2(4029, 1744)

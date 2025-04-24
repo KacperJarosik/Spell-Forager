@@ -145,6 +145,7 @@ _data = {
 }
 
 [node name="gold_cone_collectable" type="StaticBody2D"]
+z_index = 1
 script = ExtResource("1_2w0an")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
