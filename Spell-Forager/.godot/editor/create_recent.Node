@@ -1,0 +1,13 @@
+TileMapLayer
+Node2D
+CollisionShape2D
+StaticBody2D
+Area2D
+CollisionPolygon2D
+Sprite2D
+Marker2D
+AnimatedSprite2D
+AnimationPlayer
+Timer
+Camera2D
+CharacterBody2D

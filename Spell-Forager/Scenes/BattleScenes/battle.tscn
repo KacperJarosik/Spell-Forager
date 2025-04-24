@@ -1,0 +1,106 @@
+[gd_scene load_steps=4 format=3 uid="uid://smvlyjyosdym"]
+
+[ext_resource type="Script" uid="uid://c7ani0f7n27rw" path="res://Scripts/BattleScripts/battle_tile_handler.gd" id="1_1345h"]
+[ext_resource type="PackedScene" uid="uid://bv4l0552nahg3" path="res://Scenes/BattleScenes/tile.tscn" id="1_q2r5w"]
+[ext_resource type="Texture2D" uid="uid://bigvdfpf52xsr" path="res://Sprites/BattleSprites/BattleUiSprites/TurnDisplaySprite.png" id="3_2wmnd"]
+
+[node name="Battle" type="Node2D"]
+
+[node name="BattleTileHandler" type="Node2D" parent="."]
+script = ExtResource("1_1345h")
+
+[node name="f_x0_y0" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(710, 390)
+
+[node name="f_x1_y0" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(810, 390)
+
+[node name="f_x2_y0" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(910, 390)
+
+[node name="f_x0_y1" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(710, 490)
+
+[node name="f_x1_y1" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(810, 490)
+
+[node name="f_x2_y1" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(910, 490)
+
+[node name="f_x0_y2" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(710, 590)
+
+[node name="f_x1_y2" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(810, 590)
+
+[node name="f_x2_y2" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(910, 590)
+
+[node name="e_x0_y0" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(1010, 390)
+
+[node name="e_x1_y0" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(1110, 390)
+
+[node name="e_x2_y0" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(1210, 390)
+
+[node name="e_x0_y1" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(1010, 490)
+
+[node name="e_x1_y1" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(1110, 490)
+
+[node name="e_x2_y1" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(1210, 490)
+
+[node name="e_x0_y2" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(1010, 590)
+
+[node name="e_x1_y2" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(1110, 590)
+
+[node name="e_x2_y2" parent="BattleTileHandler" instance=ExtResource("1_q2r5w")]
+position = Vector2(1210, 590)
+
+[node name="PlayerSpellHand" type="Node2D" parent="."]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="RoundDisplayTexture" type="TextureRect" parent="CanvasLayer/Control"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -50.0
+offset_right = 50.0
+offset_bottom = 100.0
+grow_horizontal = 2
+texture = ExtResource("3_2wmnd")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/Control/RoundDisplayTexture"]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "12"
+horizontal_alignment = 1
+vertical_alignment = 1

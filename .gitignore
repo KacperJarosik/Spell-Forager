@@ -1,0 +1,9 @@
+# godot
+# *.godot/
+
+# editor
+# .editor/
+# .editor_settings-*
+
+# other 
+# .vscode/
