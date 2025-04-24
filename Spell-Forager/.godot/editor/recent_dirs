@@ -1,4 +1,5 @@
 res://Assets/MainMapAssets
+res://Scripts/MainMap/Collectable Objects/tree
 res://Scripts/MainMap
 res://Scripts/MainMap/Collectable Objects/algae
 res://Scripts/MainMap/Collectable Objects/algae/collectable
