@@ -1881,4 +1881,4 @@ position = Vector2(4168, 1899)
 [node name="player" parent="." instance=ExtResource("2_pi1rq")]
 z_as_relative = false
 y_sort_enabled = true
-position = Vector2(4165, 1703)
+position = Vector2(4097, 1755)
