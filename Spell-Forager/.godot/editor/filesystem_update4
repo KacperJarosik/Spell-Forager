@@ -1,12 +1,21 @@
-res://Scenes/MainMapScenes/main_map.tscn
+res://Scenes/MainMapScenes/Collectable Objects/bush/stick_collectable.tscn
 res://Assets/MainMapAssets/MainMapTileSet.tres
 res://Assets/MainMapAssets/pickable.gdshader
-res://Scenes/MainMapScenes/player.tscn
-res://Scenes/MainMapScenes/Collectable Objects/potato/potato.tscn
-res://Scenes/MainMapScenes/Collectable Objects/potato/potato_collectable.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/tree_dark_green.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/cone_collectable.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/gold_cone_collectable.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/tree_red.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/tree_light_green.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/tree_snow.tscn
+res://Scripts/MainMap/Collectable Objects/bush/stick_collectable.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/dark_leaf_collectable.tscn
+res://Scripts/MainMap/Collectable Objects/bush/dark_leaf_collectable.gd
+res://Scripts/MainMap/Collectable Objects/bush/light_leaf_collectable.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/light_leaf_collectable.tscn
+res://Scenes/MainMapScenes/Collectable Objects/bush/red_leaf_collectable.tscn
+res://Scripts/MainMap/Collectable Objects/bush/red_leaf_collectable.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/snow_leaf_collectable.tscn
+res://Scripts/MainMap/Collectable Objects/bush/snow_leaf_collectable.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/snowball_collectable.tscn
+res://Scripts/MainMap/Collectable Objects/bush/snowball_collectable.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/blue_berries_collectable.tscn
+res://Scripts/MainMap/Collectable Objects/bush/blue_berries_collectable.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/red_berries_collectable.tscn
+res://Scripts/MainMap/Collectable Objects/bush/red_berries_collectable.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/gold_berries_collectable.tscn
+res://Scripts/MainMap/Collectable Objects/bush/gold_berries_collectable.gd
+res://Scenes/MainMapScenes/main_map.tscn
