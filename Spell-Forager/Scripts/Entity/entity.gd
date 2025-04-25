@@ -3,4 +3,4 @@ extends Node
 
 var health
 
-var resistances
+var resistances : Dictionary

@@ -15,7 +15,12 @@ const ENTITIES = {
 const PLAYER = {
 	'scene' : "res://Scenes/Entity/Player/player.tscn",
 	
-	'spawn' : ActionData.AREA_PATTERNS[1]
+	'spawn' : ActionData.AREA_PATTERNS[1],
+	
+	'health' : 20,
+	
+	'resistances' : {
+					}
 }
 
 
@@ -46,6 +51,84 @@ const FORREST_ENEMIES_EASY_BY_NAME = {
 			
 		'spawn' : ActionData.AREA_PATTERNS[1],
 		
+		'actions' : [
+						{
+						'pattern' : { 
+									SIDE.player   : ActionData.CAST_AREA_PATTERNS[0],
+									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[14]
+								 	},
+						'effects' :  [
+										ActionData.EFFECTS[ActionData.EFFECT_NAME.up]
+									 ]
+						},
+						
+						{
+						'pattern' : { 
+									SIDE.player   : ActionData.CAST_AREA_PATTERNS[0],
+									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[14]
+								 	},
+						'effects' :  [
+										ActionData.EFFECTS[ActionData.EFFECT_NAME.down]
+									 ]
+						},
+						
+						{
+						'pattern' : { 
+									SIDE.player   : ActionData.CAST_AREA_PATTERNS[0],
+									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[14]
+								 	},
+						'effects' :  [
+										ActionData.EFFECTS[ActionData.EFFECT_NAME.left]
+									 ]
+						},
+						
+						{
+						'pattern' : { 
+									SIDE.player   : ActionData.CAST_AREA_PATTERNS[0],
+									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[14]
+								 	},
+						'effects' :  [
+										ActionData.EFFECTS[ActionData.EFFECT_NAME.right]
+									 ]
+						},
+					],
+		
+		'health' : 6,
+		
+		'resistances' : {
+						}
+	},
+	
+	OPPONENT_NAME.blue_slime : {
+		'scene'  : "res://Scenes/Entity/Opponent/blue_slime.tscn",
+			
+		'spawn' : ActionData.AREA_PATTERNS[2],
+		
+		'actions' : [
+					{
+						'pattern' : { 
+									SIDE.player   : ActionData.CAST_AREA_PATTERNS[14],
+									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[14]
+								 	},
+						'effect' :  [
+									ActionData.EFFECTS[ActionData.EFFECT_NAME.fire_ball]
+									]
+					}
+					],
+		
+		'health' : 8,
+		
+		'resistances' : {
+						}
+	}
+}
+
+const FORREST_ENEMIES_NORMAL_BY_NAME = {
+	OPPONENT_NAME.green_slime : {
+		'scene'  : "res://Scenes/Entity/Opponent/green_slime.tscn",
+			
+		'spawn' : ActionData.AREA_PATTERNS[1],
+		
 		'actions' : [],
 		
 		'health' : 0,
@@ -66,7 +149,7 @@ const FORREST_ENEMIES_EASY_BY_NAME = {
 	}
 }
 
-const FORREST_ENEMIES_NORMAL_BY_NAME = {
+const FORREST_ENEMIES_HARD_BY_NAME = {
 	OPPONENT_NAME.green_slime : {
 		'scene'  : "res://Scenes/Entity/Opponent/green_slime.tscn",
 			
@@ -77,14 +160,12 @@ const FORREST_ENEMIES_NORMAL_BY_NAME = {
 		'health' : 0,
 		
 		'resistances' : {}
-	}
-}
-
-const FORREST_ENEMIES_HARD_BY_NAME = {
-	OPPONENT_NAME.green_slime : {
-		'scene'  : "res://Scenes/Entity/Opponent/green_slime.tscn",
+	},
+	
+	OPPONENT_NAME.blue_slime : {
+		'scene'  : "res://Scenes/Entity/Opponent/blue_slime.tscn",
 			
-		'spawn' : ActionData.AREA_PATTERNS[1],
+		'spawn' : ActionData.AREA_PATTERNS[2],
 		
 		'actions' : [],
 		
@@ -99,7 +180,7 @@ const FORREST_FEATURES_EASY = {
 		'scene'  : "res://Scenes/Entity/Feature/rock.tscn",
 	
 		'spawn' : ActionData.AREA_PATTERNS[13],
-				
+		
 		'health' : 0,
 		
 		'resistances' : {}
@@ -111,7 +192,7 @@ const FORREST_FEATURES_NORMAL = {
 		'scene'  : "res://Scenes/Entity/Feature/rock.tscn",
 		
 		'spawn' : ActionData.AREA_PATTERNS[13],
-				
+		
 		'health' : 0,
 		
 		'resistances' : {}
@@ -123,7 +204,7 @@ const FORREST_FEATURES_HARD = {
 		'scene'  : "res://Scenes/Entity/Feature/rock.tscn",
 		
 		'spawn' : ActionData.AREA_PATTERNS[13],
-				
+		
 		'health' : 0,
 		
 		'resistances' : {}

@@ -18,7 +18,7 @@ signal card_data_played(card_data: CardData, card_ui: CardUI)
 
 @onready var parent := self.get_parent()
 
-@onready var targets: Array[Node] = []
+@onready var target: Node = null
 
 const SIZE = Vector2(125, 200)
 
@@ -42,16 +42,19 @@ func _input(event: InputEvent) -> void:
 func _on_gui_input(event: InputEvent) -> void:
 	card_state_machine.on_gui_input(event)
 	
-func _on_drop_point_detector_area_entered(area: Area2D) -> void:
-	if not targets.has(area):
-		targets.append(area)
-	
-	print(targets[0].get_parent().name)
-	
-		
+func _on_drop_point_detector_area_entered(area: Area2D) -> void:	
+	if target != area:
+		if target:
+			card_data.hide_target(target)
+			
+		card_data.show_target(area)
+		target = area
+				
 func _on_drop_point_detector_area_exited(area: Area2D) -> void:
-	targets.erase(area)
-	
+	if target == area:
+		card_data.hide_target(area)
+		target = null
+		
 func play() -> void:
-	card_data.play()
+	card_data.play(target)
 	card_data_played.emit(card_data, self)

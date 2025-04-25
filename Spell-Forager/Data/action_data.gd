@@ -1,15 +1,11 @@
 extends Node
 
-enum TYPES {buff_effect, debuff_effect, movement_acction, projectile_attack, area_attack}
+enum TYPES {effect, move_action, projectile_attack, area_attack}
 
-enum BUFF_EFFECT_NAME {}
-enum DEBUFF_EFFECT_NAME {}
-enum MOVEMENT_ACTION_NAME {none, up, down, left, right, storm}
-enum PROJECTILE_ATTACK_NAME {}
-enum AREA_OF_EFFECT_ATTACK_NAME {none, lightning_bolt, fire_ball}
+enum EFFECT_NAME {none, up, down, left, right, storm, lightning_bolt, fire_ball}
 
 # 0 - none | 1 - up | 2 - down | 3 - left | 4 - right #
-const MOVEMENT_PATTERNS = [
+const MOVE_PATTERNS = [
 #0
 	[[0, 0, 0], 
 	 [0, 0, 0], 
@@ -97,56 +93,146 @@ const AREA_PATTERNS = [
 	 [1, 1, 1]],
 ]
 
-const ACTIONS = {
-	TYPES.buff_effect 		: BUFF_EFFECTS,
-	TYPES.debuff_effect 	: DEBUFF_EFFECTS,
-	TYPES.movement_acction 	: MOVEMENT_ACTIONS,
-	TYPES.projectile_attack : PROJECTILE_ATTACKS,
-	TYPES.area_attack 		: AREA_ATTACKS
-}
-
-const BUFF_EFFECTS = {
+const CAST_AREA_PATTERNS = [
+#0
+	[[0, 0, 0, 0, 0], 
+	 [0, 0, 0, 0, 0], 
+	 [0, 0, 0, 0, 0],
+	 [0, 0, 0, 0, 0],
+	 [0, 0, 0, 0, 0]], 
+#1	
+	[[0, 0, 0, 0, 0], 
+	 [0, 1, 0, 0, 0], 
+	 [0, 1, 0, 0, 0],
+	 [0, 1, 0, 0, 0],
+	 [0, 0, 0, 0, 0]], 
+#2	
+	[[0, 0, 0, 0, 0], 
+	 [0, 0, 1, 0, 0], 
+	 [0, 0, 1, 0, 0],
+	 [0, 0, 1, 0, 0],
+	 [0, 0, 0, 0, 0]], 
+#3	
+	[[0, 0, 0, 0, 0], 
+	 [0, 0, 0, 1, 0], 
+	 [0, 0, 0, 1, 0],
+	 [0, 0, 0, 1, 0],
+	 [0, 0, 0, 0, 0]], 
+#4	
+	[[0, 0, 0, 0, 0], 
+	 [0, 1, 1, 1, 0], 
+	 [0, 0, 0, 0, 0],
+	 [0, 0, 0, 0, 0],
+	 [0, 0, 0, 0, 0]], 
+#5	
+	[[0, 0, 0, 0, 0], 
+	 [0, 0, 0, 0, 0], 
+	 [0, 1, 1, 1, 0],
+	 [0, 0, 0, 0, 0],
+	 [0, 0, 0, 0, 0]], 
+#6	
+	[[0, 0, 0, 0, 0], 
+	 [0, 0, 0, 0, 0], 
+	 [0, 0, 0, 0, 0],
+	 [0, 1, 1, 1, 0],
+	 [0, 0, 0, 0, 0]], 
+#7	
+	[[0, 0, 0, 0, 0], 
+	 [0, 1, 1, 0, 0], 
+	 [0, 1, 1, 0, 0],
+	 [0, 1, 1, 0, 0],
+	 [0, 0, 0, 0, 0]], 
+#8	
+	[[0, 0, 0, 0, 0], 
+	 [0, 0, 1, 1, 0], 
+	 [0, 0, 1, 1, 0],
+	 [0, 0, 1, 1, 0],
+	 [0, 0, 0, 0, 0]], 
+#9	
+	[[0, 0, 0, 0, 0], 
+	 [0, 1, 0, 1, 0], 
+	 [0, 1, 0, 1, 0],
+	 [0, 1, 0, 1, 0],
+	 [0, 0, 0, 0, 0]], 
+#10	
+	[[0, 0, 0, 0, 0], 
+	 [0, 1, 1, 1, 0], 
+	 [0, 1, 1, 1, 0],
+	 [0, 0, 0, 0, 0],
+	 [0, 0, 0, 0, 0]], 
+#11
+	[[0, 0, 0, 0, 0], 
+	 [0, 0, 0, 0, 0], 
+	 [0, 1, 1, 1, 0],
+	 [0, 1, 1, 1, 0],
+	 [0, 0, 0, 0, 0]], 
+#12	
+	[[0, 0, 0, 0, 0], 
+	 [0, 1, 1, 1, 0], 
+	 [0, 0, 0, 0, 0],
+	 [0, 1, 1, 1, 0],
+	 [0, 0, 0, 0, 0]], 
+#13	
+	[[0, 0, 0, 0, 0], 
+	 [0, 1, 1, 1, 0], 
+	 [0, 1, 1, 1, 0],
+	 [0, 1, 1, 1, 0],
+	 [0, 0, 0, 0, 0]],
 	
-}
+#14
+	[[0, 0, 0, 0, 0], 
+	 [0, 0, 0, 0, 0], 
+	 [0, 0, 1, 0, 0],
+	 [0, 0, 0, 0, 0],
+	 [0, 0, 0, 0, 0]],
+]
 
-const DEBUFF_EFFECTS = {
+const EFFECTS = {
+	 #EFFECT_NAME.none : {
+		 #'type' : TYPES.,
+		 #'pattern' : '',
+		 #'haracteristics' : {}
+		#},
 	
-}
-
-const MOVEMENT_ACTIONS = {
-	MOVEMENT_ACTION_NAME.none  : {
-		'pattern' : MOVEMENT_PATTERNS[0]
-	},
-	MOVEMENT_ACTION_NAME.up    : {
-		'pattern' : MOVEMENT_PATTERNS[1]
-	},
-	MOVEMENT_ACTION_NAME.down  : {
-		'pattern' : MOVEMENT_PATTERNS[2]
-	},
-	MOVEMENT_ACTION_NAME.left  : {
-		'pattern' : MOVEMENT_PATTERNS[3]
-	},
-	MOVEMENT_ACTION_NAME.right : {
-		'pattern' : MOVEMENT_PATTERNS[4]
-	},
-	MOVEMENT_ACTION_NAME.storm : {
-		'pattern' : MOVEMENT_PATTERNS[5]
-	},
-}
-
-const PROJECTILE_ATTACKS = {
-	
-}
-
-
-const AREA_ATTACKS = {
-	AREA_OF_EFFECT_ATTACK_NAME.none : {
-		'pattern' : AREA_PATTERNS[0]
-	},
-	AREA_OF_EFFECT_ATTACK_NAME.lightning_bolt : {
-		'pattern' : AREA_PATTERNS[5]
-	},
-	AREA_OF_EFFECT_ATTACK_NAME.fire_ball : {
-		'pattern' : AREA_PATTERNS[13]
-	},
+	EFFECT_NAME.up : {
+		 'type' : TYPES.move_action,
+		 'pattern' : MOVE_PATTERNS[1],
+		 'haracteristics' : {}
+		},
+		
+	EFFECT_NAME.down : {
+		 'type' : TYPES.move_action,
+		 'pattern' : MOVE_PATTERNS[2],
+		 'haracteristics' : {}
+		},
+		
+	EFFECT_NAME.left : {
+		 'type' : TYPES.move_action,
+		 'pattern' : MOVE_PATTERNS[3],
+		 'haracteristics' : {}
+		},
+		
+	EFFECT_NAME.right : {
+		 'type' : TYPES.move_action,
+		 'pattern' : MOVE_PATTERNS[4],
+		 'haracteristics' : {}
+		},
+		
+	EFFECT_NAME.storm : {
+		 'type' : TYPES.move_action,
+		 'pattern' : MOVE_PATTERNS[5],
+		 'haracteristics' : {}
+		},
+		
+	EFFECT_NAME.lightning_bolt : {
+		 'type' : TYPES.area_attack,
+		 'pattern' : AREA_PATTERNS[5],
+		 'haracteristics' : {}
+		},
+		
+	EFFECT_NAME.fire_ball : {
+		 'type' : TYPES.area_attack,
+		 'pattern' : AREA_PATTERNS[13],
+		 'haracteristics' : {}
+		},
 }

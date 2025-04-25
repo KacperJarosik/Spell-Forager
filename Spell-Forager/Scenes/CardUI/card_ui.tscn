@@ -11,8 +11,7 @@
 [sub_resource type="LabelSettings" id="LabelSettings_6u4wf"]
 font_color = Color(0.219608, 0.219608, 0.219608, 1)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_sy11y"]
-size = Vector2(51, 54)
+[sub_resource type="CircleShape2D" id="CircleShape2D_p60uk"]
 
 [node name="CardUI" type="Control"]
 custom_minimum_size = Vector2(125, 200)
@@ -44,7 +43,7 @@ monitorable = false
 
 [node name="CardDropPointDetectorShape" type="CollisionShape2D" parent="CardDropPointDetector"]
 position = Vector2(62.5, 100)
-shape = SubResource("RectangleShape2D_sy11y")
+shape = SubResource("CircleShape2D_p60uk")
 
 [node name="CardStateMachine" type="Node" parent="." node_paths=PackedStringArray("initial_state")]
 script = ExtResource("2_ba8y5")

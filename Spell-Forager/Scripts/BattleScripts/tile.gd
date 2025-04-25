@@ -43,7 +43,7 @@ func get_entity() -> Entity:
 	return entity
 	
 func remove_entity() -> void:
-	entity.queue_free()
+	remove_child(entity)
 	entity = null
 
 func show_base_sprite() -> void:
@@ -67,13 +67,13 @@ func _show_only_sprite(sprite_to_show : Sprite2D) -> void:
 	sprite_to_show.visible = true
 
 func rotate_base_sprite(degrees : int) -> void:
-	base_sprite.rotation_degrees += degrees
+	base_sprite.rotation_degrees = degrees
 
 func rotate_projectile_sprite(degrees : int) -> void:
-	projectile_sprite.rotation_degrees += degrees
+	projectile_sprite.rotation_degrees = degrees
 
 func rotate_area_sprite(degrees : int) -> void:
-	area_sprite.rotation_degrees += degrees
+	area_sprite.rotation_degrees = degrees
 
 func rotate_movement_sprite(degrees : int) -> void:
-	movement_sprite.rotation_degrees += degrees
+	movement_sprite.rotation_degrees = degrees

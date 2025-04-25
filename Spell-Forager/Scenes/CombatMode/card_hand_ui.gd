@@ -11,22 +11,22 @@ func add_card(card_data: CardData) -> void:
 
 	var card_ui = CARD.instantiate()
 	add_child(card_ui)
-	
+
 	card_ui._set_card(card_data)
-	
+
 	card_ui.card_data_played.connect(_on_card_played)
-	
+
 	_update_cards()
 
 func remove_card(card_ui: CardUI) -> void:
 	card_ui.queue_free()
-	
+
 	_update_cards()
 
 func clear_hand() -> void:
 	for child in get_children():
 		child.free()
-	
+
 	_update_cards()
 
 func _on_card_played(card_data: CardData, card_ui: CardUI) -> void:
