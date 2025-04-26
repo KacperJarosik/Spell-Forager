@@ -1,0 +1,63 @@
+[gd_scene load_steps=8 format=3 uid="uid://bet1d1therr04"]
+
+[ext_resource type="Script" uid="uid://mjwr4jf3j17t" path="res://Scripts/MainMap/Collectable Objects/seashell/red_seashell.gd" id="1_7i8ry"]
+[ext_resource type="Texture2D" uid="uid://dcslb00r3p18i" path="res://Assets/MainMapAssets/collectable.png" id="2_nhvaf"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7i8ry"]
+atlas = ExtResource("2_nhvaf")
+region = Rect2(96, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nhvaf"]
+atlas = ExtResource("2_nhvaf")
+region = Rect2(111, 208, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i3pyg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7i8ry")
+}],
+"loop": true,
+"name": &"state0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nhvaf")
+}],
+"loop": true,
+"name": &"state1",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p3we2"]
+radius = 10.198
+
+[node name="red_seashell" type="Node2D"]
+script = ExtResource("1_7i8ry")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+y_sort_enabled = true
+material = SubResource("ShaderMaterial_ha7ij")
+position = Vector2(0, 6)
+sprite_frames = SubResource("SpriteFrames_i3pyg")
+animation = &"state1"
+
+[node name="pickable_area" type="Area2D" parent="."]
+position = Vector2(0, 6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pickable_area"]
+position = Vector2(0, 2)
+shape = SubResource("CircleShape2D_p3we2")
+
+[node name="growth_timer" type="Timer" parent="."]
+wait_time = 2.0
+
+[node name="Marker2D" type="Marker2D" parent="."]
+position = Vector2(0, 6)
+
+[connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
+[connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
+[connection signal="timeout" from="growth_timer" to="." method="_on_growth_timer_timeout"]

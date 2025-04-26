@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=4 uid="uid://comn52ceek8r0"]
+[gd_scene load_steps=22 format=4 uid="uid://comn52ceek8r0"]
 
 [ext_resource type="TileSet" uid="uid://b30lqx1evai1j" path="res://Assets/MainMapAssets/MainMapTileSet.tres" id="1_bcsqp"]
 [ext_resource type="PackedScene" uid="uid://cbusj37ubhiy1" path="res://Scenes/MainMapScenes/player.tscn" id="2_pi1rq"]
@@ -17,6 +17,8 @@
 [ext_resource type="PackedScene" uid="uid://cnrrely56h5bn" path="res://Scenes/MainMapScenes/Collectable Objects/algae/algae_dark_green.tscn" id="11_l2how"]
 [ext_resource type="PackedScene" uid="uid://bbuul2g4vukcq" path="res://Scenes/MainMapScenes/statue_medium.tscn" id="12_u18oa"]
 [ext_resource type="PackedScene" uid="uid://e52yhvikio81" path="res://Scenes/MainMapScenes/statue_small.tscn" id="14_3226i"]
+[ext_resource type="PackedScene" uid="uid://bet1d1therr04" path="res://Scenes/MainMapScenes/Collectable Objects/seashell/red_seashell.tscn" id="18_4ka7q"]
+[ext_resource type="PackedScene" uid="uid://du55oy0wliy1k" path="res://Scenes/MainMapScenes/Collectable Objects/seashell/purple_seashell.tscn" id="19_va5xw"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lmrgc"]
 texture = ExtResource("2_qogd2")
@@ -1851,6 +1853,12 @@ y_sort_enabled = true
 [node name="bushes" type="Node2D" parent="Collectable Objects"]
 y_sort_enabled = true
 
+[node name="seashells" type="Node2D" parent="Collectable Objects"]
+y_sort_enabled = true
+
+[node name="red_seashell" parent="Collectable Objects/seashells" instance=ExtResource("18_4ka7q")]
+position = Vector2(4051, 1734)
+
 [node name="Interactive Objects" type="Node2D" parent="."]
 y_sort_enabled = true
 
@@ -1881,4 +1889,7 @@ position = Vector2(4168, 1899)
 [node name="player" parent="." instance=ExtResource("2_pi1rq")]
 z_as_relative = false
 y_sort_enabled = true
-position = Vector2(4097, 1755)
+position = Vector2(4085, 1744)
+
+[node name="purple_seashell" parent="." instance=ExtResource("19_va5xw")]
+position = Vector2(4028, 1734)
