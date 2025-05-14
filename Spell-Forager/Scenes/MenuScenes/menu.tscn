@@ -54,3 +54,7 @@ text = "settings"
 [node name="Inventory" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
 layout_mode = 2
 text = "inventory"
+
+[node name="Quit" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "quit"

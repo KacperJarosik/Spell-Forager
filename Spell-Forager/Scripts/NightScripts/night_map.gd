@@ -12,6 +12,8 @@ const MAP_HEIGHT = 20
 
 signal clicked_room(room: Vector2)
 
+var tile_map := {}
+
 func _ready():
 	randomize()
 	generate_rooms()
@@ -19,6 +21,7 @@ func _ready():
 	draw_map()
 	center_map_on_screen()
 	set_rooms_var()
+	validate_room_connections()
 
 
 func generate_rooms():
@@ -91,6 +94,7 @@ func draw_room(center: Vector2, color: Color):
 	for x in range(-1, 2):
 		for y in range(-1, 2):
 			draw_tile(center + Vector2(x, y), color)
+			tile_map[center] = true
 
 
 func draw_corridor(from: Vector2, to: Vector2):
@@ -103,8 +107,10 @@ func draw_corridor(from: Vector2, to: Vector2):
 
 	for x in range(min(start.x, intermediate.x), max(start.x, intermediate.x) + 1):
 		draw_tile(Vector2(x, start.y), color)
+		tile_map[Vector2(x, start.y)] = true
 	for y in range(min(intermediate.y, end.y), max(intermediate.y, end.y) + 1):
 		draw_tile(Vector2(end.x, y), color)
+		tile_map[Vector2(end.x, y)] = true
 
 
 func draw_tile(pos: Vector2, color: Color):
@@ -161,3 +167,27 @@ func set_rooms_var():
 		temp.append(false)
 		temp.append(room)
 		rooms.append(temp)
+
+
+func flood_fill(start: Vector2, current: Vector2, visited: Dictionary):
+	if visited.has(current) or not tile_map.has(current):
+		return
+	visited[current] = true
+	if current in room_centers and [start, current] not in connections and start != current:
+		connections.append([start, current])
+		return
+	
+	var directions = [
+		Vector2(1, 0), Vector2(-1, 0),
+		Vector2(0, 1), Vector2(0, -1)
+	]
+	
+	for dir in directions:
+		var next = current + dir
+		flood_fill(start, next, visited)
+
+
+func validate_room_connections():
+	for center in room_centers:
+		var visited := {}
+		flood_fill(center, center, visited)

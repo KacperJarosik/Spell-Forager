@@ -1,11 +1,10 @@
-res://Data/battle_globals.gd
-res://Data/entity_data.gd
-res://Scripts/BattleScripts/tile.gd
 res://Scenes/NightScenes/night.tscn
 res://Scenes/NightScenes/corridor.tscn
 res://Scenes/MenuScenes/menu.tscn
-res://Scripts/MenuScripts/menu.gd
-res://Scripts/NightScripts/night.gd
 res://Scenes/NightScenes/ui_night.tscn
 res://Scenes/NightScenes/player_night.tscn
-res://Scripts/NightScripts/player_night.gd
+res://Scripts/NightScripts/night_map.gd
+res://Scripts/MenuScripts/menu.gd
+res://Scripts/NightScripts/night.gd
+res://Scripts/NightScripts/corridor.gd
+res://Scripts/NightScripts/room.gd

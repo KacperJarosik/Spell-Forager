@@ -1,7 +1,17 @@
-[gd_scene load_steps=5 format=3 uid="uid://wy0wlduvikkd"]
+[gd_scene load_steps=15 format=3 uid="uid://wy0wlduvikkd"]
 
 [ext_resource type="Script" uid="uid://cjpnlkhnnujwi" path="res://Scripts/NightScripts/corridor.gd" id="1_ngd1l"]
-[ext_resource type="Texture2D" uid="uid://cj50vgsbr515d" path="res://Sprites/NightSprites/tlo skrolowane.png" id="2_c87wq"]
+[ext_resource type="Texture2D" uid="uid://rmg8xeg75pxt" path="res://Sprites/NightSprites/tlo.png" id="2_fl5sn"]
+[ext_resource type="Texture2D" uid="uid://d0be2hy55wqyg" path="res://Sprites/NightSprites/ksiezyc.png" id="3_kkrrm"]
+[ext_resource type="Texture2D" uid="uid://ba376yjo1dftb" path="res://Sprites/NightSprites/jasne.png" id="4_8537i"]
+[ext_resource type="Texture2D" uid="uid://dge5shkx4215q" path="res://Sprites/NightSprites/niebieskie.png" id="5_hrv5v"]
+[ext_resource type="Texture2D" uid="uid://otn6effm80ty" path="res://Sprites/NightSprites/light 1.png" id="6_jj2ta"]
+[ext_resource type="Texture2D" uid="uid://ce0a7mlf1yr6x" path="res://Sprites/NightSprites/szare.png" id="7_hrv5v"]
+[ext_resource type="Texture2D" uid="uid://5cqgqki4itn0" path="res://Sprites/NightSprites/light 2.png" id="8_p47de"]
+[ext_resource type="Texture2D" uid="uid://doo7gu8s1bchx" path="res://Sprites/NightSprites/granatowe.png" id="9_fxv7h"]
+[ext_resource type="Texture2D" uid="uid://dqyql12mxodsu" path="res://Sprites/NightSprites/zielone.png" id="10_oq2oq"]
+[ext_resource type="Texture2D" uid="uid://bkkadve565ibg" path="res://Sprites/NightSprites/path.png" id="11_xb7jm"]
+[ext_resource type="Texture2D" uid="uid://cgo8jxixey18u" path="res://Sprites/NightSprites/zielone_dol.png" id="12_a3e3i"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_c87wq"]
 b = Vector2(0, 1080)
@@ -15,13 +25,99 @@ script = ExtResource("1_ngd1l")
 [node name="ParallaxBackground" type="ParallaxBackground" parent="."]
 scroll_ignore_camera_zoom = true
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="Background" type="ParallaxLayer" parent="ParallaxBackground"]
 motion_mirroring = Vector2(8640, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Background"]
 position = Vector2(4320, 540)
 scale = Vector2(6, 6)
-texture = ExtResource("2_c87wq")
+texture = ExtResource("2_fl5sn")
+
+[node name="Stars" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(8640, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Stars"]
+position = Vector2(4320, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("3_kkrrm")
+
+[node name="LightBlue" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.4, 0.4)
+motion_mirroring = Vector2(8640, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/LightBlue"]
+position = Vector2(4320, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("4_8537i")
+
+[node name="Blue" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.6, 0.6)
+motion_mirroring = Vector2(8640, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Blue"]
+position = Vector2(4320, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("5_hrv5v")
+
+[node name="Light1" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.6, 0.6)
+motion_mirroring = Vector2(8640, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Light1"]
+position = Vector2(4320, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("8_p47de")
+
+[node name="Gray" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.8, 0.8)
+motion_mirroring = Vector2(8640, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Gray"]
+position = Vector2(4320, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("7_hrv5v")
+
+[node name="Light2" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.8, 0.8)
+motion_mirroring = Vector2(8640, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Light2"]
+position = Vector2(4320, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("6_jj2ta")
+
+[node name="DarkBlue" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(8640, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/DarkBlue"]
+position = Vector2(4320, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("9_fxv7h")
+
+[node name="GrassUpper" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(8640, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/GrassUpper"]
+position = Vector2(4320, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("10_oq2oq")
+
+[node name="Path" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(8640, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Path"]
+position = Vector2(4320, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("11_xb7jm")
+
+[node name="GrassBottom" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(8640, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/GrassBottom"]
+position = Vector2(4320, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("12_a3e3i")
 
 [node name="LeftWall" type="StaticBody2D" parent="."]
 

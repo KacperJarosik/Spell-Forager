@@ -32,13 +32,14 @@ func _process(delta: float) -> void:
 		miniMap.draw_tile(currentRoom, Color.BLUE)
 
 
-
 func _on_room_clicked(room: Vector2):
 	if inFinishedRoom:
 		var isConnectedRoom = false
+		var corridorSize = 0
 		for connection in connections:
 			if room in connection and currentRoom in connection:
 				isConnectedRoom = true
+				corridorSize = get_manhattan_distance(room, currentRoom)
 		
 		if isConnectedRoom:
 			inFinishedRoom = false
@@ -47,6 +48,7 @@ func _on_room_clicked(room: Vector2):
 			nextRoom = room
 			corridorInstance = corridorScene.instantiate()
 			corridorInstance.exited_corridor.connect(_on_corridor_exited)
+			corridorInstance.size = int(corridorSize / 3)
 			self.remove_child(roomInstance)
 			self.add_child(corridorInstance)
 			for room_ in rooms:
@@ -77,3 +79,7 @@ func _on_room_complition():
 	for room in rooms:
 		if room[1] == currentRoom:
 			room[0] = true
+
+
+func get_manhattan_distance(a: Vector2, b: Vector2) -> int:
+	return abs(a.x - b.x) + abs(a.y - b.y)
