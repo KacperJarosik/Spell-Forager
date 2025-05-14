@@ -60,6 +60,7 @@ offset_bottom = 39.0
 text = "end night"
 
 [node name="EndFight" type="Button" parent="."]
+layout_mode = 0
 offset_left = 93.0
 offset_right = 175.0
 offset_bottom = 39.0

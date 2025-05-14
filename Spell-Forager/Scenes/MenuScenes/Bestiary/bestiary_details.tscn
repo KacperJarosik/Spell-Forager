@@ -17,70 +17,77 @@ offset_right = 1532.0
 offset_bottom = 864.0
 theme_override_constants/separation = 50
 
-[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer"]
+[node name="LeftPage" type="HBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PreviousEnemy" type="Button" parent="HBoxContainer/LeftPage"]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/LeftPage"]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/LeftPage/MarginContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="CenterContainer" type="CenterContainer" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+[node name="CenterContainer" type="CenterContainer" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 6.5
 
-[node name="TextureRect" type="TextureRect" parent="HBoxContainer/MarginContainer/VBoxContainer/CenterContainer"]
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/CenterContainer"]
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 3.5
 
-[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
 
-[node name="Easy" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer"]
+[node name="Easy" type="Button" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "łatwy"
 
-[node name="Medium" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer"]
+[node name="Medium" type="Button" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "średni"
 
-[node name="Hard" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer"]
+[node name="Hard" type="Button" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "trudny"
 
-[node name="GridContainer" type="GridContainer" parent="HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer"]
+[node name="GridContainer" type="GridContainer" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 8.0
 columns = 2
 
-[node name="Health" type="Label" parent="HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/GridContainer"]
+[node name="Health" type="Label" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/GridContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="BleedRes" type="Label" parent="HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/GridContainer"]
+[node name="BleedRes" type="Label" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/GridContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="PoisonRes" type="Label" parent="HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/GridContainer"]
+[node name="PoisonRes" type="Label" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/GridContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="MoveRes" type="Label" parent="HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/GridContainer"]
+[node name="MoveRes" type="Label" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/GridContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3

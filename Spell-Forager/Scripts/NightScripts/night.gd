@@ -15,6 +15,7 @@ var currentRoom: Vector2
 var nextRoom: Vector2
 var lastRoom: Vector2
 var inFinishedRoom = true
+var drewCurrentRoomTile = false
 var roomInstance: Node2D
 var corridorInstance: Node2D
 
@@ -31,8 +32,9 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
-	if currentRoom != Vector2(-1, -1):
+	if currentRoom != Vector2(-1, -1) and !drewCurrentRoomTile:
 		miniMap.draw_tile(currentRoom, Color.BLUE)
+		drewCurrentRoomTile = true
 
 
 func _on_room_clicked(room: Vector2):
@@ -54,6 +56,7 @@ func _on_room_clicked(room: Vector2):
 			corridorInstance.size = int(corridorSize / 3)
 			self.remove_child(roomInstance)
 			self.add_child(corridorInstance)
+			drewCurrentRoomTile = false
 			for room_ in rooms:
 				if room_[0]:
 					miniMap.draw_tile(room_[1], Color.GREEN)

@@ -7,7 +7,7 @@ extends Control
 @export var regionName = null
 @export var page = 0
 
-signal slot_clicked(enemy: Array, id: int)
+signal slot_clicked(enemy: Array, id: int, region: String)
 
 var enemies = []
 var leftSlots: Array = []
@@ -66,4 +66,4 @@ func _on_slot_clicked(id: int) -> void:
 			if enemies[id][0] in difficulty:
 				enemyWithTiers.append(difficulty[enemies[id][0]])
 	if enemyWithTiers.size() > 0:
-		slot_clicked.emit(enemyWithTiers, id)
+		slot_clicked.emit(enemyWithTiers, id, regionName)

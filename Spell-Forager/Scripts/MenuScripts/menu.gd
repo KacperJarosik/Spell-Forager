@@ -14,6 +14,7 @@ extends Control
 func _ready() -> void:
 	forestBestiaryInstance.regionName = EntityData.REGION.forrest
 	forestBestiaryInstance.slot_clicked.connect(_on_bestiary_details_pressed)
+	bestiaryDeatailsInstance.change_enemy.connect(_on_enemy_change)
 	book.add_child(forestBestiaryInstance)
 	book.add_child(bestiaryDeatailsInstance)
 	_hide_everything()
@@ -57,8 +58,14 @@ func _on_quit_press():
 	get_tree().quit()
 
 
-func _on_bestiary_details_pressed(enemy: Array, id: int):
+func _on_bestiary_details_pressed(enemy: Array, id: int, region):
 	_hide_everything()
 	bestiaryDeatailsInstance.enemyId = id
 	bestiaryDeatailsInstance.tiers = enemy
+	bestiaryDeatailsInstance.region = region
 	bestiaryDeatailsInstance.visible = true
+
+
+func _on_enemy_change(id: int, region):
+	if region == EntityData.REGION.forrest:
+		forestBestiaryInstance._on_slot_clicked(id)
