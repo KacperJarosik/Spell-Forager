@@ -1,6 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://bs5hxulkh2lnf"]
+[gd_scene load_steps=3 format=3 uid="uid://bs5hxulkh2lnf"]
 
 [ext_resource type="PackedScene" uid="uid://cpxbd0pp1lrrl" path="res://Scenes/NightScenes/night_map.tscn" id="1_teymk"]
+[ext_resource type="Script" uid="uid://bg2r81s0r5fej" path="res://Scripts/NightScripts/ui_night.gd" id="1_y7d5d"]
 
 [node name="UiNight" type="Control"]
 custom_minimum_size = Vector2(1920, 1080)
@@ -10,6 +11,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_y7d5d")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
 custom_minimum_size = Vector2(0, 200)
@@ -50,3 +52,15 @@ size_flags_horizontal = 3
 
 [node name="NightMap" parent="HBoxContainer/Panel3" instance=ExtResource("1_teymk")]
 layout_mode = 2
+
+[node name="Quit" type="Button" parent="."]
+layout_mode = 0
+offset_right = 59.0
+offset_bottom = 39.0
+text = "end night"
+
+[node name="EndFight" type="Button" parent="."]
+offset_left = 93.0
+offset_right = 175.0
+offset_bottom = 39.0
+text = "end fight"

@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://464b5ra3er86"]
+
+[ext_resource type="PackedScene" uid="uid://bs5hxulkh2lnf" path="res://Scenes/NightScenes/ui_night.tscn" id="1_dkr5q"]
+[ext_resource type="Script" uid="uid://c24knn6rl4agq" path="res://Scripts/NightScripts/night.gd" id="1_du13b"]
+[ext_resource type="PackedScene" uid="uid://c3twv6h58ffnb" path="res://Scenes/MenuScenes/menu.tscn" id="3_du13b"]
+
+[node name="Night" type="Node2D"]
+script = ExtResource("1_du13b")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="UiNight" parent="CanvasLayer" instance=ExtResource("1_dkr5q")]
+show_behind_parent = true
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+grow_horizontal = 1
+grow_vertical = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Menu" parent="CanvasLayer" instance=ExtResource("3_du13b")]
+visible = false
+z_index = 1

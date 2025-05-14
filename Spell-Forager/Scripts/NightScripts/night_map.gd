@@ -173,7 +173,9 @@ func flood_fill(start: Vector2, current: Vector2, visited: Dictionary):
 	if visited.has(current) or not tile_map.has(current):
 		return
 	visited[current] = true
-	if current in room_centers and [start, current] not in connections and start != current:
+	if current in room_centers and start != current:
+		if [start, current] in connections:
+			return
 		connections.append([start, current])
 		return
 	

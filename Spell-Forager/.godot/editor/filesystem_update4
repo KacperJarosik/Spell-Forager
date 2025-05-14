@@ -8,3 +8,10 @@ res://Scripts/MenuScripts/menu.gd
 res://Scripts/NightScripts/night.gd
 res://Scripts/NightScripts/corridor.gd
 res://Scripts/NightScripts/room.gd
+res://Scripts/NightScripts/player_night.gd
+res://Scripts/NightScripts/ui_night.gd
+res://Scripts/MainMap/portal.gd
+res://Assets/MainMapAssets/MainMapTileSet.tres
+res://Scripts/NightScripts/enemy_night.gd
+res://Scenes/NightScenes/enemy_night.tscn
+res://Scenes/NightScenes/room.tscn

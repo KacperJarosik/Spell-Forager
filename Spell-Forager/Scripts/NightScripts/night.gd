@@ -1,9 +1,12 @@
 extends Node2D
 
+@onready var ui = $CanvasLayer/UiNight
 @onready var miniMap = $CanvasLayer/UiNight/HBoxContainer/Panel3/NightMap
 @onready var menu = $CanvasLayer/Menu
 @onready var corridorScene = preload("res://Scenes/NightScenes/corridor.tscn")
 @onready var roomScene = preload("res://Scenes/NightScenes/room.tscn")
+@onready var mainMapScene = preload("res://Scenes/MainMapScenes/main_map.tscn")
+@onready var enemyNightScene = preload("res://Scenes/NightScenes/enemy_night.tscn")
 
 var inRoom = true
 var rooms = []
@@ -17,13 +20,13 @@ var corridorInstance: Node2D
 
 
 func _ready() -> void:
+	ui.quit_pressed.connect(_end_night)
+	ui.end_fight_pressed.connect(_on_fast_end_combat)
 	miniMap.clicked_room.connect(_on_room_clicked)
 	rooms = miniMap.rooms
 	connections = miniMap.connections
-	rooms[0][0] = true
-	currentRoom = rooms[0][1]
-	roomInstance = roomScene.instantiate()
-	self.add_child(roomInstance)
+	_on_room_entered(rooms[0][1])
+	_on_room_complition()
 	menu.z_index = 100
 
 
@@ -37,7 +40,7 @@ func _on_room_clicked(room: Vector2):
 		var isConnectedRoom = false
 		var corridorSize = 0
 		for connection in connections:
-			if room in connection and currentRoom in connection:
+			if room in connection and currentRoom in connection and currentRoom != room:
 				isConnectedRoom = true
 				corridorSize = get_manhattan_distance(room, currentRoom)
 		
@@ -59,19 +62,11 @@ func _on_room_clicked(room: Vector2):
 		
 		
 func _on_corridor_exited(side):
-	if side == 0:
-		currentRoom = lastRoom
-	else:
-		currentRoom = nextRoom
-		_on_room_complition()
-	
-	for room in rooms:
-		if room[0] and room[1] == currentRoom:
-			inFinishedRoom = true
-			
 	self.remove_child(corridorInstance)
-	roomInstance = roomScene.instantiate()
-	self.add_child(roomInstance)
+	if side == 0:
+		_on_room_entered(lastRoom)
+	else:
+		_on_room_entered(nextRoom)
 		
 
 func _on_room_complition():
@@ -81,5 +76,30 @@ func _on_room_complition():
 			room[0] = true
 
 
+func _on_room_entered(room: Vector2):
+	currentRoom = room
+	roomInstance = roomScene.instantiate()
+	roomInstance.encounter_ended.connect(_on_room_complition)
+	for room_ in rooms:
+		if currentRoom == room_[1] and room_[0]:
+			inFinishedRoom = true
+	if !inFinishedRoom:
+		var enemy = enemyNightScene.instantiate()
+		enemy.position = Vector2(1000, 800)
+		roomInstance.add_child(enemy) 
+	self.add_child(roomInstance)
+
+
+func _on_fast_end_combat():
+	if has_node("Room"):
+		get_node("Room")._on_end_combat()
+	elif has_node("Corridor"):
+		get_node("Corridor")._on_end_combat()
+
+
 func get_manhattan_distance(a: Vector2, b: Vector2) -> int:
 	return abs(a.x - b.x) + abs(a.y - b.y)
+
+
+func _end_night():
+	get_tree().change_scene_to_packed(mainMapScene)

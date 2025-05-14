@@ -1,6 +1,6 @@
+Button
 PanelContainer
 CenterContainer
-Button
 CanvasLayer
 Panel
 HBoxContainer
@@ -12,4 +12,3 @@ GridContainer
 Label
 TextureRect
 VBoxContainer
-Control

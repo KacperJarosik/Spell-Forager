@@ -5,8 +5,12 @@ extends CharacterBody2D
 @onready var player = null
 var direction = Vector2(1, 0)
 
+signal encounter()
+
+
 func _ready() -> void:
 	randomize()
+
 
 func _physics_process(delta: float) -> void:
 	if player != null:
@@ -35,4 +39,4 @@ func _on_timer_timeout() -> void:
 
 func _on_encounter_body_entered(body: Node2D) -> void:
 	if body == player:
-		print("Encounter")
+		encounter.emit()

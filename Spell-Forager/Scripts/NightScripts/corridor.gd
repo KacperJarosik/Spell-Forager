@@ -11,7 +11,6 @@ signal exited_corridor(side: int)
 func _ready() -> void:
 	playerInstance.cameraLimit = 1920 * size
 	playerInstance.position = Vector2(400, 800)
-	print(size)
 	self.add_child(playerInstance)
 
 
