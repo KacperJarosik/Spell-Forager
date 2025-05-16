@@ -1,7 +1,8 @@
-[gd_scene load_steps=8 format=3 uid="uid://bet1d1therr04"]
+[gd_scene load_steps=9 format=3 uid="uid://bet1d1therr04"]
 
 [ext_resource type="Script" uid="uid://mjwr4jf3j17t" path="res://Scripts/MainMap/Collectable Objects/seashell/red_seashell.gd" id="1_7i8ry"]
 [ext_resource type="Texture2D" uid="uid://dcslb00r3p18i" path="res://Assets/MainMapAssets/collectable.png" id="2_nhvaf"]
+[ext_resource type="AudioStream" uid="uid://68ssq2x5xsre" path="res://Assets/MainMapAssets/item_pickup6.ogg" id="3_nhvaf"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
 
@@ -57,6 +58,11 @@ wait_time = 2.0
 
 [node name="Marker2D" type="Marker2D" parent="."]
 position = Vector2(0, 6)
+
+[node name="Pickup_sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_nhvaf")
+volume_db = 4.0
+bus = &"SFX"
 
 [connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
 [connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]

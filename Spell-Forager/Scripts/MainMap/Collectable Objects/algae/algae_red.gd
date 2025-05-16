@@ -31,24 +31,18 @@ func _process(delta: float) -> void:
 				$AnimatedSprite2D.material = shader_material
 
 			if Input.is_action_just_pressed("Interaction"):
+				$Pickup_sound.play()
 				state = "state0"
-				var choice = randi() % 8
-				if choice == 0:
-					drop_algae()
-				elif choice == 1:
-					drop_bottle()
-				elif choice == 2:
-					drop_can()
-				elif choice == 3:
-					drop_fish1()
-				elif choice == 4:
-					drop_fish2()
-				elif choice == 5:
-					drop_fish3()
-				elif choice == 6:
-					drop_fish4()
-				else:
-					drop_shoe()
+				match randi() % 8:
+					0: drop_algae()
+					1: drop_bottle()
+					2: drop_can()
+					3: drop_fish1()
+					4: drop_fish2()
+					5: drop_fish3()
+					6: drop_fish4()
+					7: drop_shoe()
+					
 				$AnimatedSprite2D.material = null  # Usuń efekt shaderowy
 				
 func _on_pickable_area_body_entered(body: Node2D) -> void:

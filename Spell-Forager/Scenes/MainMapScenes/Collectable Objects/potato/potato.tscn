@@ -1,8 +1,9 @@
-[gd_scene load_steps=10 format=3 uid="uid://dp5rcd55xipb2"]
+[gd_scene load_steps=11 format=3 uid="uid://dp5rcd55xipb2"]
 
 [ext_resource type="Script" uid="uid://bnm341jdthjpc" path="res://Scripts/MainMap/Collectable Objects/potato/potato.gd" id="1_h6h0m"]
 [ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_ofwnb"]
 [ext_resource type="Texture2D" uid="uid://2308v5is0vcs" path="res://Assets/MainMapAssets/potato.png" id="3_ofwnb"]
+[ext_resource type="AudioStream" uid="uid://68ssq2x5xsre" path="res://Assets/MainMapAssets/item_pickup6.ogg" id="4_q5txw"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
 
@@ -68,6 +69,11 @@ shape = SubResource("CircleShape2D_p3we2")
 wait_time = 2.0
 
 [node name="Marker2D" type="Marker2D" parent="."]
+
+[node name="Pickup_sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_q5txw")
+volume_db = 4.0
+bus = &"SFX"
 
 [connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
 [connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
