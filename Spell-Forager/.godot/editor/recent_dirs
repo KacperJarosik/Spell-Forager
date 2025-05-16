@@ -1,3 +1,4 @@
+res://Scenes/MainMapScenes
 res://Scripts/MainMap/Collectable Objects/seashell
 res://Assets/MainMapAssets
 res://Scripts/MainMap/Collectable Objects/bush
@@ -5,7 +6,6 @@ res://Scripts/MainMap/Collectable Objects/tree
 res://Scripts/MainMap
 res://Scripts/MainMap/Collectable Objects/algae
 res://Scripts/MainMap/Collectable Objects/algae/collectable
-res://Scenes/MainMapScenes
 res://Scripts/MainMap/Collectable Objects/beetroot
 res://Scripts/MainMap/Collectable Objects/potato
 res://Scripts/MainMap/Collectable Objects/parsley

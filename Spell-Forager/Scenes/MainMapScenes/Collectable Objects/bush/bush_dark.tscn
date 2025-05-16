@@ -1,7 +1,8 @@
-[gd_scene load_steps=9 format=3 uid="uid://dwleieicphvyq"]
+[gd_scene load_steps=10 format=3 uid="uid://dwleieicphvyq"]
 
 [ext_resource type="Script" uid="uid://rv4jm2bjw4ke" path="res://Scripts/MainMap/Collectable Objects/bush/bush_dark.gd" id="1_ny4q4"]
 [ext_resource type="Texture2D" uid="uid://dcslb00r3p18i" path="res://Assets/MainMapAssets/collectable.png" id="2_c44d8"]
+[ext_resource type="AudioStream" uid="uid://cyu4bj1b3bk4a" path="res://Assets/MainMapAssets/bush_looting4.ogg" id="3_c44d8"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
 
@@ -67,6 +68,12 @@ wait_time = 2.0
 
 [node name="Marker2D" type="Marker2D" parent="."]
 position = Vector2(0, 3)
+
+[node name="Pickup_sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_c44d8")
+volume_db = 4.0
+pitch_scale = 3.0
+bus = &"SFX"
 
 [connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
 [connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
