@@ -1,5 +1,5 @@
-AudioStreamPlayer
 Node2D
+AudioStreamPlayer
 CollisionShape2D
 StaticBody2D
 TileMapLayer
