@@ -1,15 +1,12 @@
-res://Scenes/MenuScenes/Bestiary/bestiary_details.tscn
-res://Assets/MainMapAssets/MainMapTileSet.tres
-res://Scripts/MenuScripts/Bestiary/bestiary.gd
 res://Scenes/NightScenes/night.tscn
+res://Assets/MainMapAssets/MainMapTileSet.tres
 res://Scenes/NightScenes/corridor.tscn
 res://Scenes/MenuScenes/menu.tscn
 res://Scenes/NightScenes/ui_night.tscn
 res://Scenes/NightScenes/player_night.tscn
 res://Scenes/NightScenes/enemy_night.tscn
 res://Scenes/NightScenes/room.tscn
+res://Scenes/MenuScenes/Bestiary/bestiary_details.tscn
 res://Scenes/MenuScenes/Bestiary/bestiary.tscn
 res://Scenes/MenuScenes/Bestiary/bestiary_slot.tscn
-res://Scripts/MenuScripts/Bestiary/bestiary_details.gd
 res://Scripts/MenuScripts/menu.gd
-res://Scenes/Entity/Opponent/blue_slime.tscn

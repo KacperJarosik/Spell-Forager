@@ -1,9 +1,95 @@
-[gd_scene load_steps=3 format=3 uid="uid://c3twv6h58ffnb"]
+[gd_scene load_steps=21 format=3 uid="uid://c3twv6h58ffnb"]
 
 [ext_resource type="Script" uid="uid://c7k7wscw4pe4e" path="res://Scripts/MenuScripts/menu.gd" id="1_cn5j2"]
+[ext_resource type="Texture2D" uid="uid://d2q1p2orm0v1m" path="res://Sprites/MenuSprites/Book_Open_Close/Close/1.png" id="2_0oo0l"]
+[ext_resource type="Texture2D" uid="uid://bykyvgtbwlhmh" path="res://Sprites/MenuSprites/Book_Open_Close/Open/1.png" id="2_3uixi"]
+[ext_resource type="Texture2D" uid="uid://bvlwci1afu5c0" path="res://Sprites/MenuSprites/Book_Open_Close/Close/2.png" id="3_75g0s"]
+[ext_resource type="Texture2D" uid="uid://b4oreps1ksnyy" path="res://Sprites/MenuSprites/Book_Open_Close/Open/2.png" id="3_bu3kd"]
+[ext_resource type="Texture2D" uid="uid://kxjv26hrrr8v" path="res://Sprites/MenuSprites/Book_Open_Close/Open/3.png" id="4_4aixr"]
+[ext_resource type="Texture2D" uid="uid://cgqc03bw6cums" path="res://Sprites/MenuSprites/Book_Open_Close/Close/3.png" id="4_th2yr"]
+[ext_resource type="Texture2D" uid="uid://dlyt6aik273la" path="res://Sprites/MenuSprites/Book_Open_Close/Close/4.png" id="5_l4na4"]
+[ext_resource type="Texture2D" uid="uid://cr5ad1vh5jl1i" path="res://Sprites/MenuSprites/Book_Open_Close/Open/4.png" id="5_pt0n1"]
+[ext_resource type="Texture2D" uid="uid://b8lbkenrrgtl7" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/1.png" id="6_d40bs"]
+[ext_resource type="Texture2D" uid="uid://grw5wow3d4cx" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/2.png" id="7_sn7jt"]
+[ext_resource type="Texture2D" uid="uid://d1jxrig5j5kkv" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/3.png" id="8_67irj"]
+[ext_resource type="Texture2D" uid="uid://bhyn752l0tfro" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/4.png" id="9_f15kd"]
+[ext_resource type="Texture2D" uid="uid://cwk2m7f82cy43" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/5.png" id="10_5hn3d"]
+[ext_resource type="Texture2D" uid="uid://d1eo7jjeiu40u" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/6.png" id="11_v34tp"]
+[ext_resource type="Texture2D" uid="uid://cmt4x7ynvl7sm" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/7.png" id="12_6o8w1"]
+[ext_resource type="Texture2D" uid="uid://caimyvd6dpl2k" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/8.png" id="13_1xsk7"]
+[ext_resource type="Texture2D" uid="uid://c55fbqf83bl0d" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/9.png" id="14_5vbbm"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3uixi"]
 bg_color = Color(0, 0, 0, 0.294118)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0oo0l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_0oo0l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_75g0s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_th2yr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_l4na4")
+}],
+"loop": false,
+"name": &"close_book",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_d40bs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_sn7jt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_67irj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_f15kd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5hn3d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_v34tp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_6o8w1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_1xsk7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_5vbbm")
+}],
+"loop": false,
+"name": &"flip_left",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_3uixi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_bu3kd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4aixr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_pt0n1")
+}],
+"loop": false,
+"name": &"open_book",
+"speed": 10.0
+}]
 
 [node name="Menu" type="Control"]
 layout_mode = 3
@@ -25,10 +111,16 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_3uixi")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
 layout_mode = 0
-offset_left = 192.0
+offset_left = 240.0
 offset_top = 108.0
-offset_right = 1824.0
-offset_bottom = 972.0
+offset_right = 1740.0
+offset_bottom = 948.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="HBoxContainer"]
+position = Vector2(700, 370)
+scale = Vector2(2.2, 2.2)
+sprite_frames = SubResource("SpriteFrames_0oo0l")
+animation = &"flip_left"
 
 [node name="Book" type="Panel" parent="HBoxContainer"]
 layout_mode = 2
