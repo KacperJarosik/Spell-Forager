@@ -1,13 +1,13 @@
 extends Control
 
 @onready var bestiarySlot = preload("res://Scenes/MenuScenes/Bestiary/bestiary_slot.tscn")
-@onready var leftPage = $HBoxContainer/LeftPage
-@onready var rightPage = $HBoxContainer/RightPage
+@onready var leftPage = $MarginContainer/HBoxContainer/LeftPage
+@onready var rightPage = $MarginContainer/HBoxContainer/RightPage
 
 @export var regionName = null
 @export var page = 0
 
-signal slot_clicked(enemy: Array, id: int, region: String)
+signal slot_clicked(enemy: Array, id: int, region: String, bestiarySize: int)
 
 var enemies = []
 var leftSlots: Array = []
@@ -66,4 +66,4 @@ func _on_slot_clicked(id: int) -> void:
 			if enemies[id][0] in difficulty:
 				enemyWithTiers.append(difficulty[enemies[id][0]])
 	if enemyWithTiers.size() > 0:
-		slot_clicked.emit(enemyWithTiers, id, regionName)
+		slot_clicked.emit(enemyWithTiers, id, regionName, enemies.size())

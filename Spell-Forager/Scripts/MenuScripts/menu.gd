@@ -9,11 +9,14 @@ extends Control
 @onready var quitButton = $HBoxContainer/MarginContainer/VBoxContainer/Quit
 @onready var book = $HBoxContainer/Book
 @onready var animatedSprite = $HBoxContainer/AnimatedSprite2D
+@onready var animatedSpriteTabs = $HBoxContainer/AnimatedSpriteTabs
 @onready var forestBestiaryInstance = preload("res://Scenes/MenuScenes/Bestiary/bestiary.tscn").instantiate()
 @onready var bestiaryDeatailsInstance = preload("res://Scenes/MenuScenes/Bestiary/bestiary_details.tscn").instantiate()
 
 var lastOpenPage = "SETTINGS"
 var justOpened = false
+var animationRunning = false
+var isClosing = false
 
 
 func _ready() -> void:
@@ -27,6 +30,7 @@ func _ready() -> void:
 	settingsButton.pressed.connect(_on_settings_press)
 	inventoryButton.pressed.connect(_on_inventory_press)
 	quitButton.pressed.connect(_on_quit_press)
+	animatedSpriteTabs.visible = false
 
 
 func _process(delta: float) -> void:
@@ -36,22 +40,41 @@ func _process(delta: float) -> void:
 
 func hide_book():
 	self.visible = false
+	animationRunning = false
+		
+		
+func close_book():
+	animationRunning = false
+	animatedSpriteTabs.visible = false
+	animatedSprite.play("close_book")
+	animationRunning = true
+	animatedSprite.animation_finished.connect(hide_book, CONNECT_ONE_SHOT)
 		
 
 func open_close_book():
 	if self.visible:
 		_hide_everything()
-		animatedSprite.play("close_book")
-		animatedSprite.animation_finished.connect(hide_book, CONNECT_ONE_SHOT)
+		isClosing = true
+		animatedSpriteTabs.play("disappear_tabs")
+		animationRunning = true
+		animatedSpriteTabs.animation_finished.connect(close_book, CONNECT_ONE_SHOT)
 	else:
+		isClosing = false
 		justOpened = true
 		self.visible = true
 		animatedSprite.play("open_book")
+		animationRunning = true
 		animatedSprite.animation_finished.connect(open_last_page, CONNECT_ONE_SHOT)
 	
 	
 func open_last_page():
-	if lastOpenPage == "FOREST":
+	animationRunning = false
+	animatedSpriteTabs.visible = true
+	animatedSpriteTabs.play("appear_tabs")
+	animationRunning = true
+	await animatedSpriteTabs.animation_finished
+	animationRunning = false
+	if lastOpenPage == "FOREST" or lastOpenPage == "FOREST_DETAILS":
 		_on_forest_press()
 	elif lastOpenPage == "SETTINGS":
 		_on_settings_press()
@@ -61,6 +84,7 @@ func open_last_page():
 	
 	
 func set_visible_last_page():
+	animationRunning = false
 	if lastOpenPage == "FOREST":
 		forestBestiaryInstance.visible = true
 	elif lastOpenPage == "SETTINGS":
@@ -75,37 +99,42 @@ func _hide_everything():
 
 
 func _on_forest_press():
-	if lastOpenPage == "FOREST" and !justOpened:
-		print(lastOpenPage, justOpened)
-		pass
+	if (lastOpenPage == "FOREST" and !justOpened) or animationRunning or isClosing:
+		return
 	_hide_everything()
+	animatedSpriteTabs.play("selected_forest")
 	lastOpenPage = "FOREST"
 	if !justOpened:
 		animatedSprite.play("flip_left")
+		animationRunning = true
 		animatedSprite.animation_finished.connect(set_visible_last_page, CONNECT_ONE_SHOT)
 	else:
 		set_visible_last_page()
 
 
 func _on_settings_press():
-	if lastOpenPage == "SETTINGS" and !justOpened:
-		pass
+	if (lastOpenPage == "SETTINGS" and !justOpened) or animationRunning or isClosing:
+		return
 	_hide_everything()
+	animatedSpriteTabs.play("selected_settings")
 	lastOpenPage = "SETTINGS"
 	if !justOpened:
 		animatedSprite.play("flip_left")
+		animationRunning = true
 		animatedSprite.animation_finished.connect(set_visible_last_page, CONNECT_ONE_SHOT)
 	else:
 		set_visible_last_page()
 
 
 func _on_inventory_press():
-	if lastOpenPage == "INVENTORY" and !justOpened:
-		pass
+	if (lastOpenPage == "INVENTORY" and !justOpened) or animationRunning or isClosing:
+		return
 	_hide_everything()
+	animatedSpriteTabs.play("selected_inventory")
 	lastOpenPage = "INVENTORY"
 	if !justOpened:
 		animatedSprite.play("flip_left")
+		animationRunning = true
 		animatedSprite.animation_finished.connect(set_visible_last_page, CONNECT_ONE_SHOT)
 	else:
 		set_visible_last_page()
@@ -115,16 +144,31 @@ func _on_quit_press():
 	get_tree().quit()
 
 
-func _on_bestiary_details_pressed(enemy: Array, id: int, region):
+func _on_bestiary_details_pressed(enemy: Array, id: int, region, size: int):
 	_hide_everything()
 	if region == EntityData.REGION.forrest:
-		region == "FORREST"
+		lastOpenPage = "FOREST_DETAILS"
+	animatedSprite.play("flip_left")
+	animationRunning = true
+	await animatedSprite.animation_finished
+	animationRunning = false
 	bestiaryDeatailsInstance.enemyId = id
 	bestiaryDeatailsInstance.tiers = enemy
 	bestiaryDeatailsInstance.region = region
+	bestiaryDeatailsInstance.bestiarySize = size
 	bestiaryDeatailsInstance.visible = true
 
 
 func _on_enemy_change(id: int, region):
+	var currentEnemy = bestiaryDeatailsInstance.enemyId
+	_hide_everything()
 	if region == EntityData.REGION.forrest:
 		forestBestiaryInstance._on_slot_clicked(id)
+	
+	bestiaryDeatailsInstance.visible = false
+	if currentEnemy > id:
+		animatedSprite.play("flip_right")
+	else:
+		animatedSprite.play("flip_left")
+	await animatedSprite.animation_finished
+	bestiaryDeatailsInstance.visible = true

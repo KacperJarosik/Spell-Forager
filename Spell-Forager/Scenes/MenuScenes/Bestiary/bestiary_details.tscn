@@ -1,6 +1,54 @@
-[gd_scene load_steps=2 format=3 uid="uid://bvgf61jfbsjdb"]
+[gd_scene load_steps=24 format=3 uid="uid://bvgf61jfbsjdb"]
 
 [ext_resource type="Script" uid="uid://bk0ivqwko4xhf" path="res://Scripts/MenuScripts/Bestiary/bestiary_details.gd" id="1_qrj5h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qrj5h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fwedo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_isxdu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v5c2w"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xyxht"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_53vxy"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d12nf"]
+bg_color = Color(1, 1, 1, 0.709804)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xoesk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mx3e8"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_78s2o"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ynk3x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tcats"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pbq23"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_72arq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7mm3j"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s35up"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mlwl6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gjklt"]
+bg_color = Color(1, 1, 1, 0.705882)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7k7if"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qrj5h"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6td7v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d12nf"]
 
 [node name="BestiaryDetails" type="Control"]
 layout_mode = 3
@@ -13,8 +61,8 @@ script = ExtResource("1_qrj5h")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
 layout_mode = 0
-offset_right = 1532.0
-offset_bottom = 864.0
+offset_right = 1400.0
+offset_bottom = 840.0
 theme_override_constants/separation = 50
 
 [node name="LeftPage" type="HBoxContainer" parent="HBoxContainer"]
@@ -22,7 +70,19 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="PreviousEnemy" type="Button" parent="HBoxContainer/LeftPage"]
+custom_minimum_size = Vector2(15, 0)
 layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qrj5h")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_fwedo")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_isxdu")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_v5c2w")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_xyxht")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_53vxy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d12nf")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_xoesk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mx3e8")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_78s2o")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ynk3x")
 
 [node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/LeftPage"]
 layout_mode = 2
@@ -101,4 +161,16 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="NextEnemy" type="Button" parent="HBoxContainer/RightPage"]
+custom_minimum_size = Vector2(15, 0)
 layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_tcats")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_pbq23")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_72arq")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_7mm3j")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_s35up")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_mlwl6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gjklt")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_7k7if")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qrj5h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_6td7v")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_d12nf")

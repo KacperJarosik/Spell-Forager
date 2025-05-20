@@ -22,7 +22,6 @@ func _process(delta: float) -> void:
 
 
 func _on_encounter():
-	print("encounter")
 	playerInstance.visible = false
 	enemyNode.visible = false
 	add_child(combatInstance)
@@ -33,4 +32,3 @@ func _on_end_combat():
 	remove_child(enemyNode)
 	playerInstance.visible = true
 	encounter_ended.emit()
-	print("encounter ended")

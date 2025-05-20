@@ -3,6 +3,7 @@ extends Control
 @export var enemyId: int = -1
 @export var tiers: Array
 @export var region = null
+@export var bestiarySize: int
 
 @onready var healthLabel = $HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/GridContainer/Health
 @onready var bleedResLabel = $HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/GridContainer/BleedRes
@@ -47,4 +48,5 @@ func _on_previous_button_click():
 		
 		
 func _on_next_button_click():
-	change_enemy.emit(enemyId + 1, region)
+	if enemyId + 1 < bestiarySize:
+		change_enemy.emit(enemyId + 1, region)

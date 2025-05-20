@@ -24,10 +24,10 @@ size_flags_vertical = 3
 script = ExtResource("1_hs77b")
 
 [node name="Panel" type="Panel" parent="."]
-custom_minimum_size = Vector2(234, 400)
+custom_minimum_size = Vector2(220, 370)
 layout_mode = 1
-offset_right = 234.0
-offset_bottom = 400.0
+offset_right = 220.0
+offset_bottom = 370.0
 mouse_filter = 1
 theme_override_styles/panel = SubResource("StyleBoxFlat_hs77b")
 

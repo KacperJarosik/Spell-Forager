@@ -9,4 +9,8 @@ res://Scenes/NightScenes/room.tscn
 res://Scenes/MenuScenes/Bestiary/bestiary_details.tscn
 res://Scenes/MenuScenes/Bestiary/bestiary.tscn
 res://Scenes/MenuScenes/Bestiary/bestiary_slot.tscn
+res://Scripts/MenuScripts/Bestiary/bestiary.gd
 res://Scripts/MenuScripts/menu.gd
+res://Scripts/MenuScripts/Bestiary/bestiary_details.gd
+res://Scripts/NightScripts/room.gd
+res://Scripts/NightScripts/corridor.gd

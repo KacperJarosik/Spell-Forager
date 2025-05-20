@@ -28,3 +28,7 @@ func move_right_wall(corridorSize: int):
 	if shape is SegmentShape2D:
 		shape.a = Vector2(corridorSize * 1920, 0)
 		shape.b = Vector2(corridorSize * 1920, 1080)
+
+
+func _on_end_combat():
+	pass
