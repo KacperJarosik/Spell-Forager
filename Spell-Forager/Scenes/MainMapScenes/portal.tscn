@@ -1,0 +1,104 @@
+[gd_scene load_steps=12 format=3 uid="uid://c047exmjyyney"]
+
+[ext_resource type="Script" uid="uid://1qtiuwu6fo5p" path="res://Scripts/MainMap/portal.gd" id="1_7u44p"]
+[ext_resource type="Texture2D" uid="uid://bh266houfiqmn" path="res://Assets/MainMapAssets/portal.png" id="2_qc0pw"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1v46f"]
+atlas = ExtResource("2_qc0pw")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_td15p"]
+atlas = ExtResource("2_qc0pw")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o24af"]
+atlas = ExtResource("2_qc0pw")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g7unt"]
+atlas = ExtResource("2_qc0pw")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i3pyg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1v46f")
+}],
+"loop": true,
+"name": &"activation1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_td15p")
+}],
+"loop": true,
+"name": &"activation2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o24af")
+}],
+"loop": true,
+"name": &"activation_full",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g7unt")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p3we2"]
+radius = 39.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ud6fc"]
+radius = 69.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_apehw"]
+radius = 95.0053
+
+[node name="portal" type="Node2D"]
+z_index = 1
+script = ExtResource("1_7u44p")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+material = SubResource("ShaderMaterial_ha7ij")
+position = Vector2(0, 22)
+sprite_frames = SubResource("SpriteFrames_i3pyg")
+
+[node name="pickable_area" type="Area2D" parent="."]
+visible = false
+position = Vector2(0, 22)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pickable_area"]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_p3we2")
+
+[node name="activate2" type="Area2D" parent="."]
+visible = false
+position = Vector2(0, 22)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="activate2"]
+shape = SubResource("CircleShape2D_ud6fc")
+
+[node name="activate1" type="Area2D" parent="."]
+position = Vector2(0, 22)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="activate1"]
+position = Vector2(0, 4)
+shape = SubResource("CircleShape2D_apehw")
+
+[connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
+[connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
+[connection signal="body_entered" from="activate2" to="." method="_on_activate_2_body_entered"]
+[connection signal="body_exited" from="activate2" to="." method="_on_activate_2_body_exited"]
+[connection signal="body_entered" from="activate1" to="." method="_on_activate_1_body_entered"]
+[connection signal="body_exited" from="activate1" to="." method="_on_activate_1_body_exited"]

@@ -1,0 +1,4 @@
+res://Scenes/MainMapScenes/main_map.tscn
+res://Assets/MainMapAssets/MainMapTileSet.tres
+res://Assets/MainMapAssets/pickable.gdshader
+res://Scenes/MainMapScenes/Collectable Objects/seashell/purple_seashell.tscn

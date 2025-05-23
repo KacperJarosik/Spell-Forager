@@ -1,0 +1,80 @@
+[gd_scene load_steps=10 format=3 uid="uid://bdfsnnepfcf1i"]
+
+[ext_resource type="Script" uid="uid://c5qoo2mdevd1w" path="res://Scripts/MainMap/Collectable Objects/bush/bush_light.gd" id="1_yhflu"]
+[ext_resource type="Texture2D" uid="uid://dcslb00r3p18i" path="res://Assets/MainMapAssets/collectable.png" id="2_1v4df"]
+[ext_resource type="AudioStream" uid="uid://cyu4bj1b3bk4a" path="res://Assets/MainMapAssets/bush_looting4.ogg" id="3_1v4df"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1v4df"]
+atlas = ExtResource("2_1v4df")
+region = Rect2(15, 47, 18, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ion03"]
+atlas = ExtResource("2_1v4df")
+region = Rect2(47, 47, 18, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sxlfx"]
+atlas = ExtResource("2_1v4df")
+region = Rect2(79, 47, 18, 18)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i3pyg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1v4df")
+}],
+"loop": true,
+"name": &"state0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ion03")
+}],
+"loop": true,
+"name": &"state1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sxlfx")
+}],
+"loop": true,
+"name": &"state2",
+"speed": 0.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p3we2"]
+radius = 12.0
+
+[node name="bush_light" type="Node2D"]
+script = ExtResource("1_yhflu")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+material = SubResource("ShaderMaterial_ha7ij")
+position = Vector2(0, 3)
+sprite_frames = SubResource("SpriteFrames_i3pyg")
+animation = &"state2"
+
+[node name="pickable_area" type="Area2D" parent="."]
+position = Vector2(0, 3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pickable_area"]
+shape = SubResource("CircleShape2D_p3we2")
+
+[node name="growth_timer" type="Timer" parent="."]
+wait_time = 2.0
+
+[node name="Marker2D" type="Marker2D" parent="."]
+position = Vector2(0, 3)
+
+[node name="Pickup_sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_1v4df")
+volume_db = 4.0
+pitch_scale = 3.0
+bus = &"SFX"
+
+[connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
+[connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
+[connection signal="timeout" from="growth_timer" to="." method="_on_growth_timer_timeout"]
