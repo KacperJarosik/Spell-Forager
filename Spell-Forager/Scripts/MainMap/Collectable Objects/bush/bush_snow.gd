@@ -13,28 +13,30 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if state == "state0":
-		$AnimatedSprite2D.play("state0")
-	elif state == "state1":
-		$AnimatedSprite2D.play("state1")
-		if player_in_area:
-			# Załaduj shader po UID
-			var shader = load("uid://x1auik81dfgm") as Shader
-			if shader != null:
-				var shader_material = ShaderMaterial.new()
-				shader_material.shader = shader
-				$AnimatedSprite2D.material = shader_material
+	match state:
+		"state0":
+			$AnimatedSprite2D.play("state0")
+		"state1":
+			$AnimatedSprite2D.play("state1")
 
-			if Input.is_action_just_pressed("Interaction"):
-				state = "state0"
-				var choice = randi() % 3
-				if choice == 0:
-					drop_stick()
-				elif choice == 1:
-					drop_snow_leaf()
-				else:
-					drop_snowball()
-				$AnimatedSprite2D.material = null  # Usuń efekt shaderowy
+			if player_in_area:
+				var shader = load("uid://x1auik81dfgm") as Shader
+				if shader:
+					var shader_material = ShaderMaterial.new()
+					shader_material.shader = shader
+					$AnimatedSprite2D.material = shader_material
+
+				if Input.is_action_just_pressed("Interaction"):
+					$Pickup_sound.play()
+					state = "state0"
+
+					match randi() % 3:
+						0: drop_stick()
+						1: drop_snow_leaf()
+						2: drop_snowball()
+
+					$AnimatedSprite2D.material = null
+
 				
 func _on_pickable_area_body_entered(body: Node2D) -> void:
 	if body.has_method("player"):
