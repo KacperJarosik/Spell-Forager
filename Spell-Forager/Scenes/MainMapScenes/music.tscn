@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://i1nlcqe8t43h"]
+
+[ext_resource type="AudioStream" uid="uid://c1wtst0mhwbpg" path="res://Assets/MainMapAssets/Spell Forager OST - Main Menu.mp3" id="1_7n5xp"]
+
+[node name="Music" type="AudioStreamPlayer"]
+stream = ExtResource("1_7n5xp")
+autoplay = true

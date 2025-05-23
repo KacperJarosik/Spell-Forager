@@ -3,18 +3,18 @@
 [ext_resource type="Script" uid="uid://bsn4hgghryhrn" path="res://Scripts/MainMap/Collectable Objects/beetroot/beetroot_collectable.gd" id="1_s4myo"]
 [ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_dlgpb"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_1kcwy"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_s4myo"]
 atlas = ExtResource("2_dlgpb")
-region = Rect2(112, 48, 16, 16)
+region = Rect2(111, 79, 17, 17)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_72pdg"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_1kcwy")
+"texture": SubResource("AtlasTexture_s4myo")
 }],
 "loop": true,
-"name": &"potato",
+"name": &"beetroot",
 "speed": 5.0
 }]
 
@@ -149,7 +149,7 @@ script = ExtResource("1_s4myo")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_72pdg")
-animation = &"potato"
+animation = &"beetroot"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
