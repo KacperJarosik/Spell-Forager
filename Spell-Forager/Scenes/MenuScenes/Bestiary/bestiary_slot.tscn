@@ -1,14 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://ckrtvca8up4q0"]
+[gd_scene load_steps=4 format=3 uid="uid://ckrtvca8up4q0"]
 
 [ext_resource type="Script" uid="uid://20kqxb6e6n6n" path="res://Scripts/MenuScripts/Bestiary/bestiary_slot.gd" id="1_hs77b"]
+[ext_resource type="Texture2D" uid="uid://um467ing7x7o" path="res://Sprites/MenuSprites/Book_Placeholders/1.png" id="2_wmnh1"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hs77b"]
-bg_color = Color(0.48085, 0.748573, 0.599076, 1)
-border_width_left = 5
-border_width_top = 5
-border_width_right = 5
-border_width_bottom = 5
-border_color = Color(0.387013, 0.944172, 0.0831411, 1)
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hs77b"]
 
 [node name="BestiarySlot" type="Control"]
 custom_minimum_size = Vector2(145, 200)
@@ -29,7 +24,7 @@ layout_mode = 1
 offset_right = 220.0
 offset_bottom = 370.0
 mouse_filter = 1
-theme_override_styles/panel = SubResource("StyleBoxFlat_hs77b")
+theme_override_styles/panel = SubResource("StyleBoxTexture_hs77b")
 
 [node name="CenterContainer" type="CenterContainer" parent="Panel"]
 layout_mode = 1
@@ -38,6 +33,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="TextureRectBackground" type="TextureRect" parent="Panel/CenterContainer"]
+layout_mode = 2
+texture = ExtResource("2_wmnh1")
 
 [node name="TextureRect" type="TextureRect" parent="Panel/CenterContainer"]
 layout_mode = 2

@@ -1,6 +1,8 @@
-[gd_scene load_steps=24 format=3 uid="uid://bvgf61jfbsjdb"]
+[gd_scene load_steps=26 format=3 uid="uid://bvgf61jfbsjdb"]
 
 [ext_resource type="Script" uid="uid://bk0ivqwko4xhf" path="res://Scripts/MenuScripts/Bestiary/bestiary_details.gd" id="1_qrj5h"]
+[ext_resource type="PackedScene" uid="uid://dqwxk7lc4daa1" path="res://Scenes/MenuScenes/Bestiary/bestiary_button.tscn" id="2_fwedo"]
+[ext_resource type="Texture2D" uid="uid://um467ing7x7o" path="res://Sprites/MenuSprites/Book_Placeholders/1.png" id="2_isxdu"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qrj5h"]
 
@@ -63,7 +65,7 @@ script = ExtResource("1_qrj5h")
 layout_mode = 0
 offset_right = 1400.0
 offset_bottom = 840.0
-theme_override_constants/separation = 50
+theme_override_constants/separation = 90
 
 [node name="LeftPage" type="HBoxContainer" parent="HBoxContainer"]
 layout_mode = 2
@@ -98,6 +100,13 @@ layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 6.5
 
+[node name="Background" type="TextureRect" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/CenterContainer"]
+custom_minimum_size = Vector2(500, 500)
+layout_mode = 2
+texture = ExtResource("2_isxdu")
+expand_mode = 2
+stretch_mode = 5
+
 [node name="TextureRect" type="TextureRect" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/CenterContainer"]
 layout_mode = 2
 
@@ -111,17 +120,17 @@ layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
 
-[node name="Easy" type="Button" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer"]
+[node name="Easy" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer" instance=ExtResource("2_fwedo")]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "łatwy"
 
-[node name="Medium" type="Button" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer"]
+[node name="Medium" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer" instance=ExtResource("2_fwedo")]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "średni"
 
-[node name="Hard" type="Button" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer"]
+[node name="Hard" parent="HBoxContainer/LeftPage/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer" instance=ExtResource("2_fwedo")]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "trudny"

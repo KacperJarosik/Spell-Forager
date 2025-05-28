@@ -1,12 +1,15 @@
 extends Node2D
 
 @onready var ui = $CanvasLayer/UiNight
-@onready var miniMap = $CanvasLayer/UiNight/HBoxContainer/Panel3/NightMap
+@onready var miniMap = $CanvasLayer/UiNight/HBoxContainer/Panel3/MarginContainer/NightMap
 @onready var menu = $CanvasLayer/Menu
 @onready var corridorScene = preload("res://Scenes/NightScenes/corridor.tscn")
 @onready var roomScene = preload("res://Scenes/NightScenes/room.tscn")
 @onready var mainMapScene = preload("res://Scenes/MainMapScenes/main_map.tscn")
 @onready var enemyNightScene = preload("res://Scenes/NightScenes/enemy_night.tscn")
+@onready var roomTileCenter = preload("res://Sprites/NightSprites/Ui/Map/5.png")
+@onready var roomTileCurrent = preload("res://Sprites/NightSprites/Ui/Map/6.png")
+@onready var roomTileCompleted = preload("res://Sprites/NightSprites/Ui/Map/7.png")
 
 var inRoom = true
 var rooms = []
@@ -18,6 +21,7 @@ var inFinishedRoom = true
 var drewCurrentRoomTile = false
 var roomInstance: Node2D
 var corridorInstance: Node2D
+var roomCenterTiles = {}
 
 
 func _ready() -> void:
@@ -26,6 +30,7 @@ func _ready() -> void:
 	miniMap.clicked_room.connect(_on_room_clicked)
 	rooms = miniMap.rooms
 	connections = miniMap.connections
+	roomCenterTiles = miniMap.roomCenterTilesPosition
 	_on_room_entered(rooms[0][1])
 	_on_room_complition()
 	menu.z_index = 100
@@ -33,7 +38,8 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	if currentRoom != Vector2(-1, -1) and !drewCurrentRoomTile:
-		miniMap.draw_tile(currentRoom, Color.BLUE)
+		roomCenterTiles[currentRoom].texture = roomTileCurrent
+		#miniMap.draw_tile(currentRoom, roomTileCurrent)
 		drewCurrentRoomTile = true
 
 
@@ -59,9 +65,11 @@ func _on_room_clicked(room: Vector2):
 			drewCurrentRoomTile = false
 			for room_ in rooms:
 				if room_[0]:
-					miniMap.draw_tile(room_[1], Color.GREEN)
+					roomCenterTiles[room_[1]].texture = roomTileCompleted
+					#miniMap.draw_tile(room_[1], roomTileCompleted)
 				else:
-					miniMap.draw_tile(room_[1], Color.WHITE)
+					roomCenterTiles[room_[1]].texture = roomTileCenter
+					#miniMap.draw_tile(room_[1], roomTileCenter)
 		
 		
 func _on_corridor_exited(side):

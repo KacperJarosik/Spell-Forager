@@ -1,14 +1,26 @@
 extends Control
 
-@onready val roomTile1 = preload("")
+@onready var roomTileLT = preload("res://Sprites/NightSprites/Ui/Map/28.png")
+@onready var roomTileT = preload("res://Sprites/NightSprites/Ui/Map/29.png")
+@onready var roomTileRT = preload("res://Sprites/NightSprites/Ui/Map/30.png")
+@onready var roomTileR = preload("res://Sprites/NightSprites/Ui/Map/31.png")
+@onready var roomTileRB = preload("res://Sprites/NightSprites/Ui/Map/32.png")
+@onready var roomTileB = preload("res://Sprites/NightSprites/Ui/Map/33.png")
+@onready var roomTileLB = preload("res://Sprites/NightSprites/Ui/Map/34.png")
+@onready var roomTileL = preload("res://Sprites/NightSprites/Ui/Map/27.png")
+@onready var roomTileC = preload("res://Sprites/NightSprites/Ui/Map/5.png")
+@onready var corridorTile = preload("res://Sprites/NightSprites/Ui/Map/25.png")
 
-const TILE_SIZE = 8
+var roomTiles = []
+
+const TILE_SIZE = 12
 const ROOM_SIZE = Vector2(3, 3)
 const ROOM_COUNT = 8
-const MAP_WIDTH = 30
-const MAP_HEIGHT = 20
+const MAP_WIDTH = 80
+const MAP_HEIGHT = 12
 
 @export var room_centers = []
+@export var roomCenterTilesPosition = {}
 @export var connections = []
 @export var rooms = []
 
@@ -18,12 +30,21 @@ var tile_map := {}
 
 func _ready():
 	randomize()
+	fillRoomTiles()
 	generate_rooms()
 	connect_rooms()
 	draw_map()
 	center_map_on_screen()
 	set_rooms_var()
 	validate_room_connections()
+	
+	
+func fillRoomTiles():
+	roomTiles = [
+		[roomTileLT, roomTileT, roomTileRT],
+		[roomTileL, roomTileC, roomTileR],
+		[roomTileLB, roomTileB, roomTileRB]
+	]
 
 
 func generate_rooms():
@@ -46,7 +67,7 @@ func generate_rooms():
 
 		for existing in room_centers:
 			var dist = existing.distance_to(pos)
-			if dist < 4 or dist > 16:
+			if dist < 4 or dist > 24:
 				is_valid = false
 				break
 
@@ -95,24 +116,37 @@ func draw_map():
 func draw_room(center: Vector2, color: Color):
 	for x in range(-1, 2):
 		for y in range(-1, 2):
-			draw_tile(center + Vector2(x, y), color)
+			var tile = draw_tile(center + Vector2(x, y), roomTiles[y + 1][x + 1])
 			tile_map[center] = true
+			if x == 0 and y == 0:
+				roomCenterTilesPosition[center + Vector2(x, y)] = tile
 
 
 func draw_corridor(from: Vector2, to: Vector2):
 	var start = from.floor()
 	var end = to.floor()
-	var color = Color.GRAY
 
 	# najpierw w poziomie, potem w pionie
 	var intermediate = Vector2(end.x, start.y)
+	var iterator = 0
 
 	for x in range(min(start.x, intermediate.x), max(start.x, intermediate.x) + 1):
-		draw_tile(Vector2(x, start.y), color)
 		tile_map[Vector2(x, start.y)] = true
+		if check_if_corridor_in_room(Vector2(x, start.y)):
+			continue
+		draw_tile(Vector2(x, start.y), corridorTile)
 	for y in range(min(intermediate.y, end.y), max(intermediate.y, end.y) + 1):
-		draw_tile(Vector2(end.x, y), color)
 		tile_map[Vector2(end.x, y)] = true
+		if check_if_corridor_in_room(Vector2(end.x, y)):
+			continue
+		draw_tile(Vector2(end.x, y), corridorTile)
+		
+		
+func check_if_corridor_in_room(position: Vector2):
+	for roomCenter in room_centers:
+		if position.x >= roomCenter.x - 1 and position.x <= roomCenter.x + 1 and position.y >= roomCenter.y - 1 and position.y <= roomCenter.y + 1:
+			return true
+	return false
 
 
 func draw_tile(pos: Vector2, texture: Texture2D):
@@ -126,6 +160,7 @@ func draw_tile(pos: Vector2, texture: Texture2D):
 	tile.connect("gui_input", Callable(self, "_on_tile_clicked").bind(pos))
 	
 	add_child(tile)
+	return tile
 	
 	
 func _on_tile_clicked(event: InputEvent, tile_pos: Vector2):
