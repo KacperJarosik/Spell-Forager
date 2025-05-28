@@ -42,7 +42,7 @@ const LEGENDARY = {
 	"Cornucopia": "res://Data/Crafting/Items/Legendary/cornucopia.tres"
 }
 
-const RECEIPES = {
+const RECEIPES_ITEMS = {
 	"Ice Shell": {
 		"result": RARE["Ice Shell"],
 		"ingredients": [COMMON["Snow"], COMMON["Snow"], COMMON["Shells"]]
@@ -82,4 +82,15 @@ const RECEIPES = {
 		"result": EPIC["Death's Breath"],
 		"ingredients": [RARE["Essence of Death"], RARE["Ice Shell"]]
 	}
+}
+
+const RECIPES_CARDS = {
+	"Fireball": [COMMON, COMMON, RARE],
+	"Ice Lance": [COMMON, RARE, RARE],
+	"Meteor": [RARE, EPIC, LEGENDARY],
+	"Heal": [COMMON, RARE, EPIC],
+	"Lightning Bolt": [COMMON, RARE, RARE],
+	"Sleep": [RARE, RARE, EPIC],
+	"Earthquake": [RARE, EPIC, LEGENDARY],
+	"Pyroclasm": [RARE, LEGENDARY, LEGENDARY]
 }

@@ -21,6 +21,7 @@ EntityData="*res://Data/entity_data.gd"
 BattleGlobals="*res://Data/battle_globals.gd"
 AttacksData="*res://Data/attacks_data.gd"
 CraftingData="*res://Data/Crafting/crafting_data.gd"
+InitCardCrafting="*res://Scripts/CraftingScripts/init_card_crafting.gd"
 
 [display]
 
