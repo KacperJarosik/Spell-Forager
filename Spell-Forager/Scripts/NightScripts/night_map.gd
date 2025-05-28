@@ -1,5 +1,7 @@
 extends Control
 
+@onready val roomTile1 = preload("")
+
 const TILE_SIZE = 8
 const ROOM_SIZE = Vector2(3, 3)
 const ROOM_COUNT = 8
@@ -113,17 +115,17 @@ func draw_corridor(from: Vector2, to: Vector2):
 		tile_map[Vector2(end.x, y)] = true
 
 
-func draw_tile(pos: Vector2, color: Color):
-	var rect = ColorRect.new()
-	rect.color = color
-	rect.size = Vector2(TILE_SIZE, TILE_SIZE)
-	rect.position = pos * TILE_SIZE
-	rect.mouse_filter = Control.MOUSE_FILTER_STOP  # Blokuje eventy dla obiektów poniżej
+func draw_tile(pos: Vector2, texture: Texture2D):
+	var tile = TextureRect.new()
+	tile.texture = texture
+	tile.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	tile.custom_minimum_size = Vector2(TILE_SIZE, TILE_SIZE)
+	tile.position = pos * TILE_SIZE
+	tile.mouse_filter = Control.MOUSE_FILTER_STOP
 
-	# Podpinamy reakcję na kliknięcie
-	rect.connect("gui_input", Callable(self, "_on_tile_clicked").bind(pos))
+	tile.connect("gui_input", Callable(self, "_on_tile_clicked").bind(pos))
 	
-	add_child(rect)
+	add_child(tile)
 	
 	
 func _on_tile_clicked(event: InputEvent, tile_pos: Vector2):
