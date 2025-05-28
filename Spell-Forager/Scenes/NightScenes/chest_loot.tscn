@@ -1,0 +1,115 @@
+[gd_scene load_steps=23 format=3 uid="uid://p1n0r4m1p22s"]
+
+[ext_resource type="Texture2D" uid="uid://bcnt0l5pf5mit" path="res://Sprites/NightSprites/Chest/2.png" id="1_0itvg"]
+[ext_resource type="Script" uid="uid://bwlysckdkm5c6" path="res://Scripts/NightScripts/chest_loot.gd" id="1_airtp"]
+[ext_resource type="Texture2D" uid="uid://b1faeiafeu5uf" path="res://Sprites/NightSprites/Chest/1.png" id="1_mx6ts"]
+[ext_resource type="Texture2D" uid="uid://ld2p3ht3mkd7" path="res://Sprites/NightSprites/Chest/3.png" id="2_mx6ts"]
+[ext_resource type="Texture2D" uid="uid://drmvodggojwxv" path="res://Sprites/NightSprites/Chest/4.png" id="3_airtp"]
+[ext_resource type="Texture2D" uid="uid://0ng5lruga0l2" path="res://Sprites/NightSprites/Chest/5.png" id="4_jxnc0"]
+[ext_resource type="Texture2D" uid="uid://ce6n83crn8rh1" path="res://Sprites/NightSprites/Chest/6.png" id="5_g8j5l"]
+[ext_resource type="Texture2D" uid="uid://da5nhxn6e4nk" path="res://Sprites/NightSprites/Chest/7.png" id="6_kxmce"]
+[ext_resource type="Texture2D" uid="uid://eis0m3csx1in" path="res://Sprites/NightSprites/Chest/8.png" id="7_uwog4"]
+[ext_resource type="Texture2D" uid="uid://baah3ibcra1xi" path="res://Sprites/NightSprites/Chest/9.png" id="8_n066u"]
+[ext_resource type="Texture2D" uid="uid://bj8lxroe56dj2" path="res://Sprites/NightSprites/Chest/10.png" id="9_i4njq"]
+[ext_resource type="Texture2D" uid="uid://d163m6ecq6cm5" path="res://Sprites/NightSprites/Chest/11.png" id="10_tvhgh"]
+[ext_resource type="Texture2D" uid="uid://dttnqubn4nevm" path="res://Sprites/NightSprites/Chest/12.png" id="11_ukn56"]
+[ext_resource type="Texture2D" uid="uid://77xfgfka5mym" path="res://Sprites/NightSprites/Chest/13.png" id="12_sfuww"]
+[ext_resource type="Texture2D" uid="uid://crgvnqxalwfbp" path="res://Sprites/NightSprites/Chest/14.png" id="13_hd05i"]
+[ext_resource type="Texture2D" uid="uid://c2kj54xd8h5os" path="res://Sprites/NightSprites/Chest/15.png" id="14_rypx3"]
+[ext_resource type="Texture2D" uid="uid://m2prikdt1t7a" path="res://Sprites/NightSprites/Chest/16.png" id="15_11psr"]
+[ext_resource type="Texture2D" uid="uid://b1tpkxij5npjj" path="res://Sprites/NightSprites/Chest/17.png" id="16_tbvt0"]
+[ext_resource type="Texture2D" uid="uid://dcvia3lhjwuge" path="res://Sprites/NightSprites/Chest/18.png" id="17_yw6cl"]
+[ext_resource type="Texture2D" uid="uid://bu3t3o6ab84j2" path="res://Sprites/NightSprites/Chest/19.png" id="18_qjlc3"]
+[ext_resource type="Texture2D" uid="uid://dh2yc3f4eaomf" path="res://Sprites/NightSprites/Chest/20.png" id="19_81m2u"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qgwak"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0itvg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_mx6ts")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_airtp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jxnc0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_g8j5l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_kxmce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_uwog4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_n066u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_i4njq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_tvhgh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ukn56")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_sfuww")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_hd05i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_rypx3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_11psr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_tbvt0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_yw6cl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_qjlc3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_81m2u")
+}],
+"loop": false,
+"name": &"appear",
+"speed": 20.0
+}]
+
+[node name="ChestLoot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_airtp")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 736.0
+offset_top = 176.0
+offset_right = 960.0
+offset_bottom = 400.0
+scale = Vector2(2, 2)
+texture = ExtResource("1_mx6ts")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 1
+position = Vector2(960, 400)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_qgwak")
+animation = &"appear"
+frame = 18
+frame_progress = 1.0

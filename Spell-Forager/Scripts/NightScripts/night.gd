@@ -3,6 +3,7 @@ extends Node2D
 @onready var ui = $CanvasLayer/UiNight
 @onready var miniMap = $CanvasLayer/UiNight/HBoxContainer/Panel3/MarginContainer/NightMap
 @onready var menu = $CanvasLayer/Menu
+@onready var canvas = $CanvasLayer
 @onready var corridorScene = preload("res://Scenes/NightScenes/corridor.tscn")
 @onready var roomScene = preload("res://Scenes/NightScenes/room.tscn")
 @onready var mainMapScene = preload("res://Scenes/MainMapScenes/main_map.tscn")
@@ -39,7 +40,6 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if currentRoom != Vector2(-1, -1) and !drewCurrentRoomTile:
 		roomCenterTiles[currentRoom].texture = roomTileCurrent
-		#miniMap.draw_tile(currentRoom, roomTileCurrent)
 		drewCurrentRoomTile = true
 
 
@@ -66,10 +66,8 @@ func _on_room_clicked(room: Vector2):
 			for room_ in rooms:
 				if room_[0]:
 					roomCenterTiles[room_[1]].texture = roomTileCompleted
-					#miniMap.draw_tile(room_[1], roomTileCompleted)
 				else:
 					roomCenterTiles[room_[1]].texture = roomTileCenter
-					#miniMap.draw_tile(room_[1], roomTileCenter)
 		
 		
 func _on_corridor_exited(side):
@@ -91,6 +89,7 @@ func _on_room_entered(room: Vector2):
 	currentRoom = room
 	roomInstance = roomScene.instantiate()
 	roomInstance.encounter_ended.connect(_on_room_complition)
+	roomInstance.chest_opened.connect(_on_chest_opened)
 	for room_ in rooms:
 		if currentRoom == room_[1] and room_[0]:
 			inFinishedRoom = true
@@ -114,3 +113,9 @@ func get_manhattan_distance(a: Vector2, b: Vector2) -> int:
 
 func _end_night():
 	get_tree().change_scene_to_packed(mainMapScene)
+
+
+func _on_chest_opened(loot):
+	var chestLootInstance = preload("res://Scenes/NightScenes/chest_loot.tscn").instantiate()
+	chestLootInstance.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	canvas.add_child(chestLootInstance)
