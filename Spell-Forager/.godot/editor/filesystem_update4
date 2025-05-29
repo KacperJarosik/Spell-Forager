@@ -1,9 +1,0 @@
-res://Scenes/CraftingScenes/crafting.tscn
-res://Data/Crafting/crafting_data.gd
-res://Data/Crafting/crafting_card.gd
-res://Data/Crafting/crafting_cards.gd
-res://Data/Crafting/Cards/crafting_cards.tres
-res://Scripts/CraftingScripts/init_card_crafting.gd
-res://Data/Crafting/Items/Common/pine_cone.tres
-res://Data/Crafting/Items/Legendary/cornucopia.tres
-res://Data/Crafting/Items/Common/leaves.tres
