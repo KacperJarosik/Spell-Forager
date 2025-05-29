@@ -11,6 +11,8 @@ extends Control
 @onready var sideClicked = preload("res://Sprites/MenuSprites/Buttons/side_clicked.png")
 @export var text: String
 
+var onButton = false
+
 
 func _ready():
 	button.connect("pressed", _on_pressed)
@@ -29,15 +31,22 @@ func _on_pressed():
 	left.texture = sideClicked
 	middle.texture = centerClicked
 	right.texture = sideClicked
+	await get_tree().create_timer(0.25).timeout
+	if onButton:
+		_on_hover()
+	else:
+		_on_normal()
 
 
 func _on_hover():
 	left.texture = sideHover
 	middle.texture = center
 	right.texture = sideHover
+	onButton = true
 
 
 func _on_normal():
 	left.texture = side
 	middle.texture = center
 	right.texture = side
+	onButton = false
