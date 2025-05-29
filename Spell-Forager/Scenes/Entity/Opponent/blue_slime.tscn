@@ -1,10 +1,27 @@
-[gd_scene load_steps=3 format=3 uid="uid://cr0t3u1p2bfgx"]
+[gd_scene load_steps=5 format=3 uid="uid://cr0t3u1p2bfgx"]
 
 [ext_resource type="Script" uid="uid://bsab0ecb5kotn" path="res://Scripts/Entity/opponent.gd" id="1_03b6w"]
 [ext_resource type="Texture2D" uid="uid://ceekvhs6mvowp" path="res://Sprites/BattleSprites/EntitySprites/EnemySprites/blueSlimeSprite.png" id="1_l6st6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tcika"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s3pta"]
+bg_color = Color(0.99205, 0.0996375, 7.70092e-07, 1)
 
 [node name="blueSlime" type="Node2D"]
 script = ExtResource("1_03b6w")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 texture = ExtResource("1_l6st6")
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+custom_minimum_size = Vector2(50, 5)
+offset_left = -25.0
+offset_top = -36.0
+offset_right = 25.0
+offset_bottom = -31.0
+size_flags_horizontal = 4
+theme_override_styles/background = SubResource("StyleBoxFlat_tcika")
+theme_override_styles/fill = SubResource("StyleBoxFlat_s3pta")
+show_percentage = false

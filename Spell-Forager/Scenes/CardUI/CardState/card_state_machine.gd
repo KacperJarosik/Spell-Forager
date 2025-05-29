@@ -7,16 +7,20 @@ var states : Dictionary
 var current_state: CardState
 
 func _ready() -> void:
+	var i = 0
 	for child in get_children():
-		if child is CardState:
-			states[child.state] = child
-			child.transition_requested.connect(_on_transition_requested)
+		if child:
+			
+			states[i] = child
+			i += 1
+			
+			child.transition_request.connect(_on_transition_requested)
 			child.card_ui = get_parent()
 			
 	if initial_state:
 		initial_state.enter()
 		current_state = initial_state
-		
+	
 func on_input(event: InputEvent) -> void:
 	if current_state:
 		current_state.on_input(event)
@@ -24,6 +28,15 @@ func on_input(event: InputEvent) -> void:
 func on_gui_input(event: InputEvent) -> void:
 	if current_state:
 		current_state.on_gui_input(event)
+
+func on_mouse_entered() -> void:
+	if current_state:
+		current_state.on_mouse_entered()
+
+
+func on_mouse_exited() -> void:
+	if current_state:
+		current_state.on_mouse_exited()
 
 func _on_transition_requested(from: CardState, to: CardState.State) -> void:
 	if from != current_state:

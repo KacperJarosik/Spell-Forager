@@ -1,8 +1,8 @@
 extends Node
 
-enum TYPES {effect, move_action, projectile_attack, area_attack}
+enum TYPES {move_action, projectile_attack, area_attack, area_effect}
 
-enum EFFECT_NAME {none, up, down, left, right, storm, lightning_bolt, fire_ball}
+enum EFFECT_NAME {none, up, down, left, right, storm, freeze, lightning_bolt, fire_ball, bleed, poison, burn, frost}
 
 # 0 - none | 1 - up | 2 - down | 3 - left | 4 - right #
 const MOVE_PATTERNS = [
@@ -31,7 +31,6 @@ const MOVE_PATTERNS = [
 	 [1, 1, 2], 
 	 [1, 3, 3]],
 ]
-
 
 # 0 - no | 1 - yes #
 const AREA_PATTERNS = [
@@ -91,8 +90,17 @@ const AREA_PATTERNS = [
 	[[1, 1, 1], 
 	 [1, 1, 1], 
 	 [1, 1, 1]],
+#14
+	[[0, 0, 0], 
+	 [0, 1, 0], 
+	 [0, 0, 0]],
+#15
+	[[0, 1, 0], 
+	 [1, 1, 1], 
+	 [0, 1, 0]],
 ]
 
+# 0 - no | 1 - yes #
 const CAST_AREA_PATTERNS = [
 #0
 	[[0, 0, 0, 0, 0], 
@@ -106,7 +114,7 @@ const CAST_AREA_PATTERNS = [
 	 [0, 1, 0, 0, 0],
 	 [0, 1, 0, 0, 0],
 	 [0, 0, 0, 0, 0]], 
-#2	
+#2	effect
 	[[0, 0, 0, 0, 0], 
 	 [0, 0, 1, 0, 0], 
 	 [0, 0, 1, 0, 0],
@@ -197,42 +205,108 @@ const EFFECTS = {
 	EFFECT_NAME.up : {
 		 'type' : TYPES.move_action,
 		 'pattern' : MOVE_PATTERNS[1],
-		 'haracteristics' : {}
+		 'haracteristics' : {
+								'impact' : 1
+							}
 		},
 		
 	EFFECT_NAME.down : {
 		 'type' : TYPES.move_action,
 		 'pattern' : MOVE_PATTERNS[2],
-		 'haracteristics' : {}
+		 'haracteristics' : {
+								'impact' : 1
+							}
 		},
 		
 	EFFECT_NAME.left : {
 		 'type' : TYPES.move_action,
 		 'pattern' : MOVE_PATTERNS[3],
-		 'haracteristics' : {}
+		 'haracteristics' : {
+								'impact' : 1
+							}
 		},
 		
 	EFFECT_NAME.right : {
 		 'type' : TYPES.move_action,
 		 'pattern' : MOVE_PATTERNS[4],
-		 'haracteristics' : {}
+		 'haracteristics' : {
+								'impact' : 1
+							}
 		},
 		
 	EFFECT_NAME.storm : {
 		 'type' : TYPES.move_action,
 		 'pattern' : MOVE_PATTERNS[5],
-		 'haracteristics' : {}
+		 'haracteristics' : {
+								'impact' : 1
+							}
+		},
+		
+	EFFECT_NAME.freeze : {
+		 'type' : TYPES.area_attack,
+		 'pattern' : AREA_PATTERNS[14],
+		 'haracteristics' : {
+								'damage' : 1
+							}
 		},
 		
 	EFFECT_NAME.lightning_bolt : {
 		 'type' : TYPES.area_attack,
-		 'pattern' : AREA_PATTERNS[5],
-		 'haracteristics' : {}
+		 'pattern' : AREA_PATTERNS[14],
+		 'haracteristics' : {
+								'damage' : 2
+							}
 		},
 		
 	EFFECT_NAME.fire_ball : {
 		 'type' : TYPES.area_attack,
-		 'pattern' : AREA_PATTERNS[13],
-		 'haracteristics' : {}
+		 'pattern' : AREA_PATTERNS[14],
+		 'haracteristics' : {
+								'damage' : 4
+							}
+		},
+	
+	EFFECT_NAME.bleed : {
+		 'type' : TYPES.area_effect,
+		 'pattern' : AREA_PATTERNS[14],
+		 'haracteristics' : {
+								'type'   : 'bleed' ,
+								'damage' : 1,
+								'strength' : 1,
+								'duration' : 4,
+							}
+		},
+		
+	EFFECT_NAME.poison : {
+		 'type' : TYPES.area_effect,
+		 'pattern' : AREA_PATTERNS[14],
+		 'haracteristics' : {
+								'type'   : 'poison' ,
+								'damage' : 1,
+								'strength' : 1,
+								'duration' : 4,
+							}
+		},
+		
+	EFFECT_NAME.burn : {
+		 'type' : TYPES.area_effect,
+		 'pattern' : AREA_PATTERNS[14],
+		 'haracteristics' : {
+								'type'   : 'burn' ,
+								'damage' : 1,
+								'strength' : 1,
+								'duration' : 4,
+							}
+		},
+		
+	EFFECT_NAME.frost : {
+		 'type' : TYPES.area_effect,
+		 'pattern' : AREA_PATTERNS[14],
+		 'haracteristics' : {
+								'type'   : 'frost' ,
+								'damage' : 1,
+								'strength' : 1,
+								'duration' : 4,
+							}
 		},
 }

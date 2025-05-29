@@ -20,7 +20,9 @@ config/icon="res://icon.svg"
 EntityData="*res://Data/entity_data.gd"
 BattleGlobals="*res://Data/battle_globals.gd"
 ActionData="*res://Data/action_data.gd"
-RoomData="*res://Data/room_data.gd"
+PredefinedCardData="*res://Data/predefined_card_data.gd"
+PredefinedCardPileData="*res://Data/predefined_card_pile_data.gd"
+PredefinedRoomData="*res://Data/predefined_room_data.gd"
 
 [display]
 

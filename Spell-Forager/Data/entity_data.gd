@@ -20,7 +20,9 @@ const PLAYER = {
 	'health' : 20,
 	
 	'resistances' : {
-					}
+					},
+	
+	'energy' : 4
 }
 
 
@@ -32,7 +34,6 @@ const FEATURES_BY_REGION = {
 	REGION.forrest: FORREST_FEATURES_BY_DIFFICULTY
 }
 
-# forrest enemies by difficulty
 const FORREST_ENEMIES_BY_DIFFICULTY = {	
 	DIFFICULTY.easy   : FORREST_ENEMIES_EASY_BY_NAME,
 	DIFFICULTY.normal : FORREST_ENEMIES_NORMAL_BY_NAME,
@@ -57,9 +58,9 @@ const FORREST_ENEMIES_EASY_BY_NAME = {
 									SIDE.player   : ActionData.CAST_AREA_PATTERNS[0],
 									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[14]
 								 	},
-						'effects' :  [
-										ActionData.EFFECTS[ActionData.EFFECT_NAME.up]
-									 ]
+						'effects' : [
+									ActionData.EFFECTS[ActionData.EFFECT_NAME.up]
+									]
 						},
 						
 						{
@@ -67,9 +68,9 @@ const FORREST_ENEMIES_EASY_BY_NAME = {
 									SIDE.player   : ActionData.CAST_AREA_PATTERNS[0],
 									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[14]
 								 	},
-						'effects' :  [
-										ActionData.EFFECTS[ActionData.EFFECT_NAME.down]
-									 ]
+						'effects' : [
+									ActionData.EFFECTS[ActionData.EFFECT_NAME.down]
+									]
 						},
 						
 						{
@@ -77,9 +78,9 @@ const FORREST_ENEMIES_EASY_BY_NAME = {
 									SIDE.player   : ActionData.CAST_AREA_PATTERNS[0],
 									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[14]
 								 	},
-						'effects' :  [
-										ActionData.EFFECTS[ActionData.EFFECT_NAME.left]
-									 ]
+						'effects' : [
+									ActionData.EFFECTS[ActionData.EFFECT_NAME.left]
+									]
 						},
 						
 						{
@@ -87,9 +88,9 @@ const FORREST_ENEMIES_EASY_BY_NAME = {
 									SIDE.player   : ActionData.CAST_AREA_PATTERNS[0],
 									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[14]
 								 	},
-						'effects' :  [
-										ActionData.EFFECTS[ActionData.EFFECT_NAME.right]
-									 ]
+						'effects' : [
+									ActionData.EFFECTS[ActionData.EFFECT_NAME.right]
+									]
 						},
 					],
 		
@@ -102,18 +103,18 @@ const FORREST_ENEMIES_EASY_BY_NAME = {
 	OPPONENT_NAME.blue_slime : {
 		'scene'  : "res://Scenes/Entity/Opponent/blue_slime.tscn",
 			
-		'spawn' : ActionData.AREA_PATTERNS[2],
+		'spawn' : ActionData.AREA_PATTERNS[3],
 		
 		'actions' : [
-					{
+						{
 						'pattern' : { 
-									SIDE.player   : ActionData.CAST_AREA_PATTERNS[14],
-									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[14]
+									SIDE.player   : ActionData.CAST_AREA_PATTERNS[13],
+									SIDE.opponent : ActionData.CAST_AREA_PATTERNS[13]
 								 	},
-						'effect' :  [
+						'effects' : [
 									ActionData.EFFECTS[ActionData.EFFECT_NAME.fire_ball]
 									]
-					}
+						},
 					],
 		
 		'health' : 8,
@@ -181,7 +182,7 @@ const FORREST_FEATURES_EASY = {
 	
 		'spawn' : ActionData.AREA_PATTERNS[13],
 		
-		'health' : 0,
+		'health' : 4,
 		
 		'resistances' : {}
 	}

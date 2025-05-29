@@ -1,4 +1,1 @@
-res://Scenes/CombatMode/combat_display.tscn
-res://Scenes/CombatMode/flow_handler.gd
-res://Scenes/Entity/Feature/rock.tscn
-res://Scenes/Entity/Opponent/blue_slime.tscn
+res://Scenes/CombatMode/combat_mode.tscn

@@ -1,10 +1,29 @@
 class_name CombatHandler
 extends Node
 
-@onready var entity_handler: EntityHandler = get_node("../FlowHandler/EntityHandler")
-@onready var tile_handler: TileHandler = get_node("../FlowHandler/TileHandler")
-@onready var flow_handler: FlowHandler = get_node("../FlowHandler")
+@onready var   flow_handler: FlowHandler   = get_node("../FlowHandler")
 
-func _on_start_battle_pressed() -> void:
+func _on_reset_hand_button_pressed() -> void:
+	get_tree().reload_current_scene()
+
+func _on_load_card_pile_button_pressed() -> void:
+	flow_handler.load_card_pile(PredefinedCardPileData.CARD_PILES.none)
+
+func _on_load_player_button_pressed() -> void:
+	flow_handler.load_player()
+ 
+func _on_load_room_button_pressed() -> void:
+	flow_handler.load_room(PredefinedRoomData.ROOMS.none)
+	
+func _on_start_battle_button_pressed() -> void:
 	flow_handler.start_battle()
 	
+func _on_draw_card_button_pressed() -> void:
+	var card_data : CardData = flow_handler.card_pile_data.remove_card()
+	
+	flow_handler.card_hand_data.add_card(card_data)
+	
+	flow_handler.container.add_card(card_data)
+
+func _on_discard_card_button_pressed() -> void:
+	pass
