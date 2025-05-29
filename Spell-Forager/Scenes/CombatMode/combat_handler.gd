@@ -1,7 +1,16 @@
 class_name CombatHandler
 extends Node
 
+signal battle_success(entities: Array[Entity])
+
 @onready var   flow_handler: FlowHandler   = get_node("../FlowHandler")
+
+func _ready() -> void:
+	flow_handler.connect("battle_success", Callable(self, "_on_battle_success"))
+	
+func _on_battle_success(entities: Array[Entity]) -> void:
+	print("combat ended, reloading")
+	get_tree().reload_current_scene()
 
 func _on_reset_hand_button_pressed() -> void:
 	get_tree().reload_current_scene()

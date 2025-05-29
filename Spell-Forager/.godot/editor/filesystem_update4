@@ -1,1 +1,11 @@
 res://Scenes/CombatMode/combat_mode.tscn
+res://Scripts/Entity/entity.gd
+res://Scenes/CombatMode/entity_handler.gd
+res://Data/action_data.gd
+res://Scenes/Entity/Feature/rock.tscn
+res://Scripts/BattleScripts/tile_handler.gd
+res://Scenes/Entity/Player/player.tscn
+res://Scenes/Entity/Opponent/blue_slime.tscn
+res://Scenes/Entity/Opponent/green_slime.tscn
+res://Scenes/CombatMode/flow_handler.gd
+res://Scenes/CombatMode/combat_handler.gd

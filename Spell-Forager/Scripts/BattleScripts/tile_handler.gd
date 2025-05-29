@@ -283,6 +283,7 @@ func execute_area_effect_action(side_position : Vector2i, side : EntityData.SIDE
 				entity.effects['frost'].duration = duration
 		
 		entity.update_health_bar()
+		entity.update_effect_indicators()
 
 # 0 - none | 1 - up | 2 - down | 3 - left | 4 - right #
 func execute_move_action(side_position : Vector2i, side : EntityData.SIDE, move_pattern : Array, haracteristics : Dictionary) -> void:

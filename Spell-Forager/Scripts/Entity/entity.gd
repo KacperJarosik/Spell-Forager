@@ -1,7 +1,14 @@
 class_name Entity
 extends Node
 
-@onready var health_bar = $HealthBar
+signal entity_died(entity)
+
+@onready var health_bar       = $HealthBar
+
+@onready var frost_indicator  = $FrostIndicator
+@onready var burn_indicator   = $BurnIndicator
+@onready var poison_indicator = $PoisonIndicator
+@onready var bleed_indicator  = $BleedIndicator
 
 @onready var health
 
@@ -54,5 +61,14 @@ func update_health_bar() -> void:
 		health_bar.value = clamp(health, 0, health_bar.max_value)
 		
 	if health <= 0:
-		get_parent().remove_entity()
-		queue_free()
+		die()
+
+func die() -> void:
+	emit_signal("entity_died", self)
+	queue_free()
+	
+func update_effect_indicators() -> void:
+	frost_indicator.visible  = effects["frost"]["duration"] > 0
+	burn_indicator.visible   = effects["burn"]["duration"] > 0
+	poison_indicator.visible = effects["poison"]["duration"] > 0
+	bleed_indicator.visible  = effects["bleed"]["duration"] > 0

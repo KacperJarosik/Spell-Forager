@@ -206,7 +206,7 @@ const EFFECTS = {
 		 'type' : TYPES.move_action,
 		 'pattern' : MOVE_PATTERNS[1],
 		 'haracteristics' : {
-								'impact' : 1
+								'impact' : 2
 							}
 		},
 		
@@ -214,7 +214,7 @@ const EFFECTS = {
 		 'type' : TYPES.move_action,
 		 'pattern' : MOVE_PATTERNS[2],
 		 'haracteristics' : {
-								'impact' : 1
+								'impact' : 2
 							}
 		},
 		
@@ -222,7 +222,7 @@ const EFFECTS = {
 		 'type' : TYPES.move_action,
 		 'pattern' : MOVE_PATTERNS[3],
 		 'haracteristics' : {
-								'impact' : 1
+								'impact' : 2
 							}
 		},
 		
@@ -230,7 +230,7 @@ const EFFECTS = {
 		 'type' : TYPES.move_action,
 		 'pattern' : MOVE_PATTERNS[4],
 		 'haracteristics' : {
-								'impact' : 1
+								'impact' : 2
 							}
 		},
 		
@@ -238,7 +238,7 @@ const EFFECTS = {
 		 'type' : TYPES.move_action,
 		 'pattern' : MOVE_PATTERNS[5],
 		 'haracteristics' : {
-								'impact' : 1
+								'impact' : 2
 							}
 		},
 		
@@ -246,7 +246,7 @@ const EFFECTS = {
 		 'type' : TYPES.area_attack,
 		 'pattern' : AREA_PATTERNS[14],
 		 'haracteristics' : {
-								'damage' : 1
+								'damage' : 2
 							}
 		},
 		
@@ -254,7 +254,7 @@ const EFFECTS = {
 		 'type' : TYPES.area_attack,
 		 'pattern' : AREA_PATTERNS[14],
 		 'haracteristics' : {
-								'damage' : 2
+								'damage' : 4
 							}
 		},
 		
@@ -262,7 +262,7 @@ const EFFECTS = {
 		 'type' : TYPES.area_attack,
 		 'pattern' : AREA_PATTERNS[14],
 		 'haracteristics' : {
-								'damage' : 4
+								'damage' : 8
 							}
 		},
 	
@@ -271,7 +271,7 @@ const EFFECTS = {
 		 'pattern' : AREA_PATTERNS[14],
 		 'haracteristics' : {
 								'type'   : 'bleed' ,
-								'damage' : 1,
+								'damage' : 2,
 								'strength' : 1,
 								'duration' : 4,
 							}
@@ -282,7 +282,7 @@ const EFFECTS = {
 		 'pattern' : AREA_PATTERNS[14],
 		 'haracteristics' : {
 								'type'   : 'poison' ,
-								'damage' : 1,
+								'damage' : 2,
 								'strength' : 1,
 								'duration' : 4,
 							}
@@ -293,7 +293,7 @@ const EFFECTS = {
 		 'pattern' : AREA_PATTERNS[14],
 		 'haracteristics' : {
 								'type'   : 'burn' ,
-								'damage' : 1,
+								'damage' : 2,
 								'strength' : 1,
 								'duration' : 4,
 							}
@@ -304,7 +304,7 @@ const EFFECTS = {
 		 'pattern' : AREA_PATTERNS[14],
 		 'haracteristics' : {
 								'type'   : 'frost' ,
-								'damage' : 1,
+								'damage' : 2,
 								'strength' : 1,
 								'duration' : 4,
 							}

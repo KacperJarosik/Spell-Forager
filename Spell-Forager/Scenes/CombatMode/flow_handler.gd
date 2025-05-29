@@ -147,57 +147,52 @@ func load_card_pile(card_pile : Array) -> void:
 	
 	card_pile_data.shuffle()
 
-func updata_battle_status() -> void:
+func check_battle_end() -> void:
 	if entity_handler.is_player_defeated() or entity_handler.all_enemies_defeated():
 		battle_status = false
-	else:
-		battle_status = true
 
 func start_battle() -> void:
 	await get_tree().create_timer(2.0).timeout
-	
+
 	var player = entity_handler.get_player()
 	player.current_energy = player.base_energy
 	bottom_bar_ui.left_panel.set_label_text(str(player.current_energy))
-	
+
 	battle_status = true
-	while battle_status == true:
+
+	while battle_status:
 		top_bar_ui.set_label_text("declaree_opponent_turn")
 		await declaree_opponent_turn()
-		
+
 		top_bar_ui.set_label_text("show_opponent_turn")
 		await show_opponent_turn()
-		
+
 		top_bar_ui.set_label_text("execute_player_turn")
 		await execute_player_turn()
-		
-		top_bar_ui.set_label_text("updata_battle_status")
-		await updata_battle_status()
-		
-		if battle_status == false:
+
+		await check_battle_end()
+		if not battle_status:
 			break
-			
+
 		top_bar_ui.set_label_text("execute_opponent_turn")
 		await execute_opponent_turn()
-		
-		top_bar_ui.set_label_text("updata_battle_status")
-		await updata_battle_status()
-		
-		if battle_status == false:
+
+		await check_battle_end()
+		if not battle_status:
 			break
-		
+
 		top_bar_ui.set_label_text("apply_effects")
 		await apply_effects()
 		await get_tree().create_timer(2.0).timeout
 
-		top_bar_ui.set_label_text("updata_battle_status")
-		await updata_battle_status()
-		
-		if battle_status == false:
+		await check_battle_end()
+		if not battle_status:
 			break
-		
+
 		player.current_energy = player.base_energy
 		bottom_bar_ui.left_panel.set_label_text(str(player.current_energy))
+
+	battle_success.emit(entity_handler.destroyed)
 
 # NOTE
 # current interpretation designed only for testing

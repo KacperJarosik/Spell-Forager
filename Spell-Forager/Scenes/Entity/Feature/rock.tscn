@@ -25,3 +25,35 @@ size_flags_horizontal = 4
 theme_override_styles/background = SubResource("StyleBoxFlat_fdnvl")
 theme_override_styles/fill = SubResource("StyleBoxFlat_4rbw7")
 show_percentage = false
+
+[node name="FrostIndicator" type="ColorRect" parent="."]
+visible = false
+offset_left = 20.0
+offset_top = -40.0
+offset_right = 25.0
+offset_bottom = -36.0
+color = Color(0.501961, 0.87451, 1, 1)
+
+[node name="BurnIndicator" type="ColorRect" parent="."]
+visible = false
+offset_left = 13.0
+offset_top = -40.0
+offset_right = 18.0
+offset_bottom = -36.0
+color = Color(1, 0.415686, 0, 1)
+
+[node name="PoisonIndicator" type="ColorRect" parent="."]
+visible = false
+offset_left = 6.0
+offset_top = -40.0
+offset_right = 11.0
+offset_bottom = -36.0
+color = Color(0.4, 1, 0.4, 1)
+
+[node name="BleedIndicator" type="ColorRect" parent="."]
+visible = false
+offset_left = -1.0
+offset_top = -40.0
+offset_right = 4.0
+offset_bottom = -36.0
+color = Color(0.8, 0, 0.2, 1)
