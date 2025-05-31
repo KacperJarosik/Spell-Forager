@@ -83,6 +83,7 @@ y_sort_enabled = true
 
 [node name="Music" parent="." instance=ExtResource("1_4clvq")]
 bus = &"Music"
+parameters/looping = true
 
 [node name="Tile Layers" type="Node2D" parent="."]
 z_as_relative = false
@@ -2960,6 +2961,853 @@ position = Vector2(1092, 3806)
 [node name="tree_snow43" parent="Collectable Objects/trees" instance=ExtResource("13_e2map")]
 position = Vector2(561, 3061)
 
+[node name="tree_light_green" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1837, 265)
+
+[node name="tree_light_green2" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1927, 236)
+
+[node name="tree_light_green3" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2035, 290)
+
+[node name="tree_light_green4" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2148, 372)
+
+[node name="tree_light_green5" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2227, 235)
+
+[node name="tree_light_green6" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2304, 365)
+
+[node name="tree_light_green7" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2262, 498)
+
+[node name="tree_light_green8" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2399, 671)
+
+[node name="tree_light_green9" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2442, 390)
+
+[node name="tree_light_green10" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2603, 275)
+
+[node name="tree_light_green11" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2747, 481)
+
+[node name="tree_light_green12" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2607, 609)
+
+[node name="tree_light_green13" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2131, 622)
+
+[node name="tree_light_green14" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1996, 578)
+
+[node name="tree_light_green15" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1700, 579)
+
+[node name="tree_light_green16" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1845, 483)
+
+[node name="tree_light_green17" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1809, 900)
+
+[node name="tree_light_green18" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1570, 1019)
+
+[node name="tree_light_green19" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1485, 774)
+
+[node name="tree_light_green20" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1151, 730)
+
+[node name="tree_light_green21" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1166, 925)
+
+[node name="tree_light_green22" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1350, 1050)
+
+[node name="tree_light_green23" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1176, 1098)
+
+[node name="tree_light_green24" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(781, 1022)
+
+[node name="tree_light_green25" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(735, 816)
+
+[node name="tree_light_green26" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(709, 1096)
+
+[node name="tree_light_green27" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1020, 1190)
+
+[node name="tree_light_green28" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1364, 1282)
+
+[node name="tree_light_green29" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1570, 1242)
+
+[node name="tree_light_green30" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1349, 1583)
+
+[node name="tree_light_green31" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1104, 1484)
+
+[node name="tree_light_green32" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(991, 1602)
+
+[node name="tree_light_green33" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(553, 1548)
+
+[node name="tree_light_green34" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(818, 1442)
+
+[node name="tree_light_green35" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(600, 1838)
+
+[node name="tree_light_green36" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(456, 1480)
+
+[node name="tree_light_green37" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(694, 1533)
+
+[node name="tree_light_green38" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(697, 1688)
+
+[node name="tree_light_green39" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(889, 1861)
+
+[node name="tree_light_green40" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1043, 1710)
+
+[node name="tree_light_green41" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1142, 1570)
+
+[node name="tree_light_green42" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(891, 1392)
+
+[node name="tree_light_green43" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1016, 1427)
+
+[node name="tree_light_green44" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(587, 1377)
+
+[node name="tree_light_green45" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(787, 1558)
+
+[node name="tree_light_green46" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(803, 1896)
+
+[node name="tree_light_green47" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1173, 1751)
+
+[node name="tree_light_green48" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1068, 1906)
+
+[node name="tree_light_green49" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1196, 1909)
+
+[node name="tree_light_green50" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1254, 1441)
+
+[node name="tree_light_green51" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1140, 1435)
+
+[node name="tree_light_green52" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(738, 1981)
+
+[node name="tree_light_green53" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(648, 2135)
+
+[node name="tree_light_green54" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(891, 2081)
+
+[node name="tree_light_green55" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(798, 2446)
+
+[node name="tree_light_green56" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(982, 2490)
+
+[node name="tree_light_green57" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1155, 2385)
+
+[node name="tree_light_green58" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1154, 2257)
+
+[node name="tree_light_green59" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1325, 2226)
+
+[node name="tree_light_green60" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1422, 2074)
+
+[node name="tree_light_green61" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1434, 1792)
+
+[node name="tree_light_green62" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1524, 1770)
+
+[node name="tree_light_green63" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1635, 1603)
+
+[node name="tree_light_green64" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1741, 1638)
+
+[node name="tree_light_green65" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1791, 1709)
+
+[node name="tree_light_green66" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1906, 1629)
+
+[node name="tree_light_green67" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1608, 1404)
+
+[node name="tree_light_green68" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1694, 1214)
+
+[node name="tree_light_green69" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1894, 1340)
+
+[node name="tree_light_green70" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2020, 1093)
+
+[node name="tree_light_green71" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2165, 1279)
+
+[node name="tree_light_green72" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2171, 1555)
+
+[node name="tree_light_green73" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2317, 1507)
+
+[node name="tree_light_green74" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1897, 1918)
+
+[node name="tree_light_green75" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1679, 1911)
+
+[node name="tree_light_green76" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(882, 2593)
+
+[node name="tree_light_green77" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1164, 2550)
+
+[node name="tree_light_green78" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1136, 2745)
+
+[node name="tree_light_green79" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1194, 2933)
+
+[node name="tree_light_green80" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1113, 3062)
+
+[node name="tree_light_green81" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1455, 2954)
+
+[node name="tree_light_green82" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1567, 2734)
+
+[node name="tree_light_green83" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1454, 2769)
+
+[node name="tree_light_green84" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1702, 2888)
+
+[node name="tree_light_green85" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1755, 2973)
+
+[node name="tree_light_green86" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1798, 2698)
+
+[node name="tree_light_green87" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1920, 2744)
+
+[node name="tree_light_green88" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1954, 2843)
+
+[node name="tree_light_green89" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1874, 2905)
+
+[node name="tree_light_green90" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2101, 3001)
+
+[node name="tree_light_green91" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2105, 3086)
+
+[node name="tree_light_green92" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1974, 2992)
+
+[node name="tree_light_green93" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2017, 3151)
+
+[node name="tree_light_green94" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1881, 2589)
+
+[node name="tree_light_green95" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1675, 2442)
+
+[node name="tree_light_green96" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1907, 2366)
+
+[node name="tree_light_green97" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2111, 2428)
+
+[node name="tree_light_green98" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2256, 2320)
+
+[node name="tree_light_green99" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2344, 2221)
+
+[node name="tree_light_green100" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2274, 2093)
+
+[node name="tree_light_green101" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2228, 1892)
+
+[node name="tree_light_green102" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2120, 1928)
+
+[node name="tree_light_green103" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2230, 2024)
+
+[node name="tree_light_green104" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(1846, 1880)
+
+[node name="tree_light_green105" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2486, 1553)
+
+[node name="tree_light_green106" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2784, 1593)
+
+[node name="tree_light_green107" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2686, 1851)
+
+[node name="tree_light_green108" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2465, 1845)
+
+[node name="tree_light_green109" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2539, 2052)
+
+[node name="tree_light_green110" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2661, 2120)
+
+[node name="tree_light_green111" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2752, 2197)
+
+[node name="tree_light_green112" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2579, 2220)
+
+[node name="tree_light_green113" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2809, 1842)
+
+[node name="tree_light_green114" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2842, 1945)
+
+[node name="tree_light_green115" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2584, 1796)
+
+[node name="tree_light_green116" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2413, 1784)
+
+[node name="tree_light_green117" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2420, 1836)
+
+[node name="tree_light_green118" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2846, 2061)
+
+[node name="tree_light_green119" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3242, 1567)
+
+[node name="tree_light_green120" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3297, 1670)
+
+[node name="tree_light_green121" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3451, 1613)
+
+[node name="tree_light_green122" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3795, 1694)
+
+[node name="tree_light_green123" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3637, 1543)
+
+[node name="tree_light_green124" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3805, 1388)
+
+[node name="tree_light_green125" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3935, 1332)
+
+[node name="tree_light_green126" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3736, 1288)
+
+[node name="tree_light_green127" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3624, 1253)
+
+[node name="tree_light_green128" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4237, 1478)
+
+[node name="tree_light_green129" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4119, 1393)
+
+[node name="tree_light_green130" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4032, 1548)
+
+[node name="tree_light_green131" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3986, 1170)
+
+[node name="tree_light_green132" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3956, 1045)
+
+[node name="tree_light_green133" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3847, 1104)
+
+[node name="tree_light_green134" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3842, 929)
+
+[node name="tree_light_green135" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3499, 945)
+
+[node name="tree_light_green152" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4013, 696)
+
+[node name="tree_light_green153" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3857, 777)
+
+[node name="tree_light_green154" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4069, 864)
+
+[node name="tree_light_green155" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4211, 709)
+
+[node name="tree_light_green156" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4336, 974)
+
+[node name="tree_light_green157" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4300, 1152)
+
+[node name="tree_light_green158" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4516, 1168)
+
+[node name="tree_light_green159" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4565, 1004)
+
+[node name="tree_light_green160" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4513, 848)
+
+[node name="tree_light_green161" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4677, 1074)
+
+[node name="tree_light_green162" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4616, 1315)
+rotation = 0.0180812
+
+[node name="tree_light_green163" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4765, 1424)
+rotation = 0.0180812
+
+[node name="tree_light_green180" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(6150, 1108)
+rotation = 0.0180812
+
+[node name="tree_light_green181" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(6015, 1055)
+rotation = 0.0180812
+
+[node name="tree_light_green182" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(6010, 1350)
+rotation = 0.0180812
+
+[node name="tree_light_green183" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5788, 1079)
+rotation = 0.0180812
+
+[node name="tree_light_green184" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5679, 1157)
+rotation = 0.0180812
+
+[node name="tree_light_green185" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5601, 1316)
+rotation = 0.0180812
+
+[node name="tree_light_green186" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5680, 1431)
+rotation = 0.0180812
+
+[node name="tree_light_green187" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5530, 1329)
+rotation = 0.0180812
+
+[node name="tree_light_green188" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5494, 1398)
+rotation = 0.0180812
+
+[node name="tree_light_green189" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5399, 1442)
+rotation = 0.0180812
+
+[node name="tree_light_green190" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5537, 1214)
+rotation = 0.0180812
+
+[node name="tree_light_green191" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5481, 1103)
+rotation = 0.0180812
+
+[node name="tree_light_green192" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5268, 1238)
+rotation = 0.0180812
+
+[node name="tree_light_green193" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5087, 1214)
+rotation = 0.0180812
+
+[node name="tree_light_green194" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4893, 1300)
+rotation = 0.0180812
+
+[node name="tree_light_green195" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4522, 1545)
+rotation = 0.0180812
+
+[node name="tree_light_green196" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5102, 1394)
+rotation = 0.0180812
+
+[node name="tree_light_green197" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2664, 2417)
+rotation = 0.0180812
+
+[node name="tree_light_green198" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2475, 2480)
+rotation = 0.0180812
+
+[node name="tree_light_green199" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2380, 2467)
+rotation = 0.0180812
+
+[node name="tree_light_green200" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2471, 2603)
+rotation = 0.0180812
+
+[node name="tree_light_green201" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2395, 2729)
+rotation = 0.0180812
+
+[node name="tree_light_green202" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2418, 2834)
+rotation = 0.0180812
+
+[node name="tree_light_green203" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2333, 2998)
+rotation = 0.0180812
+
+[node name="tree_light_green204" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2468, 3095)
+rotation = 0.0180812
+
+[node name="tree_light_green205" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2607, 2836)
+rotation = 0.0180812
+
+[node name="tree_light_green206" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2626, 2684)
+rotation = 0.0180812
+
+[node name="tree_light_green207" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2727, 2517)
+rotation = 0.0180812
+
+[node name="tree_light_green208" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2840, 2417)
+rotation = 0.0180812
+
+[node name="tree_light_green209" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2535, 2402)
+rotation = 0.0180812
+
+[node name="tree_light_green210" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2449, 2387)
+rotation = 0.0180812
+
+[node name="tree_light_green211" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2554, 2488)
+rotation = 0.0180812
+
+[node name="tree_light_green212" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2755, 2610)
+rotation = 0.0180812
+
+[node name="tree_light_green213" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2710, 2758)
+rotation = 0.0180812
+
+[node name="tree_light_green214" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2793, 3003)
+rotation = 0.0180812
+
+[node name="tree_light_green215" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2857, 2810)
+rotation = 0.0180812
+
+[node name="tree_light_green216" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2905, 2532)
+rotation = 0.0180812
+
+[node name="tree_light_green217" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3032, 2465)
+rotation = 0.0180812
+
+[node name="tree_light_green218" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3197, 2579)
+rotation = 0.0180812
+
+[node name="tree_light_green219" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3212, 2746)
+rotation = 0.0295217
+
+[node name="tree_light_green220" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3102, 2857)
+rotation = 0.0295217
+
+[node name="tree_light_green221" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3177, 3055)
+rotation = 0.0295217
+
+[node name="tree_light_green222" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3290, 2933)
+rotation = 0.0295217
+
+[node name="tree_light_green223" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3362, 2684)
+rotation = 0.0295217
+
+[node name="tree_light_green224" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3535, 2789)
+rotation = 0.0295217
+
+[node name="tree_light_green225" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3517, 2934)
+rotation = 0.0295217
+
+[node name="tree_light_green226" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3609, 3086)
+rotation = 0.0295217
+
+[node name="tree_light_green227" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3707, 2874)
+rotation = 0.0295217
+
+[node name="tree_light_green228" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3814, 2976)
+rotation = 0.0295217
+
+[node name="tree_light_green229" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3930, 3087)
+rotation = 0.0295217
+
+[node name="tree_light_green230" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4009, 2914)
+rotation = 0.0295217
+
+[node name="tree_light_green233" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3988, 2686)
+rotation = 0.0295217
+
+[node name="tree_light_green234" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3827, 2643)
+rotation = 0.0295217
+
+[node name="tree_light_green235" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3639, 2563)
+rotation = 0.0295217
+
+[node name="tree_light_green236" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3510, 2226)
+rotation = 0.0295217
+
+[node name="tree_light_green237" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3256, 2215)
+rotation = 0.0295217
+
+[node name="tree_light_green238" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3131, 2286)
+rotation = 0.0295217
+
+[node name="tree_light_green239" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3328, 2313)
+rotation = 0.0295217
+
+[node name="tree_light_green240" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3034, 2006)
+rotation = 0.0295217
+
+[node name="tree_light_green241" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3122, 1814)
+rotation = 0.0295217
+
+[node name="tree_light_green242" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3316, 1853)
+rotation = 0.0295217
+
+[node name="tree_light_green243" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3550, 1854)
+rotation = 0.0295217
+
+[node name="tree_light_green244" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3767, 2042)
+rotation = 0.0295217
+
+[node name="tree_light_green245" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3923, 2212)
+rotation = 0.0295217
+
+[node name="tree_light_green246" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4014, 2368)
+rotation = 0.0295217
+
+[node name="tree_light_green247" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4329, 2232)
+rotation = 0.0295217
+
+[node name="tree_light_green248" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4410, 2062)
+rotation = 0.0295217
+
+[node name="tree_light_green249" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4599, 1990)
+rotation = 0.0295217
+
+[node name="tree_light_green250" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4709, 1903)
+rotation = 0.0295217
+
+[node name="tree_light_green251" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4874, 2101)
+rotation = 0.0295217
+
+[node name="tree_light_green252" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4640, 2286)
+rotation = 0.0295217
+
+[node name="tree_light_green253" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4510, 2383)
+rotation = 0.0295217
+
+[node name="tree_light_green254" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4451, 2505)
+rotation = 0.0295217
+
+[node name="tree_light_green255" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4273, 2533)
+rotation = 0.0295217
+
+[node name="tree_light_green256" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4289, 2707)
+rotation = 0.0295217
+
+[node name="tree_light_green257" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4184, 2896)
+rotation = 0.0295217
+
+[node name="tree_light_green258" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4786, 2575)
+rotation = 0.0295217
+
+[node name="tree_light_green259" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4858, 1752)
+rotation = 0.0295217
+
+[node name="tree_light_green260" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5015, 1831)
+rotation = 0.0295217
+
+[node name="tree_light_green261" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5207, 1772)
+rotation = 0.0295217
+
+[node name="tree_light_green262" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5345, 1904)
+rotation = 0.0295217
+
+[node name="tree_light_green263" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5345, 2064)
+rotation = 0.0295217
+
+[node name="tree_light_green264" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5587, 1835)
+rotation = 0.0191066
+
+[node name="tree_light_green265" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5793, 2222)
+rotation = 0.0191066
+
+[node name="tree_light_green266" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(6283, 2306)
+rotation = 0.0191066
+
+[node name="tree_light_green267" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(6527, 2265)
+rotation = 0.0191066
+
+[node name="tree_light_green268" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(6883, 2268)
+rotation = 0.0191066
+
+[node name="tree_light_green269" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(7399, 2299)
+rotation = 0.0191066
+
+[node name="tree_light_green270" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5333, 2368)
+rotation = 0.0191066
+
+[node name="tree_light_green271" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5095, 2368)
+rotation = 0.0191066
+
+[node name="tree_light_green272" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5224, 2453)
+rotation = 0.0191066
+
+[node name="tree_light_green273" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5172, 1604)
+rotation = 0.0191066
+
+[node name="tree_light_green274" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3101, 2137)
+rotation = 0.0191066
+
+[node name="tree_light_green275" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3230, 2068)
+rotation = 0.0191066
+
+[node name="tree_light_green276" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3067, 1872)
+rotation = 0.0191066
+
+[node name="tree_light_green277" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(2963, 1907)
+rotation = 0.0191066
+
+[node name="tree_light_green278" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(5662, 2453)
+rotation = 0.0191066
+
+[node name="tree_light_green231" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(3904, 2863)
+rotation = 0.0295217
+
+[node name="tree_light_green232" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4062, 3040)
+rotation = 0.0295217
+
+[node name="tree_light_green164" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4437, 1330)
+rotation = 0.0180812
+
+[node name="tree_light_green165" parent="Collectable Objects/trees" instance=ExtResource("28_ow4i3")]
+position = Vector2(4437, 1330)
+rotation = 0.0180812
+
 [node name="bushes" type="Node2D" parent="Collectable Objects"]
 y_sort_enabled = true
 
@@ -4013,6 +4861,938 @@ position = Vector2(904, 3197)
 [node name="bush_dark23" parent="Collectable Objects/bushes" instance=ExtResource("17_5vm2v")]
 position = Vector2(179, 3270)
 
+[node name="bush_light" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1812, 320)
+
+[node name="bush_light2" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1746, 477)
+
+[node name="bush_light3" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1839, 567)
+
+[node name="bush_light4" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2022, 644)
+
+[node name="bush_light5" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2036, 464)
+
+[node name="bush_light6" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2317, 244)
+
+[node name="bush_light7" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2377, 450)
+
+[node name="bush_light8" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2654, 359)
+
+[node name="bush_light9" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2526, 638)
+
+[node name="bush_light10" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2402, 729)
+
+[node name="bush_light11" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2253, 854)
+
+[node name="bush_light12" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2036, 925)
+
+[node name="bush_light13" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1805, 999)
+
+[node name="bush_light14" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1564, 804)
+
+[node name="bush_light15" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1230, 627)
+
+[node name="bush_light16" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1081, 708)
+
+[node name="bush_light17" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1053, 871)
+
+[node name="bush_light18" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1279, 941)
+
+[node name="bush_light19" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1066, 1024)
+
+[node name="bush_light20" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1449, 1111)
+
+[node name="bush_light21" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1275, 1264)
+
+[node name="bush_light22" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(927, 1057)
+
+[node name="bush_light23" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(788, 1175)
+
+[node name="bush_light24" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(650, 1138)
+
+[node name="bush_light25" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(541, 1244)
+
+[node name="bush_light26" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(519, 1398)
+
+[node name="bush_light27" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(644, 1590)
+
+[node name="bush_light28" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(603, 1708)
+
+[node name="bush_light29" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(836, 1627)
+
+[node name="bush_light30" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(849, 1468)
+
+[node name="bush_light31" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1097, 1429)
+
+[node name="bush_light32" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1096, 1588)
+
+[node name="bush_light33" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1155, 1805)
+
+[node name="bush_light34" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1318, 1679)
+
+[node name="bush_light35" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1065, 1949)
+
+[node name="bush_light36" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(810, 1971)
+
+[node name="bush_light37" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(635, 2021)
+
+[node name="bush_light38" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(900, 2156)
+
+[node name="bush_light39" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(785, 2227)
+
+[node name="bush_light40" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(736, 2391)
+
+[node name="bush_light41" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(881, 2528)
+
+[node name="bush_light42" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(945, 2291)
+
+[node name="bush_light43" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1108, 2257)
+
+[node name="bush_light44" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1222, 2100)
+
+[node name="bush_light45" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1343, 2299)
+
+[node name="bush_light46" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1288, 2411)
+
+[node name="bush_light47" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1210, 2628)
+
+[node name="bush_light48" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1248, 2867)
+
+[node name="bush_light49" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1230, 3073)
+
+[node name="bush_light50" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1404, 3171)
+
+[node name="bush_light51" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1548, 3128)
+
+[node name="bush_light52" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1702, 3224)
+
+[node name="bush_light53" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1748, 3158)
+
+[node name="bush_light54" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1826, 3213)
+
+[node name="bush_light55" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1964, 3164)
+
+[node name="bush_light56" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2141, 3159)
+
+[node name="bush_light57" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1500, 2858)
+
+[node name="bush_light58" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1636, 2946)
+
+[node name="bush_light59" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1924, 3010)
+
+[node name="bush_light60" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2207, 3093)
+
+[node name="bush_light61" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2315, 3043)
+
+[node name="bush_light62" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2555, 3056)
+
+[node name="bush_light63" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2625, 3094)
+
+[node name="bush_light64" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2813, 3090)
+
+[node name="bush_light65" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2767, 3122)
+
+[node name="bush_light66" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2737, 3062)
+
+[node name="bush_light67" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2923, 3085)
+
+[node name="bush_light68" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3017, 3120)
+
+[node name="bush_light69" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3039, 3069)
+
+[node name="bush_light70" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3096, 3112)
+
+[node name="bush_light71" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3234, 3096)
+
+[node name="bush_light72" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3310, 3084)
+
+[node name="bush_light73" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3463, 3117)
+
+[node name="bush_light74" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3549, 3036)
+
+[node name="bush_light75" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3679, 3064)
+
+[node name="bush_light76" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3778, 3126)
+
+[node name="bush_light77" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3800, 3049)
+
+[node name="bush_light78" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3698, 2974)
+
+[node name="bush_light79" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4005, 3026)
+
+[node name="bush_light80" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4126, 3088)
+
+[node name="bush_light81" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4300, 2981)
+
+[node name="bush_light82" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4300, 2981)
+
+[node name="bush_light83" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4296, 2879)
+
+[node name="bush_light84" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4378, 2906)
+
+[node name="bush_light85" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4148, 2954)
+
+[node name="bush_light90" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4655, 2726)
+
+[node name="bush_light91" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4585, 2662)
+
+[node name="bush_light92" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4465, 2730)
+
+[node name="bush_light93" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4441, 2796)
+
+[node name="bush_light94" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4397, 2559)
+
+[node name="bush_light95" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5157, 2703)
+
+[node name="bush_light96" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5235, 2608)
+
+[node name="bush_light97" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5505, 2591)
+
+[node name="bush_light98" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5536, 2499)
+
+[node name="bush_light99" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5416, 2479)
+
+[node name="bush_light100" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5756, 2468)
+
+[node name="bush_light101" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5708, 2338)
+
+[node name="bush_light102" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5855, 2251)
+
+[node name="bush_light103" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6136, 2230)
+
+[node name="bush_light104" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6062, 2298)
+
+[node name="bush_light105" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6132, 2103)
+
+[node name="bush_light106" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6249, 2151)
+
+[node name="bush_light107" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6369, 2103)
+
+[node name="bush_light108" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6455, 2297)
+
+[node name="bush_light109" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6675, 2202)
+
+[node name="bush_light110" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6734, 2110)
+
+[node name="bush_light111" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6940, 2051)
+
+[node name="bush_light112" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7032, 2202)
+
+[node name="bush_light113" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7215, 2154)
+
+[node name="bush_light114" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7405, 2220)
+
+[node name="bush_light115" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7376, 1944)
+
+[node name="bush_light116" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7319, 1861)
+
+[node name="bush_light117" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7269, 1927)
+
+[node name="bush_light118" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7222, 1833)
+
+[node name="bush_light119" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7232, 1773)
+
+[node name="bush_light120" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7166, 1901)
+
+[node name="bush_light121" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7179, 1980)
+
+[node name="bush_light122" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7136, 1942)
+
+[node name="bush_light123" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7059, 1846)
+
+[node name="bush_light124" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(7106, 1740)
+
+[node name="bush_light125" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6989, 1698)
+
+[node name="bush_light126" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6941, 1539)
+
+[node name="bush_light127" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6804, 1589)
+
+[node name="bush_light128" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6838, 1813)
+
+[node name="bush_light129" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6698, 1772)
+
+[node name="bush_light130" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6633, 1625)
+
+[node name="bush_light131" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6613, 1977)
+
+[node name="bush_light132" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6553, 1870)
+
+[node name="bush_light133" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6425, 1925)
+
+[node name="bush_light134" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6359, 1763)
+
+[node name="bush_light135" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6439, 1592)
+
+[node name="bush_light136" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6312, 1601)
+
+[node name="bush_light137" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6232, 1852)
+
+[node name="bush_light138" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6322, 1977)
+
+[node name="bush_light139" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6120, 1758)
+
+[node name="bush_light140" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6102, 1581)
+
+[node name="bush_light141" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6163, 1453)
+
+[node name="bush_light142" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5933, 1518)
+
+[node name="bush_light143" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6326, 1398)
+
+[node name="bush_light144" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6471, 1415)
+
+[node name="bush_light145" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6416, 1215)
+
+[node name="bush_light146" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6367, 1057)
+
+[node name="bush_light147" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6291, 1275)
+
+[node name="bush_light148" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6589, 1144)
+
+[node name="bush_light149" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6570, 1010)
+
+[node name="bush_light150" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6790, 1117)
+
+[node name="bush_light151" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6653, 1315)
+
+[node name="bush_light152" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6645, 1462)
+
+[node name="bush_light153" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6917, 1293)
+
+[node name="bush_light154" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6949, 1102)
+
+[node name="bush_light155" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6915, 907)
+
+[node name="bush_light156" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6802, 981)
+
+[node name="bush_light157" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6365, 909)
+
+[node name="bush_light158" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6242, 854)
+
+[node name="bush_light159" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6268, 691)
+
+[node name="bush_light160" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6169, 693)
+
+[node name="bush_light161" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5989, 803)
+
+[node name="bush_light162" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5989, 803)
+
+[node name="bush_light163" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5783, 796)
+
+[node name="bush_light164" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6008, 949)
+
+[node name="bush_light165" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5536, 781)
+
+[node name="bush_light166" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5382, 696)
+
+[node name="bush_light167" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5364, 845)
+
+[node name="bush_light168" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5112, 859)
+
+[node name="bush_light169" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5158, 691)
+
+[node name="bush_light170" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4963, 598)
+
+[node name="bush_light171" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4810, 793)
+
+[node name="bush_light172" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4739, 657)
+
+[node name="bush_light173" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4805, 928)
+
+[node name="bush_light174" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4700, 520)
+
+[node name="bush_light175" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4517, 550)
+
+[node name="bush_light176" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4398, 614)
+
+[node name="bush_light177" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4324, 485)
+
+[node name="bush_light178" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4283, 464)
+
+[node name="bush_light179" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4112, 342)
+
+[node name="bush_light180" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4056, 539)
+
+[node name="bush_light181" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3977, 426)
+
+[node name="bush_light182" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3870, 318)
+
+[node name="bush_light183" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3805, 402)
+
+[node name="bush_light184" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3812, 536)
+
+[node name="bush_light185" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3705, 447)
+
+[node name="bush_light186" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3557, 338)
+
+[node name="bush_light187" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3459, 408)
+
+[node name="bush_light188" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3300, 339)
+
+[node name="bush_light189" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3133, 373)
+
+[node name="bush_light190" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3297, 449)
+
+[node name="bush_light191" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3145, 577)
+
+[node name="bush_light192" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3342, 654)
+
+[node name="bush_light193" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3484, 520)
+
+[node name="bush_light194" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3537, 695)
+
+[node name="bush_light195" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3742, 709)
+
+[node name="bush_light196" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3536, 879)
+
+[node name="bush_light197" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3513, 1064)
+
+[node name="bush_light198" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3813, 899)
+
+[node name="bush_light199" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3926, 762)
+
+[node name="bush_light200" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4102, 767)
+
+[node name="bush_light201" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4097, 911)
+
+[node name="bush_light202" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4383, 836)
+
+[node name="bush_light203" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4270, 693)
+
+[node name="bush_light204" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4245, 992)
+
+[node name="bush_light205" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4005, 1090)
+
+[node name="bush_light206" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4240, 1230)
+
+[node name="bush_light207" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4448, 1144)
+
+[node name="bush_light208" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4563, 1053)
+
+[node name="bush_light209" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4654, 1229)
+
+[node name="bush_light210" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4641, 1424)
+
+[node name="bush_light211" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4805, 1452)
+
+[node name="bush_light212" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4921, 1343)
+
+[node name="bush_light213" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4899, 1191)
+
+[node name="bush_light214" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5034, 1093)
+
+[node name="bush_light215" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5122, 1217)
+
+[node name="bush_light216" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5110, 1348)
+
+[node name="bush_light217" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5332, 1208)
+
+[node name="bush_light218" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5341, 1448)
+
+[node name="bush_light219" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5515, 1149)
+
+[node name="bush_light220" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5617, 1013)
+
+[node name="bush_light221" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5719, 1192)
+
+[node name="bush_light222" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5743, 1330)
+
+[node name="bush_light223" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5560, 1352)
+
+[node name="bush_light224" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5809, 1440)
+
+[node name="bush_light225" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6018, 1237)
+
+[node name="bush_light226" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5843, 1077)
+
+[node name="bush_light227" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(6117, 1047)
+
+[node name="bush_light228" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5766, 1558)
+
+[node name="bush_light229" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5869, 1883)
+
+[node name="bush_light230" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5558, 1716)
+
+[node name="bush_light231" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5271, 1687)
+
+[node name="bush_light232" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5242, 1939)
+
+[node name="bush_light233" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5466, 2159)
+
+[node name="bush_light234" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4872, 1656)
+
+[node name="bush_light235" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4703, 1795)
+
+[node name="bush_light236" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4925, 1897)
+
+[node name="bush_light237" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4643, 1918)
+
+[node name="bush_light238" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4914, 2153)
+
+[node name="bush_light241" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4409, 1895)
+
+[node name="bush_light242" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4371, 1591)
+
+[node name="bush_light243" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4040, 1432)
+
+[node name="bush_light244" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3752, 1530)
+
+[node name="bush_light245" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3677, 1351)
+
+[node name="bush_light246" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3538, 1395)
+
+[node name="bush_light247" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3275, 1459)
+
+[node name="bush_light248" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3519, 1606)
+
+[node name="bush_light249" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3152, 1572)
+
+[node name="bush_light250" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2723, 1609)
+
+[node name="bush_light251" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2308, 1578)
+
+[node name="bush_light252" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2206, 1485)
+
+[node name="bush_light253" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1923, 1479)
+
+[node name="bush_light254" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1907, 1380)
+
+[node name="bush_light255" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2106, 1290)
+
+[node name="bush_light256" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2150, 1095)
+
+[node name="bush_light257" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1784, 1123)
+
+[node name="bush_light258" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1504, 1223)
+
+[node name="bush_light259" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1652, 1430)
+
+[node name="bush_light260" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1644, 1729)
+
+[node name="bush_light261" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1868, 1618)
+
+[node name="bush_light262" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1454, 1759)
+
+[node name="bush_light263" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1585, 1970)
+
+[node name="bush_light264" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1963, 1789)
+
+[node name="bush_light265" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2160, 1977)
+
+[node name="bush_light266" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2344, 2149)
+
+[node name="bush_light267" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2171, 2370)
+
+[node name="bush_light268" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1721, 2436)
+
+[node name="bush_light269" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1570, 2414)
+
+[node name="bush_light270" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1467, 2587)
+
+[node name="bush_light271" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(1909, 2631)
+
+[node name="bush_light272" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2024, 2872)
+
+[node name="bush_light273" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2305, 2839)
+
+[node name="bush_light274" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2200, 2617)
+
+[node name="bush_light275" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2506, 2652)
+
+[node name="bush_light276" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2499, 2409)
+
+[node name="bush_light277" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2684, 2459)
+
+[node name="bush_light278" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2787, 2655)
+
+[node name="bush_light279" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2710, 2857)
+
+[node name="bush_light280" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2892, 2781)
+
+[node name="bush_light281" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3004, 2589)
+
+[node name="bush_light282" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3224, 2635)
+
+[node name="bush_light283" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3212, 2858)
+
+[node name="bush_light284" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3172, 2953)
+
+[node name="bush_light285" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3394, 2915)
+
+[node name="bush_light286" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3412, 2659)
+
+[node name="bush_light287" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3621, 2788)
+
+[node name="bush_light288" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2674, 2160)
+
+[node name="bush_light289" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2435, 1951)
+
+[node name="bush_light290" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3228, 1915)
+
+[node name="bush_light292" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3064, 1764)
+
+[node name="bush_light293" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3507, 1937)
+
+[node name="bush_light294" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3710, 1819)
+
+[node name="bush_light295" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3905, 1994)
+
+[node name="bush_light296" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3180, 2070)
+
+[node name="bush_light297" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3078, 2325)
+
+[node name="bush_light298" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3406, 2280)
+
+[node name="bush_light299" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3628, 2182)
+
+[node name="bush_light300" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3514, 2368)
+
+[node name="bush_light301" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3571, 2595)
+
+[node name="bush_light302" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3847, 2409)
+
+[node name="bush_light303" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3785, 2330)
+
+[node name="bush_light304" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4031, 2245)
+
+[node name="bush_light310" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4848, 2374)
+
+[node name="bush_light311" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(5363, 2282)
+
+[node name="bush_light305" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4052, 2529)
+
+[node name="bush_light306" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(3897, 2617)
+
+[node name="bush_light307" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4134, 2739)
+
+[node name="bush_light308" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4235, 2427)
+
+[node name="bush_light309" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4235, 2427)
+
+[node name="bush_light291" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(2833, 1791)
+
+[node name="bush_light239" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4619, 2117)
+
+[node name="bush_light87" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4770, 2740)
+
+[node name="bush_light88" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4796, 2836)
+
+[node name="bush_light89" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4957, 2739)
+rotation = -1.30464
+
+[node name="bush_light86" parent="Collectable Objects/bushes" instance=ExtResource("18_senul")]
+position = Vector2(4585, 2820)
+rotation = 0.118821
+
 [node name="seashells" type="Node2D" parent="Collectable Objects"]
 y_sort_enabled = true
 
@@ -4236,42 +6016,3 @@ position = Vector2(4085, 1744)
 
 [node name="test" type="Node2D" parent="."]
 y_sort_enabled = true
-
-[node name="tree_snow" parent="test" instance=ExtResource("13_e2map")]
-position = Vector2(4019, 1784)
-
-[node name="tree_red" parent="test" instance=ExtResource("12_11ptr")]
-position = Vector2(3985, 1786)
-
-[node name="tree_dark_green" parent="test" instance=ExtResource("27_a0xc3")]
-position = Vector2(3947, 1785)
-
-[node name="tree_light_green" parent="test" instance=ExtResource("28_ow4i3")]
-position = Vector2(3911, 1786)
-
-[node name="algae_dark_green" parent="test" instance=ExtResource("11_l2how")]
-position = Vector2(3979, 1718)
-
-[node name="algae_light_green" parent="test" instance=ExtResource("10_yi2oe")]
-position = Vector2(3949, 1718)
-
-[node name="algae_red" parent="test" instance=ExtResource("9_lmrgc")]
-position = Vector2(3919, 1718)
-
-[node name="red_seashell" parent="test" instance=ExtResource("18_4ka7q")]
-position = Vector2(3881, 1741)
-
-[node name="purple_seashell" parent="test" instance=ExtResource("19_va5xw")]
-position = Vector2(3848, 1732)
-
-[node name="bush_snow50" parent="test" instance=ExtResource("14_e2map")]
-position = Vector2(4057, 1720)
-
-[node name="bush_dark" parent="test" instance=ExtResource("17_5vm2v")]
-position = Vector2(4051, 1747)
-
-[node name="bush_light" parent="test" instance=ExtResource("18_senul")]
-position = Vector2(4066, 1766)
-
-[node name="bush_red26" parent="test" instance=ExtResource("14_4clvq")]
-position = Vector2(4094, 1765)
