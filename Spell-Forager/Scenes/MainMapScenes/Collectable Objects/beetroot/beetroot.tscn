@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cq0inmlweh2wr" path="res://Scripts/MainMap/Collectable Objects/beetroot/beetroot.gd" id="1_5hops"]
 [ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_w8uyn"]
-[ext_resource type="AudioStream" uid="uid://68ssq2x5xsre" path="res://Assets/MainMapAssets/item_pickup6.ogg" id="3_2benb"]
+[ext_resource type="AudioStream" uid="uid://o5v2fc3d8l8u" path="res://Assets/MainMapAssets/item_pickup6.mp3" id="3_2benb"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
 
