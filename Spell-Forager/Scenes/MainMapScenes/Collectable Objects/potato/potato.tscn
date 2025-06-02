@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bnm341jdthjpc" path="res://Scripts/MainMap/Collectable Objects/potato/potato.gd" id="1_h6h0m"]
 [ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_ofwnb"]
 [ext_resource type="Texture2D" uid="uid://2308v5is0vcs" path="res://Assets/MainMapAssets/potato.png" id="3_ofwnb"]
-[ext_resource type="AudioStream" uid="uid://68ssq2x5xsre" path="res://Assets/MainMapAssets/item_pickup6.ogg" id="4_q5txw"]
+[ext_resource type="AudioStream" uid="uid://o5v2fc3d8l8u" path="res://Assets/MainMapAssets/item_pickup6.mp3" id="4_q5txw"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
 
