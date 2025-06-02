@@ -1,3 +1,34 @@
-res://Scenes/MainMapScenes/main_map.tscn
+res://Scenes/MainMapScenes/Collectable Objects/seashell/red_seashell.tscn
 res://Assets/MainMapAssets/MainMapTileSet.tres
 res://Assets/MainMapAssets/pickable.gdshader
+res://Scenes/MainMapScenes/Collectable Objects/potato/potato.tscn
+res://Scenes/MainMapScenes/Collectable Objects/parsley/parsley.tscn
+res://Scenes/MainMapScenes/Collectable Objects/onion/onion.tscn
+res://Scenes/MainMapScenes/Collectable Objects/lettuce/lettuce.tscn
+res://Scenes/MainMapScenes/Collectable Objects/carrot/carrot.tscn
+res://Scenes/MainMapScenes/Collectable Objects/beetroot/beetroot.tscn
+res://Scenes/MainMapScenes/Collectable Objects/seashell/purple_seashell.tscn
+res://Scenes/MainMapScenes/main_map.tscn
+res://Scripts/MainMap/Collectable Objects/beetroot/beetroot.gd
+res://Scripts/MainMap/Collectable Objects/seashell/purple_seashell.gd
+res://Scripts/MainMap/Collectable Objects/carrot/carrot.gd
+res://Scripts/MainMap/Collectable Objects/lettuce/lettuce.gd
+res://Scripts/MainMap/Collectable Objects/onion/onion.gd
+res://Scripts/MainMap/Collectable Objects/parsley/parsley.gd
+res://Scripts/MainMap/Collectable Objects/potato/potato.gd
+res://Scripts/MainMap/Collectable Objects/seashell/red_seashell.gd
+res://Scenes/MainMapScenes/Collectable Objects/algae/algae_dark_green.tscn
+res://Scripts/MainMap/Collectable Objects/algae/algae_red.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/bush_dark.tscn
+res://Scripts/MainMap/Collectable Objects/bush/bush_dark.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/bush_light.tscn
+res://Scripts/MainMap/Collectable Objects/bush/bush_light.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/bush_red.tscn
+res://Scripts/MainMap/Collectable Objects/bush/bush_red.gd
+res://Scenes/MainMapScenes/Collectable Objects/bush/bush_snow.tscn
+res://Scripts/MainMap/Collectable Objects/bush/bush_snow.gd
+res://Scenes/MainMapScenes/Collectable Objects/tree/tree_dark_green.tscn
+res://Scripts/MainMap/Collectable Objects/tree/tree_dark_green.gd
+res://Scenes/MainMapScenes/Collectable Objects/tree/tree_red.tscn
+res://Scripts/MainMap/Collectable Objects/tree/tree_red.gd
+res://Scenes/MainMapScenes/Collectable Objects/tree/tree_snow.tscn

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://mqhekiybmb0l" path="res://Scripts/MainMap/Collectable Objects/onion/onion.gd" id="1_50s66"]
 [ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_lcrhl"]
-[ext_resource type="AudioStream" uid="uid://68ssq2x5xsre" path="res://Assets/MainMapAssets/item_pickup6.ogg" id="3_bnt5p"]
+[ext_resource type="AudioStream" uid="uid://o5v2fc3d8l8u" path="res://Assets/MainMapAssets/item_pickup6.mp3" id="3_bnt5p"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
 

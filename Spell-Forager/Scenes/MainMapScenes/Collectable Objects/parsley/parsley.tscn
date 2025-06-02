@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cr46cadxj4ar0" path="res://Scripts/MainMap/Collectable Objects/parsley/parsley.gd" id="1_gwyql"]
 [ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_d601m"]
-[ext_resource type="AudioStream" uid="uid://68ssq2x5xsre" path="res://Assets/MainMapAssets/item_pickup6.ogg" id="3_3yb4y"]
+[ext_resource type="AudioStream" uid="uid://o5v2fc3d8l8u" path="res://Assets/MainMapAssets/item_pickup6.mp3" id="3_3yb4y"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
 

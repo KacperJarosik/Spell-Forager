@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://mjwr4jf3j17t" path="res://Scripts/MainMap/Collectable Objects/seashell/red_seashell.gd" id="1_7i8ry"]
 [ext_resource type="Texture2D" uid="uid://dcslb00r3p18i" path="res://Assets/MainMapAssets/collectable.png" id="2_nhvaf"]
-[ext_resource type="AudioStream" uid="uid://68ssq2x5xsre" path="res://Assets/MainMapAssets/item_pickup6.ogg" id="3_nhvaf"]
+[ext_resource type="AudioStream" uid="uid://o5v2fc3d8l8u" path="res://Assets/MainMapAssets/item_pickup6.mp3" id="3_nhvaf"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
 
