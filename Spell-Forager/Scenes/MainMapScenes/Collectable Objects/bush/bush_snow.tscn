@@ -1,0 +1,68 @@
+[gd_scene load_steps=9 format=3 uid="uid://u0husqk062ct"]
+
+[ext_resource type="Script" uid="uid://dhj58pqu0ux6f" path="res://Scripts/MainMap/Collectable Objects/bush/bush_snow.gd" id="1_lbr8p"]
+[ext_resource type="Texture2D" uid="uid://dcslb00r3p18i" path="res://Assets/MainMapAssets/collectable.png" id="2_i14yp"]
+[ext_resource type="AudioStream" uid="uid://cyu4bj1b3bk4a" path="res://Assets/MainMapAssets/bush_looting4.ogg" id="3_i14yp"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i14yp"]
+atlas = ExtResource("2_i14yp")
+region = Rect2(15, 111, 18, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mpo2k"]
+atlas = ExtResource("2_i14yp")
+region = Rect2(47, 111, 18, 18)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i3pyg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i14yp")
+}],
+"loop": true,
+"name": &"state0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mpo2k")
+}],
+"loop": true,
+"name": &"state1",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p3we2"]
+radius = 12.0
+
+[node name="bush_snow" type="Node2D"]
+script = ExtResource("1_lbr8p")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+material = SubResource("ShaderMaterial_ha7ij")
+position = Vector2(0, 3)
+sprite_frames = SubResource("SpriteFrames_i3pyg")
+animation = &"state1"
+
+[node name="pickable_area" type="Area2D" parent="."]
+position = Vector2(0, 3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pickable_area"]
+shape = SubResource("CircleShape2D_p3we2")
+
+[node name="growth_timer" type="Timer" parent="."]
+wait_time = 2.0
+
+[node name="Marker2D" type="Marker2D" parent="."]
+position = Vector2(0, 3)
+
+[node name="Pickup_sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_i14yp")
+volume_db = 4.0
+pitch_scale = 3.0
+bus = &"SFX"
+
+[connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
+[connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
+[connection signal="timeout" from="growth_timer" to="." method="_on_growth_timer_timeout"]

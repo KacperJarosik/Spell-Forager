@@ -1,0 +1,80 @@
+[gd_scene load_steps=11 format=3 uid="uid://dp5rcd55xipb2"]
+
+[ext_resource type="Script" uid="uid://bnm341jdthjpc" path="res://Scripts/MainMap/Collectable Objects/potato/potato.gd" id="1_h6h0m"]
+[ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_ofwnb"]
+[ext_resource type="Texture2D" uid="uid://2308v5is0vcs" path="res://Assets/MainMapAssets/potato.png" id="3_ofwnb"]
+[ext_resource type="AudioStream" uid="uid://o5v2fc3d8l8u" path="res://Assets/MainMapAssets/item_pickup6.mp3" id="4_q5txw"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ha7ij"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q5txw"]
+atlas = ExtResource("2_ofwnb")
+region = Rect2(128, 32, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_stpcx"]
+atlas = ExtResource("2_ofwnb")
+region = Rect2(144, 32, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_050jb"]
+atlas = ExtResource("3_ofwnb")
+region = Rect2(64, 0, 16, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i3pyg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q5txw")
+}],
+"loop": true,
+"name": &"state0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_stpcx")
+}],
+"loop": true,
+"name": &"state1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_050jb")
+}],
+"loop": true,
+"name": &"state2",
+"speed": 0.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p3we2"]
+radius = 10.198
+
+[node name="potato" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_h6h0m")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+y_sort_enabled = true
+material = SubResource("ShaderMaterial_ha7ij")
+sprite_frames = SubResource("SpriteFrames_i3pyg")
+animation = &"state2"
+
+[node name="pickable_area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pickable_area"]
+position = Vector2(0, 5)
+shape = SubResource("CircleShape2D_p3we2")
+
+[node name="growth_timer" type="Timer" parent="."]
+wait_time = 2.0
+
+[node name="Marker2D" type="Marker2D" parent="."]
+
+[node name="Pickup_sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_q5txw")
+volume_db = 4.0
+bus = &"SFX"
+
+[connection signal="body_entered" from="pickable_area" to="." method="_on_pickable_area_body_entered"]
+[connection signal="body_exited" from="pickable_area" to="." method="_on_pickable_area_body_exited"]
+[connection signal="timeout" from="growth_timer" to="." method="_on_growth_timer_timeout"]
