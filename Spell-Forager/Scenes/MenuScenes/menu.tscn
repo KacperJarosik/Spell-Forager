@@ -523,3 +523,5 @@ theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_ecwwa")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_gj3s0")
 theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_s05n8")
 theme_override_styles/normal = SubResource("StyleBoxEmpty_wwhxq")
+
+[node name="SFXPlayer" type="AudioStreamPlayer" parent="."]

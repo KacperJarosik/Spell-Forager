@@ -4,6 +4,12 @@ extends Node2D
 @onready var miniMap = $CanvasLayer/UiNight/HBoxContainer/Panel3/MarginContainer/NightMap
 @onready var menu = $CanvasLayer/Menu
 @onready var canvas = $CanvasLayer
+@onready var fadeRect = $CanvasLayer/FadeRect
+@onready var musicPlayer = $MusicPlayer
+@onready var sfxPlayer = $SFXPlayer
+@onready var openChestSound = preload("res://Sounds/Night/chest_open.ogg")
+@onready var closeChestSound = preload("res://Sounds/Night/chest_close.ogg")
+@onready var switchRoomSound = preload("res://Sounds/Night/room_enter.ogg")
 @onready var corridorScene = preload("res://Scenes/NightScenes/corridor.tscn")
 @onready var roomScene = preload("res://Scenes/NightScenes/room.tscn")
 @onready var mainMapScene = preload("res://Scenes/MainMapScenes/main_map.tscn")
@@ -35,6 +41,7 @@ func _ready() -> void:
 	_on_room_entered(rooms[0][1])
 	_on_room_complition()
 	menu.z_index = 100
+	musicPlayer.play()
 
 
 func _process(delta: float) -> void:
@@ -60,8 +67,16 @@ func _on_room_clicked(room: Vector2):
 			corridorInstance = corridorScene.instantiate()
 			corridorInstance.exited_corridor.connect(_on_corridor_exited)
 			corridorInstance.size = int(corridorSize / 3)
+			var tween := get_tree().create_tween()
+			tween.tween_property(fadeRect, "color", Color(0,0,0,1), 0.8)
+			play_sound(switchRoomSound)
+			await tween.finished
 			self.remove_child(roomInstance)
 			self.add_child(corridorInstance)
+			tween = get_tree().create_tween()
+			tween.tween_property(fadeRect, "color", Color(0,0,0,0), 0.8)
+			await tween.finished
+			musicPlayer.pitch_scale = 1.2
 			drewCurrentRoomTile = false
 			for room_ in rooms:
 				if room_[0]:
@@ -71,6 +86,10 @@ func _on_room_clicked(room: Vector2):
 		
 		
 func _on_corridor_exited(side):
+	var tween := get_tree().create_tween()
+	tween.tween_property(fadeRect, "color", Color(0,0,0,1), 0.8)
+	play_sound(switchRoomSound)
+	await tween.finished
 	self.remove_child(corridorInstance)
 	if side == 0:
 		_on_room_entered(lastRoom)
@@ -86,6 +105,7 @@ func _on_room_complition():
 
 
 func _on_room_entered(room: Vector2):
+	musicPlayer.pitch_scale = 1.0
 	currentRoom = room
 	roomInstance = roomScene.instantiate()
 	roomInstance.encounter_ended.connect(_on_room_complition)
@@ -97,6 +117,8 @@ func _on_room_entered(room: Vector2):
 		var enemy = enemyNightScene.instantiate()
 		enemy.position = Vector2(1000, 800)
 		roomInstance.add_child(enemy) 
+	var tween := get_tree().create_tween()
+	tween.tween_property(fadeRect, "color", Color(0,0,0,0), 0.8)
 	self.add_child(roomInstance)
 
 
@@ -117,5 +139,18 @@ func _end_night():
 
 func _on_chest_opened(loot):
 	var chestLootInstance = preload("res://Scenes/NightScenes/chest_loot.tscn").instantiate()
+	play_sound(openChestSound)
 	chestLootInstance.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	canvas.add_child(chestLootInstance)
+	await get_tree().create_timer(2).timeout
+	_on_chest_closed(chestLootInstance)
+
+
+func _on_chest_closed(lootInstance):
+	canvas.remove_child(lootInstance)
+	play_sound(closeChestSound)
+
+
+func play_sound(sound):
+	sfxPlayer.stream = sound
+	sfxPlayer.play()
