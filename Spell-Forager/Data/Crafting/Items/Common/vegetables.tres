@@ -1,8 +1,14 @@
-[gd_resource type="Resource" script_class="CraftingItem" load_steps=2 format=3 uid="uid://cmely5nsa7h6u"]
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=4 format=3 uid="uid://cmely5nsa7h6u"]
 
 [ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_8gmbl"]
+[ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_oek3m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vfkfe"]
+atlas = ExtResource("2_oek3m")
+region = Rect2(191.5, 46.5, 18, 18)
 
 [resource]
 script = ExtResource("1_8gmbl")
 name = "Vegetables"
+texture = SubResource("AtlasTexture_vfkfe")
 metadata/_custom_type_script = "uid://7ag2i3dajgcs"

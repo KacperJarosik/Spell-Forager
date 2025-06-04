@@ -4,7 +4,9 @@ extends Node
 
 
 func _ready() -> void:
-	pass
+	add_item("Seaweed")
+	add_item("Vegetables")
+	add_item("Trash")
 	
 	
 func add_item(item: String):
@@ -52,3 +54,14 @@ func find_item_from_string(item: String):
 				if key == item:
 					return dict[key]
 	return ""
+
+
+func get_items():
+	var list = []
+	for inventoryItem in inventory.items:
+		var item = []
+		item.append(inventoryItem.quantity)
+		item.append(inventoryItem.item.texture)
+		list.append(item)
+	return list
+		

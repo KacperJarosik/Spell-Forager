@@ -1,8 +1,14 @@
-[gd_resource type="Resource" script_class="CraftingItem" load_steps=2 format=3 uid="uid://bnub4vlymhucx"]
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=4 format=3 uid="uid://bnub4vlymhucx"]
 
 [ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_56l2l"]
+[ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_8sfbs"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eo0ny"]
+atlas = ExtResource("2_8sfbs")
+region = Rect2(288, 559, 16, 18)
 
 [resource]
 script = ExtResource("1_56l2l")
 name = "Seaweed"
+texture = SubResource("AtlasTexture_eo0ny")
 metadata/_custom_type_script = "uid://7ag2i3dajgcs"
