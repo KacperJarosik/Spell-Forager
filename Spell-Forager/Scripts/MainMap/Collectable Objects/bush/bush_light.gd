@@ -20,7 +20,6 @@ func _process(delta: float) -> void:
 	elif state == "state2":
 		$AnimatedSprite2D.play("state2")
 		if player_in_area:
-			# Załaduj shader po UID
 			var shader = load("uid://x1auik81dfgm") as Shader
 			if shader != null:
 				var shader_material = ShaderMaterial.new()
@@ -28,15 +27,15 @@ func _process(delta: float) -> void:
 				$AnimatedSprite2D.material = shader_material
 
 			if Input.is_action_just_pressed("Interaction"):
+				randomize()
+				$Pickup_sound.pitch_scale = randf_range(0.8, 1.2)
+				$Pickup_sound.play()
 				state = "state0"
-				var choice = randi() % 3
-				if choice == 0:
-					drop_stick()
-				elif choice == 1:
-					drop_light_leaf()
-				else:
-					drop_red_berries()
-				$AnimatedSprite2D.material = null  # Usuń efekt shaderowy
+				match randi() % 3:
+					0: drop_stick()
+					1: drop_light_leaf()
+					2: drop_red_berries()
+				$AnimatedSprite2D.material = null
 				
 func _on_pickable_area_body_entered(body: Node2D) -> void:
 	if body.has_method("player"):

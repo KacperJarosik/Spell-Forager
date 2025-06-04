@@ -28,6 +28,9 @@ func _process(delta: float) -> void:
 				$AnimatedSprite2D.material = shader_material
 
 			if Input.is_action_just_pressed("Interaction"):
+				randomize()
+				$Pickup_sound.pitch_scale = randf_range(0.8, 1.2)
+				$Pickup_sound.play()
 				state = "state0"
 				drop_beetroot()
 				$AnimatedSprite2D.material = null  # Usuń efekt shaderowy
