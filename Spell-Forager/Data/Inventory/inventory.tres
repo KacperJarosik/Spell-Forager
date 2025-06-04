@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Inventory" load_steps=5 format=3 uid="uid://bfe67xf0xq8sd"]
+
+[ext_resource type="Script" uid="uid://c0300bl7ercvj" path="res://Data/Inventory/inventory_item.gd" id="1_qvnmv"]
+[ext_resource type="Script" uid="uid://cwmu2s5erbggq" path="res://Data/Inventory/inventory.gd" id="2_of8tx"]
+[ext_resource type="Resource" uid="uid://7vod3dfga3qc" path="res://Data/Crafting/Items/Legendary/cornucopia.tres" id="3_edp78"]
+
+[sub_resource type="Resource" id="Resource_ce38g"]
+script = ExtResource("1_qvnmv")
+item = ExtResource("3_edp78")
+quantity = 2
+
+[resource]
+script = ExtResource("2_of8tx")
+items = Array[ExtResource("1_qvnmv")]([SubResource("Resource_ce38g")])
+metadata/_custom_type_script = "uid://cwmu2s5erbggq"

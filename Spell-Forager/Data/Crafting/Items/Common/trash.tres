@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=2 format=3 uid="uid://csg68g6pjcrib"]
+
+[ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_jfqbx"]
+
+[resource]
+script = ExtResource("1_jfqbx")
+name = "Trash"
+metadata/_custom_type_script = "uid://7ag2i3dajgcs"
