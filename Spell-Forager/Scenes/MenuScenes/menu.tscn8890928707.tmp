@@ -1,0 +1,56 @@
+[gd_scene load_steps=3 format=3 uid="uid://c3twv6h58ffnb"]
+
+[ext_resource type="Script" uid="uid://c7k7wscw4pe4e" path="res://Scripts/MenuScripts/menu.gd" id="1_cn5j2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3uixi"]
+bg_color = Color(0, 0, 0, 0.294118)
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cn5j2")
+
+[node name="background" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_3uixi")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 108.0
+offset_right = 1824.0
+offset_bottom = 972.0
+
+[node name="Book" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/MarginContainer"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Forest" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "forest"
+
+[node name="Settings" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "settings"
+
+[node name="Inventory" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "inventory"

@@ -24,7 +24,7 @@ func _process(delta: float) -> void:
 		if Input.is_action_just_pressed("Interaction"):
 			$AnimatedSprite2D.material = null  # Usuń efekt shaderowy
 			# Zmiana sceny na combat !!!
-			get_tree().change_scene_to_file("uid://lyifup8wm55s")
+			get_tree().change_scene_to_file("res://Scenes/NightScenes/night.tscn")
 	elif player_in_area_activation2:
 		$AnimatedSprite2D.play("activation2")
 	elif player_in_area_activation1:

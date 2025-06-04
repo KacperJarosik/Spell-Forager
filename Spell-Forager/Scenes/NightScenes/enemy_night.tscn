@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=3 uid="uid://cmndxmnyh72hf"]
+
+[ext_resource type="Script" uid="uid://dtr383s1olie0" path="res://Scripts/NightScripts/enemy_night.gd" id="1_uxq7x"]
+[ext_resource type="Texture2D" uid="uid://b75cxrehrn353" path="res://icon.svg" id="2_gvlhr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ebrfh"]
+radius = 65.123
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_s4evs"]
+radius = 323.006
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_50jy6"]
+radius = 179.003
+
+[node name="EnemyNight" type="CharacterBody2D"]
+script = ExtResource("1_uxq7x")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_gvlhr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_ebrfh")
+
+[node name="Vision" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vision"]
+shape = SubResource("CircleShape2D_s4evs")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+autostart = true
+
+[node name="Encounter" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Encounter"]
+shape = SubResource("CircleShape2D_50jy6")
+
+[connection signal="body_entered" from="Vision" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Vision" to="." method="_on_area_2d_body_exited"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="Encounter" to="." method="_on_encounter_body_entered"]
