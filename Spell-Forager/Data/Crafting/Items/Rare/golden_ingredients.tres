@@ -1,8 +1,11 @@
-[gd_resource type="Resource" script_class="CraftingItem" load_steps=2 format=3 uid="uid://w2ahqa87fjae"]
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=3 format=3 uid="uid://w2ahqa87fjae"]
 
 [ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_md102"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_md102"]
 
 [resource]
 script = ExtResource("1_md102")
 name = "Golden Ingredients"
+texture = SubResource("AtlasTexture_md102")
 metadata/_custom_type_script = "uid://7ag2i3dajgcs"
