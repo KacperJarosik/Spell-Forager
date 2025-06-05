@@ -16,6 +16,7 @@ grow_vertical = 2
 
 [node name="Panel" type="Panel" parent="."]
 custom_minimum_size = Vector2(180, 180)
+layout_mode = 0
 offset_right = 180.0
 offset_bottom = 180.0
 mouse_filter = 1

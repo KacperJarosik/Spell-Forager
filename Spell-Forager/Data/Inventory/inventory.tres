@@ -1,16 +1,16 @@
-[gd_resource type="Resource" script_class="Inventory" load_steps=21 format=3 uid="uid://80b3nesmndo5"]
+[gd_resource type="Resource" script_class="Inventory" load_steps=21 format=3]
 
-[ext_resource type="Script" uid="uid://c0300bl7ercvj" path="res://Data/Inventory/inventory_item.gd" id="1_qvnmv"]
-[ext_resource type="Resource" uid="uid://b5uwg12af3bea" path="res://Data/Crafting/Items/Common/berry.tres" id="2_edp78"]
-[ext_resource type="Script" uid="uid://cwmu2s5erbggq" path="res://Data/Inventory/inventory.gd" id="2_of8tx"]
-[ext_resource type="Resource" uid="uid://bqwvqtc41jsj" path="res://Data/Crafting/Items/Common/pine_cone.tres" id="3_edp78"]
-[ext_resource type="Resource" uid="uid://dbwnlif55xep0" path="res://Data/Crafting/Items/Common/snow.tres" id="4_b3aae"]
-[ext_resource type="Resource" uid="uid://ciof2r0uj2ry5" path="res://Data/Crafting/Items/Common/shells.tres" id="5_ce38g"]
-[ext_resource type="Resource" uid="uid://276nmewg8no2" path="res://Data/Crafting/Items/Common/leaves.tres" id="6_d767t"]
-[ext_resource type="Resource" uid="uid://cx4grgt28jn0m" path="res://Data/Crafting/Items/Common/sticks.tres" id="7_hhbs5"]
-[ext_resource type="Resource" uid="uid://bnub4vlymhucx" path="res://Data/Crafting/Items/Common/seaweed.tres" id="8_6yg3b"]
-[ext_resource type="Resource" uid="uid://cmely5nsa7h6u" path="res://Data/Crafting/Items/Common/vegetables.tres" id="9_wrosh"]
-[ext_resource type="Resource" uid="uid://csg68g6pjcrib" path="res://Data/Crafting/Items/Common/trash.tres" id="10_56sny"]
+[ext_resource type="Script" path="res://Data/Inventory/inventory_item.gd" id="1_qvnmv"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/berry.tres" id="2_edp78"]
+[ext_resource type="Script" path="res://Data/Inventory/inventory.gd" id="2_of8tx"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/pine_cone.tres" id="3_edp78"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/snow.tres" id="4_b3aae"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/shells.tres" id="5_ce38g"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/leaves.tres" id="6_d767t"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/sticks.tres" id="7_hhbs5"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/seaweed.tres" id="8_6yg3b"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/vegetables.tres" id="9_wrosh"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/trash.tres" id="10_56sny"]
 
 [sub_resource type="Resource" id="Resource_b3aae"]
 script = ExtResource("1_qvnmv")
@@ -45,17 +45,17 @@ quantity = 7
 [sub_resource type="Resource" id="Resource_56sny"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("8_6yg3b")
-quantity = 2
+quantity = 3
 
 [sub_resource type="Resource" id="Resource_i2j3i"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("9_wrosh")
-quantity = 2
+quantity = 3
 
 [sub_resource type="Resource" id="Resource_8ho31"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("10_56sny")
-quantity = 2
+quantity = 3
 
 [resource]
 script = ExtResource("2_of8tx")
