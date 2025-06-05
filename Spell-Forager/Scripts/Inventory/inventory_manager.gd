@@ -4,9 +4,7 @@ extends Node
 
 
 func _ready() -> void:
-	add_item("Seaweed")
-	add_item("Vegetables")
-	add_item("Trash")
+	pass
 	
 	
 func add_item(item: String):
