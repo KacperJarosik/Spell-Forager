@@ -12,6 +12,7 @@ extends Control
 @onready var animatedSpriteTabs = $HBoxContainer/AnimatedSpriteTabs
 @onready var forestBestiaryInstance = preload("res://Scenes/MenuScenes/Bestiary/bestiary.tscn").instantiate()
 @onready var bestiaryDeatailsInstance = preload("res://Scenes/MenuScenes/Bestiary/bestiary_details.tscn").instantiate()
+@onready var inventoryInstance = preload("res://Scenes/MenuScenes/Inventory/inventory.tscn").instantiate()
 
 @onready var sfxPlayer = $SFXPlayer
 @onready var openSound = preload("res://Sounds/Menu/book_open.ogg")
@@ -31,6 +32,7 @@ func _ready() -> void:
 	bestiaryDeatailsInstance.change_enemy.connect(_on_enemy_change)
 	book.add_child(forestBestiaryInstance)
 	book.add_child(bestiaryDeatailsInstance)
+	book.add_child(inventoryInstance)
 	_hide_everything()
 	forestButton.pressed.connect(_on_forest_press)
 	settingsButton.pressed.connect(_on_settings_press)
@@ -104,12 +106,13 @@ func set_visible_last_page():
 	elif lastOpenPage == "SETTINGS":
 		pass
 	elif lastOpenPage == "INVENTORY":
-		pass
+		inventoryInstance.visible = true
 	
 
 func _hide_everything():
 	forestBestiaryInstance.visible = false
 	bestiaryDeatailsInstance.visible = false
+	inventoryInstance.visible = false
 
 
 func _on_forest_press():

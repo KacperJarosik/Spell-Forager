@@ -13,5 +13,5 @@ func _process(delta: float) -> void:
 func fall():
 	$AnimationPlayer.play("falling")
 	await get_tree().create_timer(0.5).timeout
-	print("+1 potatoes")
+	InventoryManager.add_item("Vegetables")
 	queue_free()

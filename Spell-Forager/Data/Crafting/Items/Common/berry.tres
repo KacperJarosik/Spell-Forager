@@ -1,8 +1,14 @@
-[gd_resource type="Resource" script_class="CraftingItem" load_steps=2 format=3 uid="uid://b5uwg12af3bea"]
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=4 format=3 uid="uid://b5uwg12af3bea"]
 
 [ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_j7one"]
+[ext_resource type="Texture2D" uid="uid://dcslb00r3p18i" path="res://Assets/MainMapAssets/collectable.png" id="2_qty74"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nq6wy"]
+atlas = ExtResource("2_qty74")
+region = Rect2(112, 47, 18.025, 18)
 
 [resource]
 script = ExtResource("1_j7one")
 name = "Berry"
+texture = SubResource("AtlasTexture_nq6wy")
 metadata/_custom_type_script = "uid://7ag2i3dajgcs"

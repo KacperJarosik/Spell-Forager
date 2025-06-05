@@ -1,8 +1,14 @@
-[gd_resource type="Resource" script_class="CraftingItem" load_steps=2 format=3 uid="uid://bqwvqtc41jsj"]
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=4 format=3 uid="uid://bqwvqtc41jsj"]
 
 [ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_6q0fy"]
+[ext_resource type="Texture2D" uid="uid://dcslb00r3p18i" path="res://Assets/MainMapAssets/collectable.png" id="2_hq0bf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o60wv"]
+atlas = ExtResource("2_hq0bf")
+region = Rect2(127, 175, 18, 18)
 
 [resource]
 script = ExtResource("1_6q0fy")
 name = "Pine Cone"
+texture = SubResource("AtlasTexture_o60wv")
 metadata/_custom_type_script = "uid://7ag2i3dajgcs"

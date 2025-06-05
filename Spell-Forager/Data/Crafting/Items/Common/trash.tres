@@ -1,8 +1,14 @@
-[gd_resource type="Resource" script_class="CraftingItem" load_steps=2 format=3 uid="uid://csg68g6pjcrib"]
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=4 format=3 uid="uid://csg68g6pjcrib"]
 
 [ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_jfqbx"]
+[ext_resource type="Texture2D" uid="uid://bwi6xuxff7ujs" path="res://Assets/MainMapAssets/Props-All-new.png" id="2_foe4k"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wfwv1"]
+atlas = ExtResource("2_foe4k")
+region = Rect2(255, 559.5, 18, 18)
 
 [resource]
 script = ExtResource("1_jfqbx")
 name = "Trash"
+texture = SubResource("AtlasTexture_wfwv1")
 metadata/_custom_type_script = "uid://7ag2i3dajgcs"
