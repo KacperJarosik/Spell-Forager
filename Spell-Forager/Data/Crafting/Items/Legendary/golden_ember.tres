@@ -1,8 +1,11 @@
-[gd_resource type="Resource" script_class="CraftingItem" load_steps=2 format=3 uid="uid://dukljioe0qos4"]
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=3 format=3 uid="uid://dukljioe0qos4"]
 
 [ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_f5jem"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dr06q"]
 
 [resource]
 script = ExtResource("1_f5jem")
 name = "Golden Ember"
+texture = SubResource("AtlasTexture_dr06q")
 metadata/_custom_type_script = "uid://7ag2i3dajgcs"

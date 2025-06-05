@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3 uid="uid://cykegjp08ueik"]
+
+[ext_resource type="Script" uid="uid://cb6owb5c1g8l8" path="res://Scripts/CraftingScripts/crafting_button.gd" id="1_6wghj"]
+
+[node name="CraftingButton" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6wghj")
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Timer" type="Timer" parent="."]

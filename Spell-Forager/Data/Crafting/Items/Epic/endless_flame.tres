@@ -1,8 +1,11 @@
-[gd_resource type="Resource" script_class="CraftingItem" load_steps=2 format=3 uid="uid://cu1impwfvowoj"]
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=3 format=3 uid="uid://cu1impwfvowoj"]
 
 [ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_1447w"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wwvii"]
 
 [resource]
 script = ExtResource("1_1447w")
 name = "Endless Flame"
+texture = SubResource("AtlasTexture_wwvii")
 metadata/_custom_type_script = "uid://7ag2i3dajgcs"
