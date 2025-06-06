@@ -1,90 +1,79 @@
-extends Node2D
+class_name Tile
+extends Node
 
-const TILE_SIZE = 100
+var side : EntityData.SIDE
+var side_position : Vector2i
 
-# NOTE: We can connect tiles for easier attack display
-var neighbouring_tiles
-var tile_coordinates :Vector2i
-# This tile's BattleSide 
-var battleSide
+var entity : Entity
 
-var entity = null
-enum Direction {up,down,left,right}
+var projectile_sprite : Sprite2D
+var area_sprite 	  : Sprite2D
+var movement_sprite   : Sprite2D
+var base_sprite 	  : Sprite2D
 
 func _ready() -> void:
-	get_tile_data_from_parent()
-
-
-func _on_area_2d_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
-	##########TESTING#########
-	if event is InputEventMouseButton and event.pressed:
-		move_entity(Direction.right)
-		if entity == null and event.button_index==2:
-			spawn_entity(EntityData.ENTITIES["enemies"]["forrestEnemies"]["novice"]["greenSlime"])
-		$TileFrameSprite.visible=false
-
-
-func spawn_entity(entity_scene):
-	var scene = load(entity_scene)  
-
-	if scene and !entity: 
-		entity = scene.instantiate()
-		entity.set_position(self.position) 
-		get_parent().add_child(entity) 
-		return entity
-	return null
+	projectile_sprite = $TileProjectileSprite
+	area_sprite 	  = $TileAreaSprite
+	movement_sprite   = $TileMovementSprite
+	base_sprite 	  = $TileBaseSprite
 	
-# TODO: Connect tiles for easier attack display
-func connect_tile_with_other_tiles():
-	return
+	get_tile_information()
 
-# Sets tile data after instantiating the battle scene
-func get_tile_data_from_parent():
-	var name = str(get_name())
-	tile_coordinates = Vector2i(int(name[3]),int(name[6]))
-	if name[0]=="f":
-		battleSide = BattleGlobals.BattleSide.friend
+func get_tile_information():
+	var tile_name = str(get_name())
+
+	if tile_name[0] == 'p':
+		side = EntityData.SIDE.player
 	else:
-		battleSide = BattleGlobals.BattleSide.hostile
-	connect_tile_with_other_tiles()
-	
-func deal_damage_to_entity(entity, damage: int):
-	# NOTE: Add damage type? for excample collision damage would ignore armor and magic resist etc
-	# TODO: Add damaging the entity
-	# NOTE: Before return check if the entity dies
-	return
+		side = EntityData.SIDE.opponent
 
-func move_entity(direction:Direction):	
-	if entity:
-		var tile_to_move_to
-		# Vector for tile offset
-		var vector_move_offset={
-			Direction.up:Vector2i(0,-1),
-			Direction.down:Vector2i(0,1),
-			Direction.left:Vector2i(-1,0),
-			Direction.right:Vector2i(1,0),
-		}
-		# Get coordinates of the tile to move to
-		var tile_to_move_to_coordinates=tile_coordinates+vector_move_offset[direction];
-		
-		# Tile out of range check
-		if tile_to_move_to_coordinates.x<0 or tile_to_move_to_coordinates.x>BattleGlobals.BATTLE_SIZE or tile_to_move_to_coordinates.y<0 or tile_to_move_to_coordinates.y>BattleGlobals.BATTLE_SIZE:
-			return
-			
-		# Get tile from tile arrays
-		if battleSide == BattleGlobals.BattleSide.friend:
-			tile_to_move_to = get_parent().FRIENDLY_TILES[tile_to_move_to_coordinates.y][tile_to_move_to_coordinates.x]
-		else:
-			tile_to_move_to =get_parent().ENEMY_TILES[tile_to_move_to_coordinates.y][tile_to_move_to_coordinates.x]
-		
-		# Check if tile is occupied
-		if tile_to_move_to.entity==null:
-			# Move entity to the empty tile
-			tile_to_move_to.entity = entity 
-			entity.position.y += TILE_SIZE*vector_move_offset[direction].y
-			entity.position.x += TILE_SIZE*vector_move_offset[direction].x 
-			entity = null  
-		else:
-			# Entity collosion
-			deal_damage_to_entity(entity,0)
-			deal_damage_to_entity(tile_to_move_to.entity,0)
+	side_position = Vector2i(int(tile_name[3]),int(tile_name[6]))
+
+func is_free() -> bool:
+	if entity == null:
+		return true
+	else:
+		return false
+
+func set_entity(_entity: Entity) -> void:
+	entity = _entity
+	add_child(entity)
+	
+func get_entity() -> Entity:
+	return entity
+	
+func remove_entity() -> void:
+	entity.queue_free()
+	entity = null
+
+func show_base_sprite() -> void:
+	_show_only_sprite(base_sprite)
+
+func show_projectile_sprite() -> void:
+	_show_only_sprite(projectile_sprite)
+
+func show_area_sprite() -> void:
+	_show_only_sprite(area_sprite)
+
+func show_movement_sprite() -> void:
+	_show_only_sprite(movement_sprite)
+	
+func _show_only_sprite(sprite_to_show : Sprite2D) -> void:
+	projectile_sprite.visible = false
+	area_sprite.visible = false
+	movement_sprite.visible = false
+	base_sprite.visible = false
+	
+	sprite_to_show.visible = true
+
+func rotate_base_sprite(degrees : int) -> void:
+	base_sprite.rotation_degrees += degrees
+
+func rotate_projectile_sprite(degrees : int) -> void:
+	projectile_sprite.rotation_degrees += degrees
+
+func rotate_area_sprite(degrees : int) -> void:
+	area_sprite.rotation_degrees += degrees
+
+func rotate_movement_sprite(degrees : int) -> void:
+	movement_sprite.rotation_degrees += degrees

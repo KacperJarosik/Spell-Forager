@@ -1,0 +1,81 @@
+[gd_scene load_steps=5 format=3 uid="uid://bs5hxulkh2lnf"]
+
+[ext_resource type="PackedScene" uid="uid://cpxbd0pp1lrrl" path="res://Scenes/NightScenes/night_map.tscn" id="1_teymk"]
+[ext_resource type="Script" uid="uid://bg2r81s0r5fej" path="res://Scripts/NightScripts/ui_night.gd" id="1_y7d5d"]
+[ext_resource type="Texture2D" uid="uid://c3ecbmlvarar1" path="res://Sprites/NightSprites/Ui/Map/1.png" id="2_345tu"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r7yjv"]
+texture = ExtResource("2_345tu")
+expand_margin_left = 45.0
+expand_margin_top = 50.0
+expand_margin_right = 25.0
+expand_margin_bottom = 50.0
+
+[node name="UiNight" type="Control"]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y7d5d")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Panel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Button" type="Button" parent="HBoxContainer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -152.5
+offset_top = -55.5
+offset_right = 152.5
+offset_bottom = 55.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "test"
+
+[node name="Panel2" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Panel3" type="PanelContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_r7yjv")
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/Panel3"]
+layout_mode = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 40
+
+[node name="NightMap" parent="HBoxContainer/Panel3/MarginContainer" instance=ExtResource("1_teymk")]
+layout_mode = 2
+
+[node name="Quit" type="Button" parent="."]
+layout_mode = 0
+offset_right = 59.0
+offset_bottom = 39.0
+text = "end night"
+
+[node name="EndFight" type="Button" parent="."]
+layout_mode = 0
+offset_left = 93.0
+offset_right = 175.0
+offset_bottom = 39.0
+text = "end fight"

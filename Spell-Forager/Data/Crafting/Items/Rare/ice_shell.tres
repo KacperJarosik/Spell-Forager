@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=3 format=3 uid="uid://bnkg4tb16s13d"]
+
+[ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_hikuy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8pnb"]
+
+[resource]
+script = ExtResource("1_hikuy")
+name = "Ice Shell"
+texture = SubResource("AtlasTexture_a8pnb")
+metadata/_custom_type_script = "uid://7ag2i3dajgcs"

@@ -1,0 +1,160 @@
+[gd_scene load_steps=3 format=3 uid="uid://dhfg7qi4pnp2w"]
+
+[ext_resource type="Script" uid="uid://nvyjpi17q1lm" path="res://Scripts/MenuScripts/Inventory/inventory.gd" id="1_nev5c"]
+[ext_resource type="PackedScene" uid="uid://be4cw4ao1frul" path="res://Scenes/MenuScenes/Inventory/inventory_slot.tscn" id="1_ynoa6"]
+
+[node name="Inventory" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nev5c")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 1370.0
+offset_bottom = 840.0
+theme_override_constants/margin_left = 45
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 25
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 140
+
+[node name="LeftPage" type="GridContainer" parent="MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 0
+columns = 3
+
+[node name="InventorySlot" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot2" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot3" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot4" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot5" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot6" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot7" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot8" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot9" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot10" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot11" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot12" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="RightPage" type="GridContainer" parent="MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 0
+columns = 3
+
+[node name="InventorySlot" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot2" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot3" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot4" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot5" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot6" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot7" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot8" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot9" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot10" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot11" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InventorySlot12" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_ynoa6")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3

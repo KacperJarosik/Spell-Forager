@@ -1,0 +1,47 @@
+[gd_scene load_steps=3 format=3 uid="uid://6r6ejjajucnf"]
+
+[ext_resource type="Texture2D" uid="uid://b1tkod1fa7kj6" path="res://Sprites/MenuSprites/Book_Placeholders/2.png" id="1_ip04b"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bfcav"]
+
+[node name="CraftingIngredientSlot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -55.0
+offset_top = -55.0
+offset_right = 55.0
+offset_bottom = 55.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_bfcav")
+
+[node name="CenterContainer" type="CenterContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRectBackground" type="TextureRect" parent="Panel/CenterContainer"]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+texture = ExtResource("1_ip04b")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/CenterContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
