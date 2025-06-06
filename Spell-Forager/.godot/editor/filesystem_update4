@@ -26,3 +26,5 @@ res://Scenes/MainMapScenes/Collectable Objects/tree/tree_snow.tscn
 res://Scenes/MainMapScenes/cart.tscn
 res://Data/Crafting/Items/Common/fish.tres
 res://Scenes/MainMapScenes/portal.tscn
+res://Scenes/MainMapScenes/plate.tscn
+res://Scenes/MainMapScenes/plate.gd
