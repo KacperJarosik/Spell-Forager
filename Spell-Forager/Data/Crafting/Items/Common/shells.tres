@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=4 format=3 uid="uid://ciof2r0uj2ry5"]
+
+[ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_0j84y"]
+[ext_resource type="Texture2D" uid="uid://dcslb00r3p18i" path="res://Assets/MainMapAssets/collectable.png" id="2_iatwc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkyla"]
+atlas = ExtResource("2_iatwc")
+region = Rect2(127, 222.664, 18, 18)
+
+[resource]
+script = ExtResource("1_0j84y")
+name = "Shells"
+texture = SubResource("AtlasTexture_kkyla")
+metadata/_custom_type_script = "uid://7ag2i3dajgcs"

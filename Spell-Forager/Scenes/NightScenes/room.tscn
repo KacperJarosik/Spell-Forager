@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://mjmxb06ext4o"]
+
+[ext_resource type="Texture2D" uid="uid://hht8hsyl7f6n" path="res://Sprites/NightSprites/las.png" id="1_coxdd"]
+[ext_resource type="Script" uid="uid://bivj2ucaa3ee8" path="res://Scripts/NightScripts/room.gd" id="1_y3mcy"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_2f4uc"]
+b = Vector2(0, 1080)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_y3mcy"]
+a = Vector2(1920, 0)
+b = Vector2(1920, 1080)
+
+[node name="Room" type="Node2D"]
+script = ExtResource("1_y3mcy")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(960, 540)
+scale = Vector2(5.1, 6)
+texture = ExtResource("1_coxdd")
+
+[node name="LeftWall" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall"]
+shape = SubResource("SegmentShape2D_2f4uc")
+
+[node name="RightWall" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall"]
+shape = SubResource("SegmentShape2D_y3mcy")

@@ -1,0 +1,521 @@
+[gd_scene load_steps=120 format=3 uid="uid://dr4qygsxk24rx"]
+
+[ext_resource type="Script" uid="uid://bgmqay2cx5rcx" path="res://Scripts/CraftingScripts/crafting.gd" id="1_33ako"]
+[ext_resource type="Texture2D" uid="uid://di6xttiteu5x7" path="res://Sprites/MenuSprites/Book_Tabs/Appear/1.png" id="2_ffvre"]
+[ext_resource type="Texture2D" uid="uid://06xla3c6hu7b" path="res://Sprites/MenuSprites/Book_Tabs/Appear/2.png" id="3_wmq77"]
+[ext_resource type="Texture2D" uid="uid://08jpx4l5bwl8" path="res://Sprites/MenuSprites/Book_Tabs/Appear/3.png" id="4_7tk65"]
+[ext_resource type="Texture2D" uid="uid://45jlfqbyao2c" path="res://Sprites/MenuSprites/Book_Tabs/Appear/4.png" id="5_iqs70"]
+[ext_resource type="Texture2D" uid="uid://wg38i8thexe6" path="res://Sprites/MenuSprites/Book_Tabs/Appear/5.png" id="6_u0rsn"]
+[ext_resource type="Texture2D" uid="uid://bpbnr2ac7bqd4" path="res://Sprites/MenuSprites/Book_Tabs/Appear/6.png" id="7_6f2mh"]
+[ext_resource type="Texture2D" uid="uid://qcl606lyta2h" path="res://Sprites/MenuSprites/Book_Tabs/Appear/7.png" id="8_agdas"]
+[ext_resource type="Texture2D" uid="uid://yvq417pb3tmf" path="res://Sprites/MenuSprites/Book_Tabs/Appear/8.png" id="9_qdfpi"]
+[ext_resource type="Texture2D" uid="uid://b612dsp35ulvt" path="res://Sprites/MenuSprites/Book_Tabs/Appear/9.png" id="10_edq8c"]
+[ext_resource type="Texture2D" uid="uid://dqpurc5ryr0fa" path="res://Sprites/MenuSprites/Book_Tabs/Appear/10.png" id="11_mxpp6"]
+[ext_resource type="Texture2D" uid="uid://bfi8yg7og7wp6" path="res://Sprites/MenuSprites/Book_Tabs/Appear/11.png" id="12_nwa3e"]
+[ext_resource type="Texture2D" uid="uid://dxwkkvamow8xy" path="res://Sprites/MenuSprites/Book_Tabs/Appear/12.png" id="13_r0w6b"]
+[ext_resource type="Texture2D" uid="uid://vihiigijidwf" path="res://Sprites/MenuSprites/Book_Tabs/Appear/13.png" id="14_4380s"]
+[ext_resource type="Texture2D" uid="uid://d2q1p2orm0v1m" path="res://Sprites/MenuSprites/Book_Open_Close/Close/1.png" id="15_uo4ln"]
+[ext_resource type="Texture2D" uid="uid://bvlwci1afu5c0" path="res://Sprites/MenuSprites/Book_Open_Close/Close/2.png" id="16_ys8ga"]
+[ext_resource type="Texture2D" uid="uid://cgqc03bw6cums" path="res://Sprites/MenuSprites/Book_Open_Close/Close/3.png" id="17_ycq1n"]
+[ext_resource type="Texture2D" uid="uid://dlyt6aik273la" path="res://Sprites/MenuSprites/Book_Open_Close/Close/4.png" id="18_dtrft"]
+[ext_resource type="Texture2D" uid="uid://38p8w8wn6wpi" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/7.png" id="19_8dy6x"]
+[ext_resource type="Texture2D" uid="uid://6c36alrp804w" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/8.png" id="20_1ldyv"]
+[ext_resource type="Texture2D" uid="uid://cyd71qu4fja3s" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/9.png" id="21_mf1pt"]
+[ext_resource type="Texture2D" uid="uid://bxsh2goee4ke6" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/10.png" id="22_ukgnr"]
+[ext_resource type="Texture2D" uid="uid://27p3hiwg6qsm" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/11.png" id="23_pi5l5"]
+[ext_resource type="Texture2D" uid="uid://m8no86rpp6m2" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/12.png" id="24_fcw15"]
+[ext_resource type="Texture2D" uid="uid://cyvo0pp1drkda" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/13.png" id="25_qu60i"]
+[ext_resource type="Texture2D" uid="uid://bwncifvho8jek" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/14.png" id="26_q0vqi"]
+[ext_resource type="Texture2D" uid="uid://dl2gbnfllsvac" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/15.png" id="27_xuors"]
+[ext_resource type="Texture2D" uid="uid://dilct523vlqlq" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/16.png" id="28_a5653"]
+[ext_resource type="Texture2D" uid="uid://c8kty7xug5q63" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/17.png" id="29_q5s5x"]
+[ext_resource type="Texture2D" uid="uid://b8lbkenrrgtl7" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/1.png" id="30_dptfd"]
+[ext_resource type="Texture2D" uid="uid://grw5wow3d4cx" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/2.png" id="31_ki0be"]
+[ext_resource type="Texture2D" uid="uid://d1jxrig5j5kkv" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/3.png" id="32_0cuwg"]
+[ext_resource type="Texture2D" uid="uid://bhyn752l0tfro" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/4.png" id="33_rvsqc"]
+[ext_resource type="Texture2D" uid="uid://cwk2m7f82cy43" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/5.png" id="34_b02jb"]
+[ext_resource type="Texture2D" uid="uid://d1eo7jjeiu40u" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/6.png" id="35_1fhfr"]
+[ext_resource type="Texture2D" uid="uid://c55fbqf83bl0d" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Left/9.png" id="36_q43xs"]
+[ext_resource type="Texture2D" uid="uid://cf7sj06emvrc3" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Right/1.png" id="37_x7xai"]
+[ext_resource type="Texture2D" uid="uid://dqjho2jbmr2t0" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Right/2.png" id="38_00eim"]
+[ext_resource type="Texture2D" uid="uid://j7hebihmco6j" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Right/3.png" id="39_qc5fe"]
+[ext_resource type="Texture2D" uid="uid://dapnu4oin2adf" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Right/4.png" id="40_lg254"]
+[ext_resource type="Texture2D" uid="uid://cogrt663gm4v3" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Right/5.png" id="41_d04uo"]
+[ext_resource type="Texture2D" uid="uid://bgf04nudineyi" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Right/6.png" id="42_tbjvn"]
+[ext_resource type="Texture2D" uid="uid://b27dpqh4mu21l" path="res://Sprites/MenuSprites/Book_Page_Flip/Flip Right/9.png" id="43_rr6ca"]
+[ext_resource type="Texture2D" uid="uid://bykyvgtbwlhmh" path="res://Sprites/MenuSprites/Book_Open_Close/Open/1.png" id="44_d80xw"]
+[ext_resource type="Texture2D" uid="uid://b4oreps1ksnyy" path="res://Sprites/MenuSprites/Book_Open_Close/Open/2.png" id="45_sfof5"]
+[ext_resource type="Texture2D" uid="uid://kxjv26hrrr8v" path="res://Sprites/MenuSprites/Book_Open_Close/Open/3.png" id="46_irfql"]
+[ext_resource type="Texture2D" uid="uid://cr5ad1vh5jl1i" path="res://Sprites/MenuSprites/Book_Open_Close/Open/4.png" id="47_mkcpb"]
+[ext_resource type="Texture2D" uid="uid://dctid5xna3nat" path="res://Sprites/MenuSprites/Book_Tabs/Current/2.png" id="48_odsda"]
+[ext_resource type="Texture2D" uid="uid://cryalosw3jcoy" path="res://Sprites/MenuSprites/Book_Tabs/Current/4.png" id="49_jsvkk"]
+[ext_resource type="Texture2D" uid="uid://cb85ywo2s7spj" path="res://Sprites/MenuSprites/Book_Tabs/Current/6.png" id="50_ibf1f"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qgxb6"]
+bg_color = Color(0, 0, 0, 0.294118)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lkqtm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ffvre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wmq77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_7tk65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_iqs70")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_u0rsn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6f2mh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_agdas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qdfpi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_edq8c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_mxpp6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_nwa3e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_r0w6b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4380s")
+}],
+"loop": false,
+"name": &"appear_tabs",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_uo4ln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ys8ga")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_ycq1n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_dtrft")
+}],
+"loop": false,
+"name": &"close_book",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_8dy6x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_1ldyv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_mf1pt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ukgnr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_pi5l5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_fcw15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_qu60i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_q0vqi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_xuors")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_a5653")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_q5s5x")
+}],
+"loop": false,
+"name": &"disappear_tabs",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_dptfd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_ki0be")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_0cuwg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_rvsqc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_b02jb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_1fhfr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_q43xs")
+}],
+"loop": false,
+"name": &"flip_left",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_x7xai")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_00eim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_qc5fe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_lg254")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_d04uo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_tbjvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_rr6ca")
+}],
+"loop": false,
+"name": &"flip_right",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("44_d80xw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_sfof5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_irfql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_mkcpb")
+}],
+"loop": false,
+"name": &"open_book",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("48_odsda")
+}],
+"loop": false,
+"name": &"selected_forest",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("49_jsvkk")
+}],
+"loop": false,
+"name": &"selected_inventory",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("50_ibf1f")
+}],
+"loop": false,
+"name": &"selected_settings",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_abqb5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7nhx6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0f2qu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5hoa6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2r7u6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d7pev"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e52rv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_514iv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dot5x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1otg7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jcugx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pucpn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ntpaw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dkucu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3i4sy"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7vbfl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kfxoe"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kn33f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rpxgg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bymje"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wt2if"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bqa55"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_chg4t"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_had1u"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qbywo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nxnyd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m5kqb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l8gnk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lbaoi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1trct"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yyj61"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_x760s"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_aq2e0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nrrbc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4b01i"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pmxhx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k7to1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dsxph"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h5w87"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_axv8l"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e07tu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4iwi7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b0fti"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vtl8a"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yw5bf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wjy1f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8wnii"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3f4uu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_egs0i"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c6ncs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wb0d1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pv03v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gdmub"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jgbve"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lln67"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_63wgm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v2imj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xjgf4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hdmp4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_eoxur"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_av2dr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ai55v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5f8b3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wv8dn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d4ym6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4f4w8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_afm65"]
+
+[node name="Crafting" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_33ako")
+
+[node name="background" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_qgxb6")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 108.0
+offset_right = 1740.0
+offset_bottom = 948.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="HBoxContainer"]
+position = Vector2(700, 370)
+scale = Vector2(2.2, 2.2)
+sprite_frames = SubResource("SpriteFrames_lkqtm")
+animation = &"close_book"
+
+[node name="Book" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxEmpty_abqb5")
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 125
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/MarginContainer"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_constants/separation = 33
+
+[node name="Forest" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7nhx6")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_0f2qu")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_5hoa6")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_2r7u6")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_d7pev")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_e52rv")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_514iv")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_dot5x")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_1otg7")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_jcugx")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pucpn")
+
+[node name="Region" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 51)
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ntpaw")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_dkucu")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_3i4sy")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_7vbfl")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_kfxoe")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_kn33f")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_rpxgg")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_bymje")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_wt2if")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_bqa55")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_chg4t")
+
+[node name="Inventory" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_had1u")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_qbywo")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_nxnyd")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_m5kqb")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_l8gnk")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_lbaoi")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_1trct")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_yyj61")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_x760s")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_aq2e0")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nrrbc")
+
+[node name="Cards" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 51)
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4b01i")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_pmxhx")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_k7to1")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_dsxph")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_h5w87")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_axv8l")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_e07tu")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_4iwi7")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_b0fti")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_vtl8a")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yw5bf")
+
+[node name="Settings" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wjy1f")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_8wnii")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_3f4uu")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_egs0i")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_c6ncs")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_wb0d1")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_pv03v")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_gdmub")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_jgbve")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_lln67")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_63wgm")
+
+[node name="Quit" type="Button" parent="HBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_v2imj")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_xjgf4")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_hdmp4")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_eoxur")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_av2dr")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_ai55v")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_5f8b3")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_wv8dn")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_d4ym6")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_4f4w8")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_afm65")
+
+[node name="SFXPlayer" type="AudioStreamPlayer" parent="."]

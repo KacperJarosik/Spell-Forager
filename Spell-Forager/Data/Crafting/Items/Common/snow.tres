@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=4 format=3 uid="uid://dbwnlif55xep0"]
+
+[ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_ndtth"]
+[ext_resource type="Texture2D" uid="uid://dcslb00r3p18i" path="res://Assets/MainMapAssets/collectable.png" id="2_7ykyv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rexu2"]
+atlas = ExtResource("2_7ykyv")
+region = Rect2(111, 111, 18, 18)
+
+[resource]
+script = ExtResource("1_ndtth")
+name = "Snow"
+texture = SubResource("AtlasTexture_rexu2")
+metadata/_custom_type_script = "uid://7ag2i3dajgcs"

@@ -1,0 +1,95 @@
+[gd_scene load_steps=5 format=3 uid="uid://cm00326q5tkmf"]
+
+[ext_resource type="Script" uid="uid://5yo1ow60rgfx" path="res://Scripts/CraftingScripts/crafting_content.gd" id="1_1d355"]
+[ext_resource type="PackedScene" uid="uid://cykegjp08ueik" path="res://Scenes/CraftingScenes/crafting_button.tscn" id="1_mngh2"]
+[ext_resource type="PackedScene" uid="uid://coqed7dqaafag" path="res://Scenes/CraftingScenes/crafting_card.tscn" id="2_esffd"]
+[ext_resource type="PackedScene" uid="uid://6r6ejjajucnf" path="res://Scenes/CraftingScenes/crafting_ingredient_slot.tscn" id="3_esffd"]
+
+[node name="CraftingContent" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1d355")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 1370.0
+offset_bottom = 840.0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 25
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 110
+
+[node name="LeftPage" type="GridContainer" parent="MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 40
+columns = 3
+
+[node name="CraftingCard" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("2_esffd")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CraftingCard2" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("2_esffd")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CraftingCard3" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("2_esffd")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CraftingCard4" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("2_esffd")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CraftingCard5" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("2_esffd")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CraftingCard6" parent="MarginContainer/HBoxContainer/LeftPage" instance=ExtResource("2_esffd")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="RightPage" type="VBoxContainer" parent="MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/HBoxContainer/RightPage"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 4.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer/RightPage"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.5
+
+[node name="CraftingIngredientSlot" parent="MarginContainer/HBoxContainer/RightPage/HBoxContainer" instance=ExtResource("3_esffd")]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CraftingIngredientSlot2" parent="MarginContainer/HBoxContainer/RightPage/HBoxContainer" instance=ExtResource("3_esffd")]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CraftingIngredientSlot3" parent="MarginContainer/HBoxContainer/RightPage/HBoxContainer" instance=ExtResource("3_esffd")]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CraftingButton" parent="MarginContainer/HBoxContainer/RightPage" instance=ExtResource("1_mngh2")]
+layout_mode = 2
+size_flags_vertical = 3
