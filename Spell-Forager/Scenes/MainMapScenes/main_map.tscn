@@ -1,4 +1,4 @@
-[gd_scene load_steps=32 format=4 uid="uid://comn52ceek8r0"]
+[gd_scene load_steps=31 format=4 uid="uid://comn52ceek8r0"]
 
 [ext_resource type="PackedScene" uid="uid://i1nlcqe8t43h" path="res://Scenes/MainMapScenes/music.tscn" id="1_4clvq"]
 [ext_resource type="TileSet" uid="uid://b30lqx1evai1j" path="res://Assets/MainMapAssets/MainMapTileSet.tres" id="1_bcsqp"]
@@ -27,7 +27,6 @@
 [ext_resource type="PackedScene" uid="uid://bdfsnnepfcf1i" path="res://Scenes/MainMapScenes/Collectable Objects/bush/bush_light.tscn" id="18_senul"]
 [ext_resource type="PackedScene" uid="uid://du55oy0wliy1k" path="res://Scenes/MainMapScenes/Collectable Objects/seashell/purple_seashell.tscn" id="19_va5xw"]
 [ext_resource type="PackedScene" uid="uid://bws2hgjcc12ma" path="res://Scenes/MainMapScenes/Collectable Objects/tree/tree_dark_green.tscn" id="27_a0xc3"]
-[ext_resource type="PackedScene" uid="uid://c3pfkuyt13v8k" path="res://Scenes/MainMapScenes/plate.tscn" id="28_oeor3"]
 [ext_resource type="PackedScene" uid="uid://cu10t4tb4qpcs" path="res://Scenes/MainMapScenes/Collectable Objects/tree/tree_light_green.tscn" id="28_ow4i3"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lmrgc"]
@@ -83,6 +82,7 @@ z_as_relative = false
 y_sort_enabled = true
 
 [node name="Music" parent="." instance=ExtResource("1_4clvq")]
+volume_db = -3.0
 bus = &"Music"
 parameters/looping = true
 
@@ -6010,10 +6010,7 @@ z_index = 0
 z_as_relative = false
 position = Vector2(4168, 1899)
 
-[node name="plate" parent="Interactive Objects" instance=ExtResource("28_oeor3")]
-position = Vector2(4039, 1723)
-
 [node name="player" parent="." instance=ExtResource("2_pi1rq")]
 z_as_relative = false
 y_sort_enabled = true
-position = Vector2(4085, 1744)
+position = Vector2(4133, 1740)
