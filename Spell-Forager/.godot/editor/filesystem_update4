@@ -1,11 +1,20 @@
-res://Scenes/CombatMode/combat_mode.tscn
-res://Scripts/Entity/entity.gd
-res://Scenes/CombatMode/entity_handler.gd
-res://Data/action_data.gd
-res://Scenes/Entity/Feature/rock.tscn
-res://Scripts/BattleScripts/tile_handler.gd
-res://Scenes/Entity/Player/player.tscn
-res://Scenes/Entity/Opponent/blue_slime.tscn
-res://Scenes/Entity/Opponent/green_slime.tscn
-res://Scenes/CombatMode/flow_handler.gd
-res://Scenes/CombatMode/combat_handler.gd
+res://Scenes/MainMapScenes/main_map.tscn
+res://Data/Crafting/Items/Common/seaweed.tres
+res://Data/Crafting/Items/Common/vegetables.tres
+res://Data/Crafting/Items/Common/pine_cone.tres
+res://Data/Crafting/Items/Common/leaves.tres
+res://Data/Crafting/Items/Common/shells.tres
+res://Data/Crafting/Cards/crafting_cards.tres
+res://Data/Crafting/Items/Common/berry.tres
+res://Data/Crafting/Items/Common/snow.tres
+res://Data/Crafting/Items/Common/sticks.tres
+res://Data/Crafting/Items/Common/trash.tres
+res://Data/Inventory/inventory.tres
+res://Assets/MainMapAssets/MainMapTileSet.tres
+res://Assets/MainMapAssets/pickable.gdshader
+res://Data/Crafting/Items/Common/fish.tres
+res://Scripts/MainMap/player.gd
+res://Scenes/MainMapScenes/player.tscn
+res://Scenes/MainMapScenes/Collectable Objects/algae/algae_light_green.tscn
+res://Scenes/MainMapScenes/Collectable Objects/beetroot/beetroot.tscn
+res://default_bus_layout.tres
