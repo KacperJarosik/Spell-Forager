@@ -1,20 +1,22 @@
-res://Scenes/MainMapScenes/main_map.tscn
-res://Data/Crafting/Items/Common/seaweed.tres
-res://Data/Crafting/Items/Common/vegetables.tres
-res://Data/Crafting/Items/Common/pine_cone.tres
-res://Data/Crafting/Items/Common/leaves.tres
+res://Scenes/CombatMode/combat_display.tscn
+res://Data/Crafting/Items/Common/fish.tres
 res://Data/Crafting/Items/Common/shells.tres
-res://Data/Crafting/Cards/crafting_cards.tres
 res://Data/Crafting/Items/Common/berry.tres
 res://Data/Crafting/Items/Common/snow.tres
+res://Data/Crafting/Items/Common/leaves.tres
+res://Data/Crafting/Cards/crafting_cards.tres
+res://Data/Crafting/Items/Common/pine_cone.tres
 res://Data/Crafting/Items/Common/sticks.tres
+res://Data/Crafting/Items/Common/seaweed.tres
+res://Data/Crafting/Items/Common/vegetables.tres
 res://Data/Crafting/Items/Common/trash.tres
 res://Data/Inventory/inventory.tres
 res://Assets/MainMapAssets/MainMapTileSet.tres
 res://Assets/MainMapAssets/pickable.gdshader
-res://Data/Crafting/Items/Common/fish.tres
-res://Scripts/MainMap/player.gd
-res://Scenes/MainMapScenes/player.tscn
-res://Scenes/MainMapScenes/Collectable Objects/algae/algae_light_green.tscn
-res://Scenes/MainMapScenes/Collectable Objects/beetroot/beetroot.tscn
-res://default_bus_layout.tres
+res://Scenes/CombatMode/UI/bottom_bar_ui.tscn
+res://Scenes/CombatMode/combat_mode.tscn
+res://Scenes/CombatMode/flow_handler.gd
+res://Scenes/CombatMode/UI/container.gd
+res://Scenes/MenuScenes/menu.tscn
+res://Scenes/MainMapScenes/main_map.tscn
+res://Scripts/NightScripts/room.gd

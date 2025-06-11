@@ -1,4 +1,5 @@
 extends Container
+class_name CardContainer
 
 signal card_play_request(card_ui: CardUI)
 

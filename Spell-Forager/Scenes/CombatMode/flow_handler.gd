@@ -14,9 +14,9 @@ signal battle_success(entities : Array[Entity])
 
 @onready var container : Container = get_node("UI/BottomBarUI/CenterPanel/Container")
 
-@onready var  combat_info_ui : Control = get_node("UI/CombatInfoUI")
-@onready var default_info_ui : Control = get_node("UI/DefaultInfoUI")
-@onready var  custom_info_ui : Control = get_node("UI/CustomInfoUI")
+#@onready var  combat_info_ui : Control = get_node("UI/CombatInfoUI")
+#@onready var default_info_ui : Control = get_node("UI/DefaultInfoUI")
+#@onready var  custom_info_ui : Control = get_node("UI/CustomInfoUI")
 
 @onready var card_pile_data : CardPileData  = CardPileData.new()
 @onready var card_hand_data : CardHandData  = CardHandData.new()

@@ -1,6 +1,7 @@
+res://Scenes/CombatMode/UI
+res://Data
 res://Scenes/CombatMode
 res://Sprites/BattleSprites/TileSprites
-res://Data
 res://Sprites
 res://Scenes/Entity/Opponent
 res://Scenes
