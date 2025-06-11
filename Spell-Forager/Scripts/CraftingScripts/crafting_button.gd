@@ -4,9 +4,12 @@ extends Control
 @onready var progress_bar = $ProgressBar
 @onready var timer = $Timer
 
-const HOLD_TIME := 2.0
+const HOLD_TIME := 1.0
 var hold_progress := 0.0
 var holding := false
+
+signal button_held()
+
 
 func _ready():
 	progress_bar.value = 0
@@ -36,7 +39,6 @@ func _on_timer_tick():
 			_on_fully_held()
 
 func _on_fully_held():
-	print("Przycisk wciśnięty przez 2 sekundy — akcja!")
-	# Możesz tu np. wywołać jakąś funkcję lub wysłać sygnał
+	button_held.emit()
 	holding = false
 	progress_bar.value = 0.0

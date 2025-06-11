@@ -37,6 +37,7 @@ grow_vertical = 2
 
 [node name="Panel" type="Panel" parent="."]
 custom_minimum_size = Vector2(200, 370)
+layout_mode = 0
 offset_right = 200.0
 offset_bottom = 370.0
 theme_override_styles/panel = SubResource("StyleBoxTexture_7bt5x")
