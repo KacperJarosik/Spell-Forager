@@ -29,12 +29,12 @@ script = ExtResource("1_dk4i0")
 name = "Ice Lance"
 ingredients = Array[ExtResource("2_j6ijo")]([ExtResource("10_ilcp8"), ExtResource("8_heg87"), ExtResource("7_xi3wv")])
 
-[sub_resource type="Resource" id="Resource_r15en"]
+[sub_resource type="Resource" id="Resource_1mjkl"]
 script = ExtResource("1_dk4i0")
 name = "Meteor"
 ingredients = Array[ExtResource("2_j6ijo")]([ExtResource("8_heg87"), ExtResource("9_md7fx"), ExtResource("17_shs3p")])
 
-[sub_resource type="Resource" id="Resource_34kt4"]
+[sub_resource type="Resource" id="Resource_r15en"]
 script = ExtResource("1_dk4i0")
 name = "Heal"
 ingredients = Array[ExtResource("2_j6ijo")]([ExtResource("11_j6ijo"), ExtResource("14_0p54q"), ExtResource("12_6h0qc")])
