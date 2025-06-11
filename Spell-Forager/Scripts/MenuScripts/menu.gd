@@ -6,6 +6,7 @@ extends Control
 @onready var forestButton = $HBoxContainer/MarginContainer/VBoxContainer/Forest
 @onready var settingsButton = $HBoxContainer/MarginContainer/VBoxContainer/Settings
 @onready var inventoryButton = $HBoxContainer/MarginContainer/VBoxContainer/Inventory
+@onready var cardsButton = $HBoxContainer/MarginContainer/VBoxContainer/Cards
 @onready var quitButton = $HBoxContainer/MarginContainer/VBoxContainer/Quit
 @onready var book = $HBoxContainer/Book
 @onready var animatedSprite = $HBoxContainer/AnimatedSprite2D
@@ -13,6 +14,7 @@ extends Control
 @onready var forestBestiaryInstance = preload("res://Scenes/MenuScenes/Bestiary/bestiary.tscn").instantiate()
 @onready var bestiaryDeatailsInstance = preload("res://Scenes/MenuScenes/Bestiary/bestiary_details.tscn").instantiate()
 @onready var inventoryInstance = preload("res://Scenes/MenuScenes/Inventory/inventory.tscn").instantiate()
+@onready var cardsInstance = preload("res://Scenes/MenuScenes/Cards/cards.tscn").instantiate()
 
 @onready var sfxPlayer = $SFXPlayer
 @onready var openSound = preload("res://Sounds/Menu/book_open.ogg")
@@ -33,10 +35,12 @@ func _ready() -> void:
 	book.add_child(forestBestiaryInstance)
 	book.add_child(bestiaryDeatailsInstance)
 	book.add_child(inventoryInstance)
+	book.add_child(cardsInstance)
 	_hide_everything()
 	forestButton.pressed.connect(_on_forest_press)
 	settingsButton.pressed.connect(_on_settings_press)
 	inventoryButton.pressed.connect(_on_inventory_press)
+	cardsButton.pressed.connect(_on_cards_press)
 	quitButton.pressed.connect(_on_quit_press)
 	animatedSpriteTabs.visible = false
 
@@ -96,6 +100,8 @@ func open_last_page():
 		_on_settings_press()
 	elif lastOpenPage == "INVENTORY":
 		_on_inventory_press()
+	elif lastOpenPage == "CARDS":
+		_on_cards_press()
 	justOpened = false
 	
 	
@@ -107,12 +113,15 @@ func set_visible_last_page():
 		pass
 	elif lastOpenPage == "INVENTORY":
 		inventoryInstance.visible = true
+	elif lastOpenPage == "CARDS":
+		cardsInstance.visible = true
 	
 
 func _hide_everything():
 	forestBestiaryInstance.visible = false
 	bestiaryDeatailsInstance.visible = false
 	inventoryInstance.visible = false
+	cardsInstance.visible = false
 
 
 func _on_forest_press():
@@ -154,6 +163,22 @@ func _on_inventory_press():
 	animatedSpriteTabs.play("selected_inventory")
 	play_sound(bookmarkSound)
 	lastOpenPage = "INVENTORY"
+	if !justOpened:
+		animatedSprite.play("flip_left")
+		play_sound(pageFlipSound)
+		animationRunning = true
+		animatedSprite.animation_finished.connect(set_visible_last_page, CONNECT_ONE_SHOT)
+	else:
+		set_visible_last_page()
+	
+	
+func _on_cards_press():
+	if (lastOpenPage == "CARDS" and !justOpened) or animationRunning or isClosing:
+		return
+	_hide_everything()
+	animatedSpriteTabs.play("selected_cards")
+	play_sound(bookmarkSound)
+	lastOpenPage = "CARDS"
 	if !justOpened:
 		animatedSprite.play("flip_left")
 		play_sound(pageFlipSound)

@@ -4,9 +4,9 @@ extends Node
 
 
 func _ready() -> void:
-	add_item("Seaweed")
-	add_item("Vegetables")
-	add_item("Trash")
+	add_item("Essence of Death")
+	add_item("Essence of Life")
+	add_item("Void Essence")
 	
 	
 func add_item(item: String):
@@ -65,3 +65,9 @@ func get_items():
 		list.append(item)
 	return list
 		
+		
+func get_item(name: String):
+	for inventoryItem in inventory.items:
+		if inventoryItem.item.name == name:
+			return inventoryItem
+	return null
