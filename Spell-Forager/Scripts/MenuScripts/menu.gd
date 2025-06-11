@@ -22,7 +22,7 @@ extends Control
 @onready var pageFlipSound = preload("res://Sounds/Menu/book_page_flip.ogg")
 @onready var bookmarkSound = preload("res://Sounds/Menu/bookmark.ogg")
 
-var lastOpenPage = "SETTINGS"
+@export var lastOpenPage = "SETTINGS"
 var justOpened = false
 var animationRunning = false
 var isClosing = false

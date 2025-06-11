@@ -1,0 +1,38 @@
+[gd_scene load_steps=4 format=3 uid="uid://cxvu0m6wcvte8"]
+
+[ext_resource type="Texture2D" uid="uid://cuemm7fk3t4dv" path="res://Sprites/NightSprites/Ui/Player/3.png" id="1_i1rdm"]
+[ext_resource type="Texture2D" uid="uid://bvebhbixe60mq" path="res://Sprites/NightSprites/Ui/Player/16.png" id="2_nqfyt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b22cq"]
+
+[node name="PlayerAvatar" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(140, 140)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_b22cq")
+
+[node name="CenterContainer" type="CenterContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="Panel/CenterContainer"]
+custom_minimum_size = Vector2(140, 140)
+layout_mode = 2
+texture = ExtResource("1_i1rdm")
+
+[node name="Avatar" type="TextureRect" parent="Panel/CenterContainer"]
+layout_mode = 2
+texture = ExtResource("2_nqfyt")

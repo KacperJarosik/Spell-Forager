@@ -34,6 +34,7 @@ var roomCenterTiles = {}
 func _ready() -> void:
 	ui.quit_pressed.connect(_end_night)
 	ui.end_fight_pressed.connect(_on_fast_end_combat)
+	ui.open_menu.connect(_on_ui_menu_open)
 	miniMap.clicked_room.connect(_on_room_clicked)
 	rooms = miniMap.rooms
 	connections = miniMap.connections
@@ -154,3 +155,8 @@ func _on_chest_closed(lootInstance):
 func play_sound(sound):
 	sfxPlayer.stream = sound
 	sfxPlayer.play()
+
+
+func _on_ui_menu_open(page: String):
+	menu.lastOpenPage = page
+	menu.open_close_book()
