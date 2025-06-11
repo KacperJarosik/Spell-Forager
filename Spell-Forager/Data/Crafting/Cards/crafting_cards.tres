@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="CraftingCards" load_steps=27 format=3]
+[gd_resource type="Resource" script_class="CraftingCards" load_steps=27 format=3 uid="uid://dgfo7lxl0gxps"]
 
 [ext_resource type="Script" path="res://Data/Crafting/crafting_card.gd" id="1_dk4i0"]
 [ext_resource type="Script" path="res://Data/Crafting/crafting_cards.gd" id="1_u4ae6"]
@@ -37,7 +37,7 @@ ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("7_a1eha"), ExtResource
 [sub_resource type="Resource" id="Resource_heg87"]
 script = ExtResource("1_dk4i0")
 name = "Heal"
-ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("10_ilcp8"), ExtResource("7_a1eha"), ExtResource("13_kppwp")])
+ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("12_ilcp8"), ExtResource("7_yp003"), ExtResource("12_j6ijo")])
 
 [sub_resource type="Resource" id="Resource_md7fx"]
 script = ExtResource("1_dk4i0")
