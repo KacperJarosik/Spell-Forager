@@ -1,30 +1,20 @@
 res://Scenes/MainMapScenes/main_map.tscn
-res://Data/Crafting/Items/Common/trash.tres
-res://Data/Crafting/Items/Common/berry.tres
-res://Data/Crafting/Items/Common/leaves.tres
-res://Data/Crafting/Items/Common/pine_cone.tres
-res://Data/Crafting/Items/Common/shells.tres
-res://Data/Crafting/Cards/crafting_cards.tres
-res://Data/Crafting/Items/Common/snow.tres
-res://Data/Crafting/Items/Common/sticks.tres
 res://Data/Crafting/Items/Common/seaweed.tres
 res://Data/Crafting/Items/Common/vegetables.tres
+res://Data/Crafting/Items/Common/pine_cone.tres
+res://Data/Crafting/Items/Common/leaves.tres
+res://Data/Crafting/Items/Common/shells.tres
+res://Data/Crafting/Cards/crafting_cards.tres
+res://Data/Crafting/Items/Common/berry.tres
+res://Data/Crafting/Items/Common/snow.tres
+res://Data/Crafting/Items/Common/sticks.tres
+res://Data/Crafting/Items/Common/trash.tres
 res://Data/Inventory/inventory.tres
 res://Assets/MainMapAssets/MainMapTileSet.tres
 res://Assets/MainMapAssets/pickable.gdshader
-res://Scenes/MainMapScenes/Collectable Objects/algae/algae_dark_green.tscn
-res://Scenes/MainMapScenes/Collectable Objects/algae/algae_light_green.tscn
-res://Scenes/MainMapScenes/Collectable Objects/algae/algae_red.tscn
-res://Scenes/MainMapScenes/Collectable Objects/bush/bush_dark.tscn
-res://Scenes/MainMapScenes/Collectable Objects/bush/bush_light.tscn
-res://Scenes/MainMapScenes/Collectable Objects/bush/bush_red.tscn
-res://Scenes/MainMapScenes/Collectable Objects/bush/bush_snow.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/tree_dark_green.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/tree_light_green.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/tree_red.tscn
-res://Scenes/MainMapScenes/Collectable Objects/tree/tree_snow.tscn
-res://Scenes/MainMapScenes/cart.tscn
 res://Data/Crafting/Items/Common/fish.tres
-res://Scenes/MainMapScenes/portal.tscn
-res://Scenes/MainMapScenes/plate.tscn
-res://Scenes/MainMapScenes/plate.gd
+res://Scripts/MainMap/player.gd
+res://Scenes/MainMapScenes/player.tscn
+res://Scenes/MainMapScenes/Collectable Objects/algae/algae_light_green.tscn
+res://Scenes/MainMapScenes/Collectable Objects/beetroot/beetroot.tscn
+res://default_bus_layout.tres
