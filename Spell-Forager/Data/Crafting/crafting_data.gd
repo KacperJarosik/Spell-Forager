@@ -92,5 +92,26 @@ const RECIPES_CARDS = {
 	"Lightning Bolt": [COMMON, RARE, RARE],
 	"Sleep": [RARE, RARE, EPIC],
 	"Earthquake": [RARE, EPIC, LEGENDARY],
-	"Pyroclasm": [RARE, LEGENDARY, LEGENDARY]
+	"Pyroclasm": [RARE, LEGENDARY, LEGENDARY],
+	"Acid Rain": [COMMON, COMMON, COMMON],
+	"Concussion": [COMMON, COMMON, COMMON],
+	"Epiphany": [COMMON, COMMON, COMMON],
+	"Minor Inconvenience": [COMMON, COMMON, COMMON],
+	"Stone Surge": [COMMON, COMMON, COMMON]
+}
+
+const CARDS_TEXTURE = {
+	"Fireball": "res://Sprites/Crafting/Cards/fireball_card.png",
+	"Ice Lance": "",
+	"Meteor": "",
+	"Heal": "",
+	"Lightning Bolt": "",
+	"Sleep": "",
+	"Earthquake": "",
+	"Pyroclasm": "",
+	"Acid Rain": "res://Sprites/Crafting/Cards/acid_rain_card.png",
+	"Concussion": "res://Sprites/Crafting/Cards/Concussion.png",
+	"Epiphany": "res://Sprites/Crafting/Cards/epiphany_card.png",
+	"Minor Inconvenience": "res://Sprites/Crafting/Cards/minor_inconvenience.png",
+	"Stone Surge": "res://Sprites/Crafting/Cards/stone_surge_card.png"
 }

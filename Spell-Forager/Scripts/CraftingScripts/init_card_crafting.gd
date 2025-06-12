@@ -24,6 +24,9 @@ func init_ingredients_equaly():
 	for card in CraftingData.RECIPES_CARDS:
 		var craftingCard := CraftingCard.new()
 		craftingCard.name = card
+		var texturePath = CraftingData.CARDS_TEXTURE[card]
+		if texturePath != "":
+			craftingCard.texture = load(texturePath)
 		for ingredient in CraftingData.RECIPES_CARDS[card]:
 			craftingCard.ingredients.append(get_random_value(ingredient))
 		craftingCards.cards.append(craftingCard)

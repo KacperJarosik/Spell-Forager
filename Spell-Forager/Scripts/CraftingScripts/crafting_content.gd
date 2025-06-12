@@ -39,6 +39,10 @@ func set_cards(page: int):
 			slot.get_node("Panel/CenterContainer/Label").text = ""
 			continue
 		slot.get_node("Panel/CenterContainer/Label").text = cardsCrafting.cards[iterator].name
+		if cardsCrafting.cards[iterator].texture != null:
+			slot.get_node("Panel/CenterContainer/TextureRect").texture = cardsCrafting.cards[iterator].texture
+		else:
+			slot.get_node("Panel/CenterContainer/TextureRect").texture = null
 		var button = slot.get_node("Button")
 		var callable = Callable(self, "_on_slot_pressed").bind(iterator)
 		button.disconnect("pressed", callable)
