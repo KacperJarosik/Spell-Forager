@@ -20,7 +20,7 @@ extends CharacterBody2D
 ]
 
 # === Ruch ===
-const SPEED = 185
+const SPEED = 120
 var current_direction: String = "none"
 var step_timer := 0.0
 const STEP_INTERVAL := 0.3

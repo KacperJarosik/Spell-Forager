@@ -1,22 +1,22 @@
-res://Scenes/MainMapScenes/main_map.tscn
-res://Data/Crafting/Items/Common/trash.tres
+res://Scenes/MainMapScenes/player.tscn
 res://Data/Crafting/Items/Common/shells.tres
-res://Data/Crafting/Items/Common/snow.tres
+res://Data/Crafting/Items/Common/fish.tres
 res://Data/Crafting/Items/Common/leaves.tres
-res://Data/Crafting/Items/Common/sticks.tres
-res://Data/Crafting/Cards/crafting_cards.tres
-res://Data/Crafting/Items/Common/berry.tres
 res://Data/Crafting/Items/Common/pine_cone.tres
+res://Data/Crafting/Items/Common/berry.tres
+res://Data/Crafting/Cards/crafting_cards.tres
+res://Data/Crafting/Items/Common/snow.tres
+res://Data/Crafting/Items/Common/sticks.tres
 res://Data/Crafting/Items/Common/seaweed.tres
 res://Data/Crafting/Items/Common/vegetables.tres
+res://Data/Crafting/Items/Common/trash.tres
 res://Data/Inventory/inventory.tres
 res://Assets/MainMapAssets/MainMapTileSet.tres
 res://Assets/MainMapAssets/pickable.gdshader
-res://Scenes/MainMapScenes/player.tscn
+res://Scripts/MainMap/player.gd
+res://Scenes/MainMapScenes/main_map.tscn
 res://Scenes/MainMapScenes/Collectable Objects/algae/algae_light_green.tscn
 res://Scenes/MainMapScenes/Collectable Objects/beetroot/beetroot.tscn
 res://Scenes/MainMapScenes/statue_big.tscn
 res://Scenes/MainMapScenes/statue_medium.tscn
 res://Scenes/MainMapScenes/statue_small.tscn
-res://Data/Crafting/Items/Common/fish.tres
-res://Scripts/MainMap/player.gd
