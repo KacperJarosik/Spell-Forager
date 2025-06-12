@@ -1891,7 +1891,6 @@ position = Vector2(3303, 912)
 position = Vector2(3305, 841)
 
 [node name="trees" type="Node2D" parent="Collectable Objects"]
-z_as_relative = false
 y_sort_enabled = true
 
 [node name="tree_red" parent="Collectable Objects/trees" instance=ExtResource("12_11ptr")]

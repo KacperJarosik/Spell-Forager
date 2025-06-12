@@ -5,6 +5,10 @@ var player_in_area = false
 var cone = preload("uid://dqihfqi5wqw1w")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	randomize()
+	match randi() % 2:
+		0: state = "state0"
+		1: state = "state1"
 	if state == "state0":
 		$growth_timer.start()
 

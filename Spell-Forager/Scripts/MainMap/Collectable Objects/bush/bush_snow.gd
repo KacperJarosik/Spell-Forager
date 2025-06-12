@@ -8,6 +8,9 @@ var snowball = preload("uid://b2d8kkjb2e1lm")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	randomize()
+	match randi() % 2:
+		0: state = "state0"
+		1: state = "state1"
 	if state == "state0":
 		$growth_timer.start()
 

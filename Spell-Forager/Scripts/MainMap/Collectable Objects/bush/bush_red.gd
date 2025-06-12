@@ -8,7 +8,13 @@ var gold_berries = preload("uid://b317ckos8he77")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	randomize()
+	match randi() % 3:
+		0: state = "state0"
+		1: state = "state1"
+		2: state = "state2"
 	if state == "state0":
+		$growth_timer.start()
+	elif state == "state1":
 		$growth_timer.start()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

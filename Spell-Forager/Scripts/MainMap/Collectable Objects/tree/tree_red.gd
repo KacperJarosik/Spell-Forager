@@ -5,9 +5,12 @@ var player_in_area = false
 var gold_cone = preload("uid://f5fjg1y7ycst")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	randomize()
+	match randi() % 2:
+		0: state = "state0"
+		1: state = "state1"
 	if state == "state0":
 		$growth_timer.start()
-
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
