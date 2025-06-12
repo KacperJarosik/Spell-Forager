@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CraftingItem" load_steps=3 format=3 uid="uid://7vod3dfga3qc"]
+
+[ext_resource type="Script" uid="uid://7ag2i3dajgcs" path="res://Data/Crafting/crafting_item.gd" id="1_3n2pm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vmxao"]
+
+[resource]
+script = ExtResource("1_3n2pm")
+name = "Cornucopia"
+texture = SubResource("AtlasTexture_vmxao")
+metadata/_custom_type_script = "uid://7ag2i3dajgcs"

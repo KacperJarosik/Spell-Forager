@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://cqxscnmx2yige"]
+
+[ext_resource type="FontFile" uid="uid://bddubp74g00ti" path="res://Scenes/BattleScenes/card_font.ttf" id="1_5depp"]
+
+[resource]
+font = ExtResource("1_5depp")
+font_color = Color(0.0235294, 0.0235294, 0.0235294, 0.713726)

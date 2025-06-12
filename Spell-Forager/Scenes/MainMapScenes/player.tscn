@@ -1,7 +1,22 @@
-[gd_scene load_steps=41 format=3 uid="uid://cbusj37ubhiy1"]
+[gd_scene load_steps=61 format=3 uid="uid://cbusj37ubhiy1"]
 
 [ext_resource type="Script" uid="uid://5o1vxsx1oxln" path="res://Scripts/MainMap/player.gd" id="1_kvnha"]
 [ext_resource type="Texture2D" uid="uid://d1kmxjyxsb3xm" path="res://Assets/MainMapAssets/player_animation.png" id="2_kvnha"]
+[ext_resource type="AudioStream" uid="uid://47n1gqil0wuu" path="res://Assets/MainMapAssets/Steps/step_dirt001.ogg" id="3_3pld8"]
+[ext_resource type="AudioStream" uid="uid://da5l4kaor1eo2" path="res://Assets/MainMapAssets/Steps/step_dirt002.ogg" id="4_trtpm"]
+[ext_resource type="AudioStream" uid="uid://b0cg2beihq5rm" path="res://Assets/MainMapAssets/Steps/step_dirt003.ogg" id="5_i0jje"]
+[ext_resource type="AudioStream" uid="uid://dcl67kcfhw8y3" path="res://Assets/MainMapAssets/Steps/step_grass001.ogg" id="6_5khhm"]
+[ext_resource type="AudioStream" uid="uid://c3hjkqdyyce1e" path="res://Assets/MainMapAssets/Steps/step_grass002.ogg" id="7_qu81c"]
+[ext_resource type="AudioStream" uid="uid://d0uiefxr0lfsq" path="res://Assets/MainMapAssets/Steps/step_grass003.ogg" id="8_8dkxj"]
+[ext_resource type="AudioStream" uid="uid://df5tg7e2lk7in" path="res://Assets/MainMapAssets/Steps/step_stone001.ogg" id="9_xqy4k"]
+[ext_resource type="AudioStream" uid="uid://chpwuq6y6vmiu" path="res://Assets/MainMapAssets/Steps/step_stone002.ogg" id="10_5hh81"]
+[ext_resource type="AudioStream" uid="uid://pbgrve4nr8mv" path="res://Assets/MainMapAssets/Steps/step_stone003.ogg" id="11_y6vg4"]
+[ext_resource type="AudioStream" uid="uid://bn8kmfsb0pnle" path="res://Assets/MainMapAssets/Steps/step_wood001.ogg" id="12_ioni4"]
+[ext_resource type="AudioStream" uid="uid://0fykhakaqbg0" path="res://Assets/MainMapAssets/Steps/step_wood002.ogg" id="13_wqgq5"]
+[ext_resource type="AudioStream" uid="uid://dn5nmb5xoj0ft" path="res://Assets/MainMapAssets/Steps/step_wood003.ogg" id="14_5esv0"]
+[ext_resource type="AudioStream" uid="uid://ldwafgkc5t63" path="res://Assets/MainMapAssets/Steps/step_sand001.ogg" id="15_b8geu"]
+[ext_resource type="AudioStream" uid="uid://dcl77bnua8a64" path="res://Assets/MainMapAssets/Steps/step_sand002.ogg" id="16_37tkl"]
+[ext_resource type="AudioStream" uid="uid://1dcwj1wilkii" path="res://Assets/MainMapAssets/Steps/step_sand003.ogg" id="17_oiaaa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ub0ln"]
 atlas = ExtResource("2_kvnha")
@@ -292,13 +307,43 @@ animations = [{
 radius = 3.0
 height = 8.0
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_kyrfj"]
+streams_count = 3
+stream_0/stream = ExtResource("3_3pld8")
+stream_1/stream = ExtResource("4_trtpm")
+stream_2/stream = ExtResource("5_i0jje")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_g5bo7"]
+streams_count = 3
+stream_0/stream = ExtResource("6_5khhm")
+stream_1/stream = ExtResource("7_qu81c")
+stream_2/stream = ExtResource("8_8dkxj")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_2o354"]
+streams_count = 3
+stream_0/stream = ExtResource("9_xqy4k")
+stream_1/stream = ExtResource("10_5hh81")
+stream_2/stream = ExtResource("11_y6vg4")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_kfm0f"]
+streams_count = 3
+stream_0/stream = ExtResource("12_ioni4")
+stream_1/stream = ExtResource("13_wqgq5")
+stream_2/stream = ExtResource("14_5esv0")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_nn0q0"]
+streams_count = 3
+stream_0/stream = ExtResource("15_b8geu")
+stream_1/stream = ExtResource("16_37tkl")
+stream_2/stream = ExtResource("17_oiaaa")
+
 [node name="player" type="CharacterBody2D"]
 script = ExtResource("1_kvnha")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 position = Vector2(0, -9)
 sprite_frames = SubResource("SpriteFrames_n3pd7")
-animation = &"walk_back"
+animation = &"idle_front"
 
 [node name="Camera2D" type="Camera2D" parent="."]
 position = Vector2(0, -9)
@@ -314,3 +359,22 @@ drag_vertical_enabled = true
 position = Vector2(0, -3)
 rotation = 1.5708
 shape = SubResource("CapsuleShape2D_kvnha")
+
+[node name="sounds" type="Node2D" parent="."]
+
+[node name="dirt_step" type="AudioStreamPlayer2D" parent="sounds"]
+stream = SubResource("AudioStreamRandomizer_kyrfj")
+volume_db = -5.0
+
+[node name="grass_step" type="AudioStreamPlayer2D" parent="sounds"]
+stream = SubResource("AudioStreamRandomizer_g5bo7")
+
+[node name="stone_step" type="AudioStreamPlayer2D" parent="sounds"]
+stream = SubResource("AudioStreamRandomizer_2o354")
+
+[node name="wood_step" type="AudioStreamPlayer2D" parent="sounds"]
+stream = SubResource("AudioStreamRandomizer_kfm0f")
+volume_db = 5.0
+
+[node name="sand_step" type="AudioStreamPlayer2D" parent="sounds"]
+stream = SubResource("AudioStreamRandomizer_nn0q0")

@@ -1,89 +1,112 @@
 extends CharacterBody2D
 
+# === Audio refs ===
+@onready var dirt_step: AudioStreamPlayer2D = $sounds/dirt_step
+@onready var grass_step: AudioStreamPlayer2D = $sounds/grass_step
+@onready var stone_step: AudioStreamPlayer2D = $sounds/stone_step
+@onready var wood_step: AudioStreamPlayer2D = $sounds/wood_step
+@onready var sand_step: AudioStreamPlayer2D = $sounds/sand_step
 
-const SPEED = 185
-var current_direction = "none"
+# === TileMap warstwy ===
+@onready var tilemaps := [
+	$"../Tile Layers/decorations",
+	$"../Tile Layers/stone_tiles",
+	$"../Tile Layers/cliffs",
+	$"../Tile Layers/water-dirt",
+	$"../Tile Layers/Grass",
+	$"../Tile Layers/Background",
+	$"../Tile Layers/crossable_water",
+	$"../Tile Layers/mud"
+]
+
+# === Ruch ===
+const SPEED = 120
+var current_direction: String = "none"
+var step_timer := 0.0
+const STEP_INTERVAL := 0.3
 
 func _ready() -> void:
 	$AnimatedSprite2D.play("idle_front")
+
 func _physics_process(delta: float) -> void:
-	player_movement(delta)
-	
-func player_movement(delta):
-	if Input.is_action_pressed("go_right") and Input.is_action_pressed("go_up"):
-		current_direction = "right"
-		play_animation(1)
-		velocity.x = sin(45)*SPEED
-		velocity.y = -sin(45)*SPEED
-	elif Input.is_action_pressed("go_left") and Input.is_action_pressed("go_up"):
-		current_direction = "left"
-		play_animation(1)
-		velocity.x = -sin(45)*SPEED
-		velocity.y = -sin(45)*SPEED
-	elif Input.is_action_pressed("go_left") and Input.is_action_pressed("go_down"):
-		current_direction = "left"
-		play_animation(1)
-		velocity.x = -sin(45)*SPEED
-		velocity.y = sin(45)*SPEED
-	elif Input.is_action_pressed("go_right") and Input.is_action_pressed("go_down"):
-		current_direction = "right"
-		play_animation(1)
-		velocity.x = sin(45)*SPEED
-		velocity.y = sin(45)*SPEED
-	elif Input.is_action_pressed("go_right"):
-		current_direction = "right"
-		play_animation(1)
-		velocity.x = SPEED
-		velocity.y = 0
-	elif Input.is_action_pressed("go_left"):
-		current_direction = "left"
-		play_animation(1)
-		velocity.x = -SPEED
-		velocity.y = 0
-	elif Input.is_action_pressed("go_up"):
-		current_direction = "up"
-		play_animation(1)
-		velocity.x = 0
-		velocity.y = -SPEED
-	elif Input.is_action_pressed("go_down"):
-		current_direction = "down"
-		play_animation(1)
-		velocity.x = 0
-		velocity.y = SPEED
-	else:
-		play_animation(0)
-		velocity.x = 0
-		velocity.y = 0
-		
+	handle_movement()
+	handle_step_sounds(delta)
 	move_and_slide()
 
-func play_animation(movement):
-	var dir = current_direction
+func handle_movement() -> void:
+	var input_vector = Vector2.ZERO
+
+	if Input.is_action_pressed("go_right"):
+		input_vector.x += 1
+	if Input.is_action_pressed("go_left"):
+		input_vector.x -= 1
+	if Input.is_action_pressed("go_down"):
+		input_vector.y += 1
+	if Input.is_action_pressed("go_up"):
+		input_vector.y -= 1
+
+	input_vector = input_vector.normalized()
+	velocity = input_vector * SPEED
+
+	# Ustal kierunek
+	if input_vector != Vector2.ZERO:
+		# Jeśli idziemy w prawo lub lewo — nawet po skosie — ustaw animację "right"/"left"
+		if input_vector.x != 0:
+			current_direction = "right" if input_vector.x > 0 else "left"
+		else:
+			current_direction = "down" if input_vector.y > 0 else "up"
+		play_animation(1)
+	else:
+		play_animation(0)
+
+func play_animation(movement: int) -> void:
 	var animation = $AnimatedSprite2D
-	if dir == "right":
-		animation.flip_h = false
-		if movement == 1:
-			animation.play("walk_side")
-		elif movement == 0:
-			animation.play("idle_side")
-	elif dir == "left":
-		animation.flip_h = true
-		if movement == 1:
-			animation.play("walk_side")
-		elif movement == 0:
-			animation.play("idle_side")
-	elif dir == "down":
-		animation.flip_h = false
-		if movement == 1:
-			animation.play("walk_front")
-		elif movement == 0:
-			animation.play("idle_front")
-	elif dir == "up":
-		animation.flip_h = false
-		if movement == 1:
-			animation.play("walk_back")
-		elif movement == 0:
-			animation.play("idle_back")
+	match current_direction:
+		"right":
+			animation.flip_h = false
+			animation.play("walk_side" if movement == 1 else "idle_side")
+		"left":
+			animation.flip_h = true
+			animation.play("walk_side" if movement == 1 else "idle_side")
+		"down":
+			animation.flip_h = false
+			animation.play("walk_front" if movement == 1 else "idle_front")
+		"up":
+			animation.flip_h = false
+			animation.play("walk_back" if movement == 1 else "idle_back")
+
+func handle_step_sounds(delta: float) -> void:
+	if velocity.length() > 0:
+		step_timer -= delta
+		if step_timer <= 0:
+			play_step_sound()
+			step_timer = STEP_INTERVAL
+	else:
+		step_timer = 0.0
+
+func play_step_sound() -> void:
+	match get_surface_type():
+		"wood": wood_step.play()
+		"stone": stone_step.play()
+		"sand": sand_step.play()
+		"grass": grass_step.play()
+		_: dirt_step.play()  # default
+
+func get_surface_type() -> String:
+	var world_pos = global_position
+
+	for tilemap in tilemaps:
+		var map_pos = tilemap.local_to_map(tilemap.to_local(world_pos))
+		var tile_data = tilemap.get_cell_tile_data(map_pos)
+		if tile_data:
+			if tile_data.get_custom_data("wood"): return "wood"
+			elif tile_data.get_custom_data("stone"): return "stone"
+			elif tile_data.get_custom_data("dirt"): return "dirt"
+			elif tile_data.get_custom_data("sand"): return "sand"
+			elif tile_data.get_custom_data("grass"): return "grass"
+
+	return "dirt"  # fallback
+
 
 func player():
 	pass

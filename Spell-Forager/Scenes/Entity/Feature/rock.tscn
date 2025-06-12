@@ -1,0 +1,59 @@
+[gd_scene load_steps=5 format=3 uid="uid://bkn8uglpc7it"]
+
+[ext_resource type="Script" uid="uid://b4s45sppaoqj0" path="res://Scripts/Entity/feature.gd" id="1_qir3n"]
+[ext_resource type="Texture2D" uid="uid://dhnj7tbcc1mqi" path="res://Sprites/BattleSprites/EntitySprites/ObjectSprites/RockSprite.png" id="1_vmrb8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fdnvl"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4rbw7"]
+bg_color = Color(0.99205, 0.0996375, 7.70092e-07, 1)
+
+[node name="Object" type="Node2D"]
+script = ExtResource("1_qir3n")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_vmrb8")
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+custom_minimum_size = Vector2(50, 5)
+offset_left = -25.0
+offset_top = -36.0
+offset_right = 25.0
+offset_bottom = -31.0
+size_flags_horizontal = 4
+theme_override_styles/background = SubResource("StyleBoxFlat_fdnvl")
+theme_override_styles/fill = SubResource("StyleBoxFlat_4rbw7")
+show_percentage = false
+
+[node name="FrostIndicator" type="ColorRect" parent="."]
+visible = false
+offset_left = 20.0
+offset_top = -40.0
+offset_right = 25.0
+offset_bottom = -36.0
+color = Color(0.501961, 0.87451, 1, 1)
+
+[node name="BurnIndicator" type="ColorRect" parent="."]
+visible = false
+offset_left = 13.0
+offset_top = -40.0
+offset_right = 18.0
+offset_bottom = -36.0
+color = Color(1, 0.415686, 0, 1)
+
+[node name="PoisonIndicator" type="ColorRect" parent="."]
+visible = false
+offset_left = 6.0
+offset_top = -40.0
+offset_right = 11.0
+offset_bottom = -36.0
+color = Color(0.4, 1, 0.4, 1)
+
+[node name="BleedIndicator" type="ColorRect" parent="."]
+visible = false
+offset_left = -1.0
+offset_top = -40.0
+offset_right = 4.0
+offset_bottom = -36.0
+color = Color(0.8, 0, 0.2, 1)

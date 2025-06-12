@@ -1,0 +1,187 @@
+[gd_scene load_steps=21 format=3 uid="uid://bs5hxulkh2lnf"]
+
+[ext_resource type="PackedScene" uid="uid://cpxbd0pp1lrrl" path="res://Scenes/NightScenes/night_map.tscn" id="1_teymk"]
+[ext_resource type="Script" uid="uid://bg2r81s0r5fej" path="res://Scripts/NightScripts/ui_night.gd" id="1_y7d5d"]
+[ext_resource type="Texture2D" uid="uid://c3ecbmlvarar1" path="res://Sprites/NightSprites/Ui/Map/1.png" id="2_345tu"]
+[ext_resource type="Texture2D" uid="uid://dy0vc0n455bfq" path="res://Sprites/NightSprites/Ui/Player/1.png" id="2_r7yjv"]
+[ext_resource type="PackedScene" uid="uid://cxvu0m6wcvte8" path="res://Scenes/NightScenes/player_avatar.tscn" id="3_dki6v"]
+[ext_resource type="Texture2D" uid="uid://njt1j54chsxj" path="res://Sprites/NightSprites/Ui/Player/7.png" id="4_ve744"]
+[ext_resource type="Texture2D" uid="uid://bqylxsfpqtdbl" path="res://Sprites/NightSprites/Ui/Player/2.png" id="5_mfee8"]
+[ext_resource type="Texture2D" uid="uid://c28by5akxq8vj" path="res://Sprites/NightSprites/Ui/Player/5.png" id="6_ve744"]
+[ext_resource type="Texture2D" uid="uid://df5eah3o117ev" path="res://Sprites/NightSprites/Ui/Player/17.png" id="7_gghg3"]
+[ext_resource type="Texture2D" uid="uid://4627y548v6op" path="res://Sprites/NightSprites/Ui/Player/sdfsdf.png" id="7_o8r3l"]
+[ext_resource type="Texture2D" uid="uid://dtcho1ihnjb5w" path="res://Sprites/NightSprites/Ui/Player/18.png" id="8_o8r3l"]
+[ext_resource type="Texture2D" uid="uid://cthtvn7vg6dfm" path="res://Sprites/NightSprites/Ui/Player/19.png" id="9_ju701"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nt3op"]
+texture = ExtResource("2_r7yjv")
+expand_margin_left = 40.0
+expand_margin_top = 75.0
+expand_margin_bottom = 65.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_ju701"]
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_erddr"]
+texture = ExtResource("7_gghg3")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r8k2g"]
+texture = ExtResource("7_gghg3")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1g42f"]
+texture = ExtResource("8_o8r3l")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_saj2d"]
+texture = ExtResource("9_ju701")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6uacx"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r7yjv"]
+texture = ExtResource("2_345tu")
+expand_margin_left = 45.0
+expand_margin_top = 50.0
+expand_margin_right = 25.0
+expand_margin_bottom = 50.0
+
+[node name="UiNight" type="Control"]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y7d5d")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Panel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_nt3op")
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 80
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 120
+theme_override_constants/margin_bottom = 30
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Panel/MarginContainer"]
+layout_mode = 2
+
+[node name="PlayerAvatar" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer" instance=ExtResource("3_dki6v")]
+custom_minimum_size = Vector2(129, 130)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_top = 45
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 23
+
+[node name="HP" type="TextureProgressBar" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+value = 50.0
+nine_patch_stretch = true
+stretch_margin_left = 10
+stretch_margin_right = 60
+stretch_margin_bottom = 15
+texture_under = ExtResource("4_ve744")
+texture_progress = ExtResource("5_mfee8")
+
+[node name="Stamina" type="TextureProgressBar" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+value = 50.0
+nine_patch_stretch = true
+stretch_margin_left = 10
+stretch_margin_right = 60
+stretch_margin_bottom = 15
+texture_under = ExtResource("4_ve744")
+texture_progress = ExtResource("6_ve744")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("7_o8r3l")
+
+[node name="Label" type="Label" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "x21"
+label_settings = SubResource("LabelSettings_ju701")
+
+[node name="MarginContainer2" type="MarginContainer" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_constants/margin_top = 5
+
+[node name="HBoxContainer" type="VBoxContainer" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer2"]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="Cards" type="Button" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer2/HBoxContainer"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_styles/normal_mirrored = SubResource("StyleBoxTexture_erddr")
+theme_override_styles/normal = SubResource("StyleBoxTexture_r8k2g")
+
+[node name="Bestiary" type="Button" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer2/HBoxContainer"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_1g42f")
+
+[node name="Inventory" type="Button" parent="HBoxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer2/HBoxContainer"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_saj2d")
+
+[node name="Panel2" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxEmpty_6uacx")
+
+[node name="Panel3" type="PanelContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_r7yjv")
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/Panel3"]
+layout_mode = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 40
+
+[node name="NightMap" parent="HBoxContainer/Panel3/MarginContainer" instance=ExtResource("1_teymk")]
+layout_mode = 2
+
+[node name="Quit" type="Button" parent="."]
+layout_mode = 0
+offset_right = 59.0
+offset_bottom = 39.0
+text = "end night"
+
+[node name="EndFight" type="Button" parent="."]
+layout_mode = 0
+offset_left = 93.0
+offset_right = 175.0
+offset_bottom = 39.0
+text = "end fight"

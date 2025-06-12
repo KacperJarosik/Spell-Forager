@@ -1,0 +1,47 @@
+[gd_scene load_steps=4 format=3 uid="uid://ckrtvca8up4q0"]
+
+[ext_resource type="Script" uid="uid://20kqxb6e6n6n" path="res://Scripts/MenuScripts/Bestiary/bestiary_slot.gd" id="1_hs77b"]
+[ext_resource type="Texture2D" uid="uid://um467ing7x7o" path="res://Sprites/MenuSprites/Book_Placeholders/1.png" id="2_wmnh1"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hs77b"]
+
+[node name="BestiarySlot" type="Control"]
+custom_minimum_size = Vector2(145, 200)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1007.0
+offset_bottom = -448.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+script = ExtResource("1_hs77b")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(220, 370)
+layout_mode = 1
+offset_right = 220.0
+offset_bottom = 370.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_hs77b")
+
+[node name="CenterContainer" type="CenterContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRectBackground" type="TextureRect" parent="Panel/CenterContainer"]
+layout_mode = 2
+texture = ExtResource("2_wmnh1")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/CenterContainer"]
+layout_mode = 2
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Panel" to="." method="_on_panel_mouse_entered"]
+[connection signal="mouse_exited" from="Panel" to="." method="_on_panel_mouse_exited"]
