@@ -1,4 +1,4 @@
-[gd_scene load_steps=120 format=3 uid="uid://c3twv6h58ffnb"]
+[gd_scene load_steps=121 format=3 uid="uid://c3twv6h58ffnb"]
 
 [ext_resource type="Script" uid="uid://c7k7wscw4pe4e" path="res://Scripts/MenuScripts/menu.gd" id="1_cn5j2"]
 [ext_resource type="Texture2D" uid="uid://d2q1p2orm0v1m" path="res://Sprites/MenuSprites/Book_Open_Close/Close/1.png" id="2_0oo0l"]
@@ -47,6 +47,7 @@
 [ext_resource type="Texture2D" uid="uid://dl2gbnfllsvac" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/15.png" id="37_qfwbv"]
 [ext_resource type="Texture2D" uid="uid://dilct523vlqlq" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/16.png" id="38_b1wui"]
 [ext_resource type="Texture2D" uid="uid://c8kty7xug5q63" path="res://Sprites/MenuSprites/Book_Tabs/Disappear/17.png" id="39_5uykb"]
+[ext_resource type="Texture2D" uid="uid://b4trmlxv1njkm" path="res://Sprites/MenuSprites/Book_Tabs/Current/5.png" id="48_hepvp"]
 [ext_resource type="Texture2D" uid="uid://dctid5xna3nat" path="res://Sprites/MenuSprites/Book_Tabs/Current/2.png" id="62_8y8e6"]
 [ext_resource type="Texture2D" uid="uid://cryalosw3jcoy" path="res://Sprites/MenuSprites/Book_Tabs/Current/4.png" id="63_8tq7w"]
 [ext_resource type="Texture2D" uid="uid://cb85ywo2s7spj" path="res://Sprites/MenuSprites/Book_Tabs/Current/6.png" id="64_smxqa"]
@@ -223,6 +224,14 @@ animations = [{
 "loop": false,
 "name": &"open_book",
 "speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("48_hepvp")
+}],
+"loop": false,
+"name": &"selected_cards",
+"speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -412,7 +421,7 @@ offset_bottom = 948.0
 position = Vector2(700, 370)
 scale = Vector2(2.2, 2.2)
 sprite_frames = SubResource("SpriteFrames_0oo0l")
-animation = &"flip_right"
+animation = &"selected_cards"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="HBoxContainer"]
 position = Vector2(700, 370)

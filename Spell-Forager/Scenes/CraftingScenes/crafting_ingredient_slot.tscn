@@ -1,8 +1,13 @@
-[gd_scene load_steps=3 format=3 uid="uid://6r6ejjajucnf"]
+[gd_scene load_steps=5 format=3 uid="uid://6r6ejjajucnf"]
 
 [ext_resource type="Texture2D" uid="uid://b1tkod1fa7kj6" path="res://Sprites/MenuSprites/Book_Placeholders/2.png" id="1_ip04b"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bfcav"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ip04b"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ip04b"]
+font_color = Color(0, 0, 0, 1)
 
 [node name="CraftingIngredientSlot" type="Control"]
 layout_mode = 3
@@ -43,5 +48,25 @@ layout_mode = 2
 texture = ExtResource("1_ip04b")
 
 [node name="TextureRect" type="TextureRect" parent="Panel/CenterContainer"]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="Panel/CenterContainer"]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_ip04b")
+
+[node name="Label" type="Label" parent="Panel/CenterContainer/Panel"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+label_settings = SubResource("LabelSettings_ip04b")
+horizontal_alignment = 2
+vertical_alignment = 2

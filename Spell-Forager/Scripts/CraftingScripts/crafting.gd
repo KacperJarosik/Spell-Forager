@@ -9,9 +9,12 @@ extends Control
 @onready var closeSound = preload("res://Sounds/Menu/book_close.ogg")
 @onready var pageFlipSound = preload("res://Sounds/Menu/book_page_flip.ogg")
 
+var page = 0
+
 
 func _ready() -> void:
 	contentInstance.visible = false
+	contentInstance.page_changed.connect(_on_page_change)
 	book.add_child(contentInstance)
 	contentInstance.set_cards(0)
 	self.visible = false
@@ -36,3 +39,20 @@ func switch_visible():
 func play_sound(sound):
 	sfxPlayer.stream = sound
 	sfxPlayer.play()
+
+
+func _on_page_change(next: bool):
+	if next:
+		var craftingKeys = CraftingData.RECIPES_CARDS.keys()
+		if page < craftingKeys.size() / 6:
+			contentInstance.visible = false
+			animatedSprite.play("flip_left")
+			page += 1
+	else:
+		if page > 0:
+			contentInstance.visible = false
+			animatedSprite.play("flip_right")
+			page -= 1
+	contentInstance.set_cards(page)
+	await animatedSprite.animation_finished
+	contentInstance.visible = true

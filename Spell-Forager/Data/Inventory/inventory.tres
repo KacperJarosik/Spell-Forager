@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 [gd_resource type="Resource" script_class="Inventory" load_steps=23 format=3 uid="uid://b467f0g7dp084"]
+=======
+[gd_resource type="Resource" script_class="Inventory" load_steps=27 format=3 uid="uid://nxruwmt1vkoe"]
+>>>>>>> 2b7435d8688cf7a5c47a5e6f5c5c567784b94216
 
 [ext_resource type="Script" uid="uid://c0300bl7ercvj" path="res://Data/Inventory/inventory_item.gd" id="1_qvnmv"]
 [ext_resource type="Resource" uid="uid://b5uwg12af3bea" path="res://Data/Crafting/Items/Common/berry.tres" id="2_edp78"]
@@ -11,7 +15,13 @@
 [ext_resource type="Resource" uid="uid://bnub4vlymhucx" path="res://Data/Crafting/Items/Common/seaweed.tres" id="8_6yg3b"]
 [ext_resource type="Resource" uid="uid://cmely5nsa7h6u" path="res://Data/Crafting/Items/Common/vegetables.tres" id="9_wrosh"]
 [ext_resource type="Resource" uid="uid://csg68g6pjcrib" path="res://Data/Crafting/Items/Common/trash.tres" id="10_56sny"]
+<<<<<<< HEAD
 [ext_resource type="Resource" uid="uid://dxequrx6fqq8i" path="res://Data/Crafting/Items/Common/fish.tres" id="11_i2j3i"]
+=======
+[ext_resource type="Resource" uid="uid://pdednggx3166" path="res://Data/Crafting/Items/Rare/essence_of_death.tres" id="11_i2j3i"]
+[ext_resource type="Resource" uid="uid://dv528xvug848t" path="res://Data/Crafting/Items/Rare/essence_of_life.tres" id="12_8ho31"]
+[ext_resource type="Resource" uid="uid://raaaltx2oba3" path="res://Data/Crafting/Items/Epic/void_essence.tres" id="13_ogagj"]
+>>>>>>> 2b7435d8688cf7a5c47a5e6f5c5c567784b94216
 
 [sub_resource type="Resource" id="Resource_b3aae"]
 script = ExtResource("1_qvnmv")
@@ -46,24 +56,55 @@ quantity = 15
 [sub_resource type="Resource" id="Resource_56sny"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("8_6yg3b")
+<<<<<<< HEAD
 quantity = 80
+=======
+quantity = 31
+>>>>>>> 2b7435d8688cf7a5c47a5e6f5c5c567784b94216
 
 [sub_resource type="Resource" id="Resource_i2j3i"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("9_wrosh")
+<<<<<<< HEAD
 quantity = 163
+=======
+quantity = 31
+>>>>>>> 2b7435d8688cf7a5c47a5e6f5c5c567784b94216
 
 [sub_resource type="Resource" id="Resource_8ho31"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("10_56sny")
+<<<<<<< HEAD
 quantity = 80
+=======
+quantity = 31
+>>>>>>> 2b7435d8688cf7a5c47a5e6f5c5c567784b94216
 
 [sub_resource type="Resource" id="Resource_ogagj"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("11_i2j3i")
+<<<<<<< HEAD
 quantity = 6
 
 [resource]
 script = ExtResource("2_of8tx")
 items = Array[ExtResource("1_qvnmv")]([SubResource("Resource_b3aae"), SubResource("Resource_ce38g"), SubResource("Resource_d767t"), SubResource("Resource_hhbs5"), SubResource("Resource_6yg3b"), SubResource("Resource_wrosh"), SubResource("Resource_56sny"), SubResource("Resource_i2j3i"), SubResource("Resource_8ho31"), SubResource("Resource_ogagj")])
+=======
+quantity = 19
+
+
+[sub_resource type="Resource" id="Resource_026dx"]
+script = ExtResource("1_qvnmv")
+item = ExtResource("12_8ho31")
+quantity = 19
+
+[sub_resource type="Resource" id="Resource_f1mvx"]
+script = ExtResource("1_qvnmv")
+item = ExtResource("13_ogagj")
+quantity = 19
+
+[resource]
+script = ExtResource("2_of8tx")
+items = Array[ExtResource("1_qvnmv")]([SubResource("Resource_b3aae"), SubResource("Resource_ce38g"), SubResource("Resource_d767t"), SubResource("Resource_hhbs5"), SubResource("Resource_6yg3b"), SubResource("Resource_wrosh"), SubResource("Resource_56sny"), SubResource("Resource_i2j3i"), SubResource("Resource_8ho31"), SubResource("Resource_ogagj"), SubResource("Resource_026dx"), SubResource("Resource_f1mvx")])
+>>>>>>> 2b7435d8688cf7a5c47a5e6f5c5c567784b94216
 metadata/_custom_type_script = "uid://cwmu2s5erbggq"
