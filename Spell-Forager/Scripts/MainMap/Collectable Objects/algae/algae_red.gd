@@ -13,6 +13,9 @@ var shoe = preload("uid://df0c6u5x2xk8")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	randomize()
+	match randi() % 2:
+		0: state = "state0"
+		1: state = "state1"
 	if state == "state0":
 		$growth_timer.start()
 
