@@ -9,24 +9,31 @@ void fragment() {
 
     float alpha = texture(TEXTURE, UV).a;
 
-    // Jeżeli piksel jest przezroczysty, szukamy sąsiadów z alfą
-    if (alpha == 0.0) {
+    // Jeżeli piksel sam nie jest w pełni nieprzezroczysty — sprawdzamy, czy sąsiaduje z takimi
+    if (alpha < 1.0) {
         bool found = false;
         for (int x = -1; x <= 1; x++) {
             for (int y = -1; y <= 1; y++) {
                 vec2 offset = vec2(float(x), float(y)) * pixel * outline_thickness;
-                if (texture(TEXTURE, UV + offset).a > 0.0) {
+                float neighbor_alpha = texture(TEXTURE, UV + offset).a;
+
+                // Obramowanie tylko dla sąsiadów z pełną nieprzezroczystością
+                if (neighbor_alpha == 1.0) {
                     found = true;
+                    break;
                 }
             }
+            if (found) break;
         }
 
         if (found) {
             COLOR = outline_color;
         } else {
-            discard;
+            // Półprzezroczyste piksele zostają w tle
+            COLOR = texture(TEXTURE, UV);
         }
     } else {
+        // Pełne piksele po prostu są rysowane normalnie
         COLOR = texture(TEXTURE, UV);
     }
 }

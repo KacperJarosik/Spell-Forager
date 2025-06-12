@@ -5,6 +5,11 @@ var player_in_area = false
 var lettuce = preload("uid://dngu7b8ny46xs")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	randomize()
+	match randi() % 3:
+		0: state = "state0"
+		1: state = "state1"
+		2: state = "state2"
 	if state == "state0":
 		$growth_timer.start()
 	elif state == "state1":

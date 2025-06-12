@@ -20,7 +20,7 @@ extends CharacterBody2D
 ]
 
 # === Ruch ===
-const SPEED = 185
+const SPEED = 120
 var current_direction: String = "none"
 var step_timer := 0.0
 const STEP_INTERVAL := 0.3
@@ -50,7 +50,8 @@ func handle_movement() -> void:
 
 	# Ustal kierunek
 	if input_vector != Vector2.ZERO:
-		if abs(input_vector.x) > abs(input_vector.y):
+		# Jeśli idziemy w prawo lub lewo — nawet po skosie — ustaw animację "right"/"left"
+		if input_vector.x != 0:
 			current_direction = "right" if input_vector.x > 0 else "left"
 		else:
 			current_direction = "down" if input_vector.y > 0 else "up"

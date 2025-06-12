@@ -79,6 +79,7 @@ sprite_frames = SubResource("SpriteFrames_i3pyg")
 animation = &"activation1"
 
 [node name="pickable_area" type="Area2D" parent="."]
+visible = false
 position = Vector2(0, 6)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pickable_area"]
@@ -86,12 +87,14 @@ position = Vector2(0, 1)
 shape = SubResource("CircleShape2D_p3we2")
 
 [node name="activate2" type="Area2D" parent="."]
+visible = false
 position = Vector2(0, 6)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="activate2"]
 shape = SubResource("CircleShape2D_ud6fc")
 
 [node name="activate1" type="Area2D" parent="."]
+visible = false
 position = Vector2(0, 2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="activate1"]
