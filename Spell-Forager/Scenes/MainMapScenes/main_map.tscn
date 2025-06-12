@@ -5987,6 +5987,7 @@ position = Vector2(1251, 3345)
 y_sort_enabled = true
 
 [node name="statue_medium" parent="Interactive Objects" instance=ExtResource("12_u18oa")]
+z_index = 0
 position = Vector2(4168, 1965)
 
 [node name="statue_big" parent="Interactive Objects" instance=ExtResource("3_l2how")]
@@ -5998,6 +5999,7 @@ z_index = 0
 position = Vector2(4120, 1925)
 
 [node name="statue_small" parent="Interactive Objects" instance=ExtResource("14_3226i")]
+z_index = 0
 position = Vector2(4216, 1924)
 
 [node name="cart" parent="Interactive Objects" instance=ExtResource("8_xhka4")]
@@ -6013,4 +6015,4 @@ position = Vector2(4168, 1899)
 [node name="player" parent="." instance=ExtResource("2_pi1rq")]
 z_as_relative = false
 y_sort_enabled = true
-position = Vector2(4133, 1740)
+position = Vector2(4090, 1743)
