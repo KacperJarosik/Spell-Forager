@@ -343,7 +343,7 @@ script = ExtResource("1_kvnha")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 position = Vector2(0, -9)
 sprite_frames = SubResource("SpriteFrames_n3pd7")
-animation = &"walk_back"
+animation = &"idle_front"
 
 [node name="Camera2D" type="Camera2D" parent="."]
 position = Vector2(0, -9)
