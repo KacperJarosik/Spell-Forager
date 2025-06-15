@@ -1,0 +1,79 @@
+[gd_scene load_steps=5 format=3 uid="uid://bw6yph6bjvxtw"]
+
+[ext_resource type="Script" uid="uid://20vb1kl4o4om" path="res://Scenes/CombatMode/UI/bottom_bar_ui.gd" id="1_lc4wd"]
+[ext_resource type="Script" uid="uid://bwnwyg5mcdq4t" path="res://Scenes/CombatMode/UI/left_panel.gd" id="2_gxthh"]
+[ext_resource type="Script" uid="uid://2sbde83ekwl6" path="res://Scenes/CombatMode/UI/container.gd" id="3_rewfv"]
+[ext_resource type="Script" uid="uid://b54vethjjrpu4" path="res://Scenes/CombatMode/UI/right_panel.gd" id="4_rewfv"]
+
+[node name="BottomBarUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+script = ExtResource("1_lc4wd")
+
+[node name="LeftPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(310, 216)
+layout_mode = 0
+offset_left = -955.0
+offset_top = -108.0
+offset_right = -645.0
+offset_bottom = 108.0
+script = ExtResource("2_gxthh")
+
+[node name="Button" type="Button" parent="LeftPanel"]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 305.0
+offset_bottom = 36.0
+text = "Skip
+"
+
+[node name="Label" type="Label" parent="LeftPanel"]
+custom_minimum_size = Vector2(300, 170)
+layout_mode = 0
+offset_left = 5.0
+offset_top = 41.0
+offset_right = 305.0
+offset_bottom = 211.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CenterPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(1280, 216)
+layout_mode = 0
+offset_left = -640.0
+offset_top = -108.0
+offset_right = 640.0
+offset_bottom = 108.0
+
+[node name="Container" type="Container" parent="CenterPanel"]
+custom_minimum_size = Vector2(1270, 216)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -640.0
+offset_top = -108.0
+offset_right = 630.0
+offset_bottom = 108.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_rewfv")
+
+[node name="RightPanel" type="Panel" parent="."]
+custom_minimum_size = Vector2(310, 216)
+layout_mode = 0
+offset_left = 645.0
+offset_top = -108.0
+offset_right = 955.0
+offset_bottom = 108.0
+script = ExtResource("4_rewfv")
+
+[connection signal="pressed" from="LeftPanel/Button" to="LeftPanel" method="_on_button_pressed"]

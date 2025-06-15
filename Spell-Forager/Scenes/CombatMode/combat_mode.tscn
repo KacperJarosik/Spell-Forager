@@ -1,0 +1,157 @@
+[gd_scene load_steps=8 format=3 uid="uid://smvlyjyosdym"]
+
+[ext_resource type="Script" uid="uid://dfay1qsemutet" path="res://Scenes/CombatMode/combat_handler.gd" id="1_7mcnd"]
+[ext_resource type="Script" uid="uid://bxt0fm188akab" path="res://Scenes/CombatMode/flow_handler.gd" id="2_e3jqh"]
+[ext_resource type="Script" uid="uid://bf06mp7voa6ux" path="res://Scenes/CombatMode/entity_handler.gd" id="3_3jyp2"]
+[ext_resource type="Script" uid="uid://c7ani0f7n27rw" path="res://Scripts/BattleScripts/tile_handler.gd" id="4_fvc04"]
+[ext_resource type="PackedScene" uid="uid://bv4l0552nahg3" path="res://Scenes/CombatMode/tile.tscn" id="5_ldb8d"]
+[ext_resource type="PackedScene" uid="uid://bw6yph6bjvxtw" path="res://Scenes/CombatMode/UI/bottom_bar_ui.tscn" id="7_npuw1"]
+[ext_resource type="PackedScene" uid="uid://bw3bgwtwswsrr" path="res://Scenes/CombatMode/UI/top_bar_ui.tscn" id="8_ni3fi"]
+
+[node name="CombatMode" type="Node2D"]
+
+[node name="CombatHandler" type="Node2D" parent="."]
+script = ExtResource("1_7mcnd")
+
+[node name="FlowHandler" type="Node2D" parent="."]
+script = ExtResource("2_e3jqh")
+
+[node name="TileHandler" type="Node2D" parent="FlowHandler"]
+script = ExtResource("4_fvc04")
+
+[node name="p_x0_y0" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(710, 390)
+
+[node name="p_x1_y0" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(810, 390)
+
+[node name="p_x2_y0" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(910, 390)
+
+[node name="p_x0_y1" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(710, 490)
+
+[node name="p_x1_y1" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(810, 490)
+
+[node name="p_x2_y1" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(910, 490)
+
+[node name="p_x0_y2" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(710, 590)
+
+[node name="p_x1_y2" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(810, 590)
+
+[node name="p_x2_y2" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(910, 590)
+
+[node name="o_x0_y0" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(1010, 390)
+
+[node name="o_x1_y0" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(1110, 390)
+
+[node name="o_x2_y0" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(1210, 390)
+
+[node name="o_x0_y1" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(1010, 490)
+
+[node name="o_x1_y1" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(1110, 490)
+
+[node name="o_x2_y1" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(1210, 490)
+
+[node name="o_x0_y2" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(1010, 590)
+
+[node name="o_x1_y2" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(1110, 590)
+
+[node name="o_x2_y2" parent="FlowHandler/TileHandler" instance=ExtResource("5_ldb8d")]
+position = Vector2(1210, 590)
+
+[node name="EntityHandler" type="Node2D" parent="FlowHandler"]
+script = ExtResource("3_3jyp2")
+
+[node name="UI" type="CanvasLayer" parent="FlowHandler"]
+
+[node name="TopBarUI" parent="FlowHandler/UI" instance=ExtResource("8_ni3fi")]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.0
+offset_top = 29.0
+offset_bottom = 29.0
+grow_vertical = 1
+
+[node name="BottomBarUI" parent="FlowHandler/UI" instance=ExtResource("7_npuw1")]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+offset_top = -113.0
+offset_bottom = -113.0
+grow_vertical = 0
+
+[node name="ResetHandButton" type="Button" parent="FlowHandler/UI"]
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 57.0
+offset_bottom = 36.0
+text = "Reset"
+
+[node name="DrawCardButton" type="Button" parent="FlowHandler/UI"]
+offset_left = 62.0
+offset_top = 5.0
+offset_right = 131.0
+offset_bottom = 36.0
+text = "Draw"
+
+[node name="DiscardCardButton" type="Button" parent="FlowHandler/UI"]
+offset_left = 62.0
+offset_top = 40.0
+offset_right = 131.0
+offset_bottom = 71.0
+text = "Discard
+"
+
+[node name="LoadCardPileButton" type="Button" parent="FlowHandler/UI"]
+offset_left = 136.0
+offset_top = 5.0
+offset_right = 246.0
+offset_bottom = 36.0
+text = "LoadCardPile
+"
+
+[node name="LoadPlayerButton" type="Button" parent="FlowHandler/UI"]
+offset_left = 136.0
+offset_top = 40.0
+offset_right = 245.0
+offset_bottom = 71.0
+text = "LoadPlayer
+"
+
+[node name="LoadRoomButton" type="Button" parent="FlowHandler/UI"]
+offset_left = 136.0
+offset_top = 75.0
+offset_right = 245.0
+offset_bottom = 106.0
+text = "LoadRoom"
+
+[node name="StartBattleButton" type="Button" parent="FlowHandler/UI"]
+offset_left = 251.0
+offset_top = 5.0
+offset_right = 343.0
+offset_bottom = 36.0
+text = "StartBattle"
+
+[connection signal="pressed" from="FlowHandler/UI/ResetHandButton" to="CombatHandler" method="_on_reset_hand_button_pressed"]
+[connection signal="pressed" from="FlowHandler/UI/DrawCardButton" to="CombatHandler" method="_on_draw_card_button_pressed"]
+[connection signal="pressed" from="FlowHandler/UI/DiscardCardButton" to="CombatHandler" method="_on_discard_card_button_pressed"]
+[connection signal="pressed" from="FlowHandler/UI/LoadCardPileButton" to="CombatHandler" method="_on_load_card_pile_button_pressed"]
+[connection signal="pressed" from="FlowHandler/UI/LoadPlayerButton" to="CombatHandler" method="_on_load_player_button_pressed"]
+[connection signal="pressed" from="FlowHandler/UI/LoadRoomButton" to="CombatHandler" method="_on_load_room_button_pressed"]
+[connection signal="pressed" from="FlowHandler/UI/StartBattleButton" to="CombatHandler" method="_on_start_battle_button_pressed"]

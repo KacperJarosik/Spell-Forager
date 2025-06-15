@@ -1,7 +1,7 @@
 extends Node2D
 
 @onready var playerInstance = preload("res://Scenes/NightScenes/player_night.tscn").instantiate()
-@onready var combatInstance = preload("res://Scenes/CombatMode/combat_display.tscn").instantiate()
+@onready var combatInstance = preload("res://Scenes/CombatMode/combat_mode.tscn").instantiate()
 @onready var chestInstance = preload("res://Scenes/NightScenes/chest.tscn").instantiate()
 var enemyNode
 var foundEnemy = false
