@@ -1,4 +1,4 @@
-[gd_scene load_steps=61 format=3 uid="uid://cbusj37ubhiy1"]
+[gd_scene load_steps=67 format=3 uid="uid://cbusj37ubhiy1"]
 
 [ext_resource type="Script" uid="uid://5o1vxsx1oxln" path="res://Scripts/MainMap/player.gd" id="1_kvnha"]
 [ext_resource type="Texture2D" uid="uid://d1kmxjyxsb3xm" path="res://Assets/MainMapAssets/player_animation.png" id="2_kvnha"]
@@ -14,9 +14,14 @@
 [ext_resource type="AudioStream" uid="uid://bn8kmfsb0pnle" path="res://Assets/MainMapAssets/Steps/step_wood001.ogg" id="12_ioni4"]
 [ext_resource type="AudioStream" uid="uid://0fykhakaqbg0" path="res://Assets/MainMapAssets/Steps/step_wood002.ogg" id="13_wqgq5"]
 [ext_resource type="AudioStream" uid="uid://dn5nmb5xoj0ft" path="res://Assets/MainMapAssets/Steps/step_wood003.ogg" id="14_5esv0"]
-[ext_resource type="AudioStream" uid="uid://ldwafgkc5t63" path="res://Assets/MainMapAssets/Steps/step_sand001.ogg" id="15_b8geu"]
-[ext_resource type="AudioStream" uid="uid://dcl77bnua8a64" path="res://Assets/MainMapAssets/Steps/step_sand002.ogg" id="16_37tkl"]
-[ext_resource type="AudioStream" uid="uid://1dcwj1wilkii" path="res://Assets/MainMapAssets/Steps/step_sand003.ogg" id="17_oiaaa"]
+[ext_resource type="AudioStream" uid="uid://ldwafgkc5t63" path="res://Assets/MainMapAssets/Steps/step_sand001.ogg" id="15_8dkxj"]
+[ext_resource type="AudioStream" uid="uid://dd0251wht4rk" path="res://Assets/MainMapAssets/Steps/Water/water_walking001.ogg" id="15_i0jje"]
+[ext_resource type="AudioStream" uid="uid://co26pu301x8nu" path="res://Assets/MainMapAssets/Steps/Water/water_walking002.ogg" id="16_5khhm"]
+[ext_resource type="AudioStream" uid="uid://dcl77bnua8a64" path="res://Assets/MainMapAssets/Steps/step_sand002.ogg" id="16_xqy4k"]
+[ext_resource type="AudioStream" uid="uid://1dcwj1wilkii" path="res://Assets/MainMapAssets/Steps/step_sand003.ogg" id="17_5hh81"]
+[ext_resource type="AudioStream" uid="uid://dxtj4xju2pg58" path="res://Assets/MainMapAssets/Steps/Water/water_walking003.ogg" id="17_qu81c"]
+[ext_resource type="AudioStream" uid="uid://bkq8a2jaxn787" path="res://Assets/MainMapAssets/Steps/Water/water_walking004.ogg" id="18_8dkxj"]
+[ext_resource type="AudioStream" uid="uid://cptvfocqdtwjm" path="res://Assets/MainMapAssets/Steps/Water/water_walking005.ogg" id="19_xqy4k"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ub0ln"]
 atlas = ExtResource("2_kvnha")
@@ -331,11 +336,20 @@ stream_0/stream = ExtResource("12_ioni4")
 stream_1/stream = ExtResource("13_wqgq5")
 stream_2/stream = ExtResource("14_5esv0")
 
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_nn0q0"]
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_y6vg4"]
+random_volume_offset_db = 20.0
 streams_count = 3
-stream_0/stream = ExtResource("15_b8geu")
-stream_1/stream = ExtResource("16_37tkl")
-stream_2/stream = ExtResource("17_oiaaa")
+stream_0/stream = ExtResource("15_8dkxj")
+stream_1/stream = ExtResource("16_xqy4k")
+stream_2/stream = ExtResource("17_5hh81")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_nn0q0"]
+streams_count = 5
+stream_0/stream = ExtResource("15_i0jje")
+stream_1/stream = ExtResource("16_5khhm")
+stream_2/stream = ExtResource("17_qu81c")
+stream_3/stream = ExtResource("18_8dkxj")
+stream_4/stream = ExtResource("19_xqy4k")
 
 [node name="player" type="CharacterBody2D"]
 script = ExtResource("1_kvnha")
@@ -377,4 +391,7 @@ stream = SubResource("AudioStreamRandomizer_kfm0f")
 volume_db = 5.0
 
 [node name="sand_step" type="AudioStreamPlayer2D" parent="sounds"]
+stream = SubResource("AudioStreamRandomizer_y6vg4")
+
+[node name="water_step" type="AudioStreamPlayer2D" parent="sounds"]
 stream = SubResource("AudioStreamRandomizer_nn0q0")
