@@ -6,6 +6,7 @@ extends CharacterBody2D
 @onready var stone_step: AudioStreamPlayer2D = $sounds/stone_step
 @onready var wood_step: AudioStreamPlayer2D = $sounds/wood_step
 @onready var sand_step: AudioStreamPlayer2D = $sounds/sand_step
+@onready var water_step: AudioStreamPlayer2D = $sounds/water_step
 
 # === TileMap warstwy ===
 @onready var tilemaps := [
@@ -90,6 +91,7 @@ func play_step_sound() -> void:
 		"stone": stone_step.play()
 		"sand": sand_step.play()
 		"grass": grass_step.play()
+		"water": water_step.play()
 		_: dirt_step.play()  # default
 
 func get_surface_type() -> String:
@@ -104,6 +106,7 @@ func get_surface_type() -> String:
 			elif tile_data.get_custom_data("dirt"): return "dirt"
 			elif tile_data.get_custom_data("sand"): return "sand"
 			elif tile_data.get_custom_data("grass"): return "grass"
+			elif tile_data.get_custom_data("water"): return "water"
 
 	return "dirt"  # fallback
 
