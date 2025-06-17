@@ -96,6 +96,7 @@ void fragment() {
 }
 ```
 </details>
+
 ## Wykorzystane assety:
 
 - [Tileset Topdown Demo – narehop](https://narehop.itch.io/tileset-topdown-demo)
