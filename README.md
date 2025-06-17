@@ -94,4 +94,18 @@ void fragment() {
         COLOR = texture(TEXTURE, UV);
     }
 }
-TEST
+```
+## Wykorzystane assety:
+
+- [Tileset Topdown Demo – narehop](https://narehop.itch.io/tileset-topdown-demo)
+- [16x16 Puny World – merchant-shade](https://merchant-shade.itch.io/16x16-puny-world)
+- [Hana Caraka: Farming & Foraging – otterisk](https://otterisk.itch.io/hana-caraka-farming-foraging)
+- [Hana Caraka: Topdown Tileset – otterisk](https://otterisk.itch.io/hana-caraka-topdown-tileset)
+- [Hana Caraka: Livestock & Fish – otterisk](https://otterisk.itch.io/hana-caraka-livestock-fish)
+- [Pixel Art Top Down Basic – cainos](https://cainos.itch.io/pixel-art-top-down-basic)
+
+---
+
+## Badges
+
+[![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
