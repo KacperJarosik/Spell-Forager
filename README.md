@@ -1,5 +1,5 @@
 # PG2D_lato_2025_stacjonarne_Midnight_Pixels
-## **Kacper**
+## **Kacper Jarosik**
 Role:
 1) Game Developer/Programmer
 2) Level Designer
