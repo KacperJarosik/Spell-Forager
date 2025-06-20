@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://b57ndtlfc3dxw"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_vgl6o"]
+particle_flag_disable_z = true
+inherit_velocity_ratio = 70.0
+initial_velocity_min = 69.0
+initial_velocity_max = 71.0
+gravity = Vector3(0, 98, 0)
+color = Color(0.832723, 0.730943, 0.624234, 1)
+
+[node name="DustEffects" type="GPUParticles2D"]
+emitting = false
+amount = 15
+lifetime = 0.25
+one_shot = true
+process_material = SubResource("ParticleProcessMaterial_vgl6o")

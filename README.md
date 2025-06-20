@@ -20,7 +20,7 @@ W grze użyte zostały assety w 4 zupełnie różnych stylach i zostały ręczni
 - postać w widoku mapy głównej wraz z 6 animacjami po 6 klatek
 ### 4) Stworzenie scen wraz ze skryptami
 #### 4.1 MainMap
-Łączy wszystkie sceny: muzykę w tle, tilemapę, obiekty do zbierania, interaktywne obiekty oraz gracza
+Łączy wszystkie sceny: muzykę w tle (intro + loop), tilemapę, obiekty do zbierania, interaktywne obiekty oraz gracza
 #### 4.2 Collectable Objects
 Umożliwiają pozyskanie jakiegoś przedmiotu przy interakcji gracza pod warunkiem, że przedmiot jest dostępny np. jagody wyrosły na krzaku. Mają ustawioną kolizję zgraczem, animacje stanow, obszar interakcji, ysort i zaprogramowaną zmianę stanów wzrostu. Wykorzystują shader z obramowaniem. obiekty posiadają 2 rózne dźwięki interakcji w zależności o obiektu o zmiennym pitchu.
 - glony 3 rodzaje
@@ -51,9 +51,15 @@ Posiada 3 obszary aktywacji animacji i przekierowuje do ekranu walki. Ma ustawio
 #### 4.6 statues big / medium / small
 Posiada 3 obszary aktywacji animacji i przekierowuje do ekranu walki. Ma ustawioną kolizję i ysort. 
 #### 4.7 player
-Umożliwia poruszanie się gracza wraz z kamerą i interakcję z obiektami. Potrafi chodzić w 8 kierunkach. Ma animacje przód, tył, bok zarówno dla stania w miejscu jak i chodzenia. W raz z chodzeniem zmienia się dźwięk kroków w zależności od powierzchni na jakiej się znajduje. Posiada kolizję oraz ysort.
+Umożliwia poruszanie się gracza wraz z kamerą i interakcję z obiektami. Potrafi chodzić w 8 kierunkach. Ma animacje przód, tył, bok zarówno dla stania w miejscu jak i chodzenia. W raz z chodzeniem zmienia się dźwięk kroków i efekt cząsteczek w zależności od powierzchni na jakiej się znajduje. Posiada kolizję oraz ysort.
+#### 4.8 splash_effect
+Cząsteczki imitujące kurz podczas chodzenia
+#### 4.8 dust_effects
+Cząsteczki imitujące pluskanie podczas chodzenia
 ### 5) Rozmieszczenie obiektów na mapie
-### 6) Stworzenie poniższego shadera
+### 6) Stworzenie własnych zdarzeń w Input map
+WASD + E robi to samo co strzałki + SPACE. Posiadają wspólne zdarzenia: interaction, go_up, go_down, go_left, go_right
+### 7) Stworzenie poniższego shadera
 Własny Shader:
 Shader służy do tworzenia białego obramowania obiektów, z którymi można wejść w interakcję. Dodatkowo ignoruje pixele częściowo przezroczyuste dzięki czemu cień obiektów jest pomijany przy obramowaniu. Dźwięki kroków są losowane z różnych kanałów o róznym pitchu.
 <details>
