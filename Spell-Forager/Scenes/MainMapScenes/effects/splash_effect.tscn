@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://povsqgyssy8r"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_4sme4"]
+particle_flag_disable_z = true
+inherit_velocity_ratio = 40.0
+direction = Vector3(0, 0, 0)
+spread = 120.0
+initial_velocity_min = 40.0
+initial_velocity_max = 60.0
+gravity = Vector3(0, 98, 0)
+color = Color(1.07813e-05, 0.649367, 0.878068, 1)
+
+[node name="SplashEffect" type="GPUParticles2D"]
+emitting = false
+amount = 20
+lifetime = 0.2
+one_shot = true
+process_material = SubResource("ParticleProcessMaterial_4sme4")

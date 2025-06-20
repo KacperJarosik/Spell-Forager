@@ -1,9 +1,11 @@
-[gd_scene load_steps=31 format=4 uid="uid://comn52ceek8r0"]
+[gd_scene load_steps=33 format=4 uid="uid://comn52ceek8r0"]
 
-[ext_resource type="PackedScene" uid="uid://i1nlcqe8t43h" path="res://Scenes/MainMapScenes/music.tscn" id="1_4clvq"]
 [ext_resource type="TileSet" uid="uid://b30lqx1evai1j" path="res://Assets/MainMapAssets/MainMapTileSet.tres" id="1_bcsqp"]
+[ext_resource type="Script" uid="uid://mnae5325evt7" path="res://Scripts/MainMap/main_map.gd" id="1_oeor3"]
+[ext_resource type="AudioStream" uid="uid://cisoe6wqgimo5" path="res://Assets/MainMapAssets/Intro.ogg" id="2_ilhgh"]
 [ext_resource type="PackedScene" uid="uid://cbusj37ubhiy1" path="res://Scenes/MainMapScenes/player.tscn" id="2_pi1rq"]
 [ext_resource type="Texture2D" uid="uid://j024ipkay5q6" path="res://Assets/MainMapAssets/punyworld-overworld-tileset5.png" id="2_qogd2"]
+[ext_resource type="AudioStream" uid="uid://di8d1wdxwhvng" path="res://Assets/MainMapAssets/Loop.ogg" id="3_1ihxv"]
 [ext_resource type="PackedScene" uid="uid://bgfyk44hkl7sp" path="res://Scenes/MainMapScenes/Collectable Objects/carrot/carrot.tscn" id="3_5jsu2"]
 [ext_resource type="PackedScene" uid="uid://benfyheihsts6" path="res://Scenes/MainMapScenes/statue_big.tscn" id="3_l2how"]
 [ext_resource type="PackedScene" uid="uid://c047exmjyyney" path="res://Scenes/MainMapScenes/portal.tscn" id="3_u5b6h"]
@@ -80,10 +82,15 @@ sources/0 = SubResource("TileSetAtlasSource_lmrgc")
 [node name="MainMap" type="Node2D"]
 z_as_relative = false
 y_sort_enabled = true
+script = ExtResource("1_oeor3")
 
-[node name="Music" parent="." instance=ExtResource("1_4clvq")]
-volume_db = -3.0
-bus = &"Music"
+[node name="Intro" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_ilhgh")
+volume_db = -20.0
+
+[node name="Loop" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_1ihxv")
+volume_db = -20.0
 parameters/looping = true
 
 [node name="Tile Layers" type="Node2D" parent="."]
