@@ -51,7 +51,7 @@ Posiada 3 obszary aktywacji animacji i przekierowuje do ekranu walki. Ma ustawio
 #### 4.6 statues big / medium / small
 Posiada 3 obszary aktywacji animacji i przekierowuje do ekranu walki. Ma ustawioną kolizję i ysort. 
 #### 4.7 player
-Umożliwia poruszanie się gracza wraz z kamerą i interakcję z obiektami. Potrafi chodzić w 8 kierunkach. Ma animacje przód, tył, bok zarówno dla stania w miejscu jak i chodzenia. W raz z chodzeniem zmienia się dźwięk kroków i efekt cząsteczek w zależności od powierzchni na jakiej się znajduje. Posiada kolizję oraz ysort.
+Umożliwia poruszanie się gracza wraz z kamerą i interakcję z obiektami. Potrafi chodzić w 8 kierunkach. Ma animacje przód, tył, bok zarówno dla stania w miejscu jak i chodzenia. W raz z chodzeniem zmienia się dźwięk kroków i efekt cząsteczek w zależności od powierzchni na jakiej się znajduje. Posiada kolizję oraz ysort. Dźwięki kroków są losowane z różnych kanałów o róznym pitchu.
 #### 4.8 splash_effect
 Cząsteczki imitujące kurz podczas chodzenia
 #### 4.8 dust_effects
@@ -61,7 +61,8 @@ Cząsteczki imitujące pluskanie podczas chodzenia
 WASD + E robi to samo co strzałki + SPACE. Posiadają wspólne zdarzenia: interaction, go_up, go_down, go_left, go_right
 ### 7) Stworzenie poniższego shadera
 Własny Shader:
-Shader służy do tworzenia białego obramowania obiektów, z którymi można wejść w interakcję. Dodatkowo ignoruje pixele częściowo przezroczyuste dzięki czemu cień obiektów jest pomijany przy obramowaniu. Dźwięki kroków są losowane z różnych kanałów o róznym pitchu.
+
+Shader służy do tworzenia białego obramowania obiektów, z którymi można wejść w interakcję. Dodatkowo ignoruje pixele częściowo przezroczyuste dzięki czemu cień obiektów jest pomijany przy obramowaniu.
 <details>
 <summary>Shader Code</summary>
 
