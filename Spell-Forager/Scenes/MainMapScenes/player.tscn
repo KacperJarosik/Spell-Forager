@@ -392,6 +392,8 @@ volume_db = 5.0
 
 [node name="sand_step" type="AudioStreamPlayer2D" parent="sounds"]
 stream = SubResource("AudioStreamRandomizer_y6vg4")
+volume_db = 5.0
 
 [node name="water_step" type="AudioStreamPlayer2D" parent="sounds"]
 stream = SubResource("AudioStreamRandomizer_nn0q0")
+volume_db = 10.0

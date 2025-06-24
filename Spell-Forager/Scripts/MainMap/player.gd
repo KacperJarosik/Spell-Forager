@@ -1,5 +1,8 @@
 extends CharacterBody2D
 
+@onready var dust_effect_scene: PackedScene = preload("res://Scenes/MainMapScenes/effects/dust_effects.tscn")
+@onready var splash_effect_scene: PackedScene = preload("res://Scenes/MainMapScenes/effects/splash_effect.tscn")
+
 # === Audio refs ===
 @onready var dirt_step: AudioStreamPlayer2D = $sounds/dirt_step
 @onready var grass_step: AudioStreamPlayer2D = $sounds/grass_step
@@ -21,7 +24,7 @@ extends CharacterBody2D
 ]
 
 # === Ruch ===
-const SPEED = 120
+const SPEED = 80
 var current_direction: String = "none"
 var step_timer := 0.0
 const STEP_INTERVAL := 0.3
@@ -87,12 +90,24 @@ func handle_step_sounds(delta: float) -> void:
 
 func play_step_sound() -> void:
 	match get_surface_type():
-		"wood": wood_step.play()
-		"stone": stone_step.play()
-		"sand": sand_step.play()
-		"grass": grass_step.play()
-		"water": water_step.play()
-		_: dirt_step.play()  # default
+		"wood": 
+			wood_step.play()
+			spawn_dust()
+		"stone": 
+			stone_step.play()
+			spawn_dust()
+		"sand": 
+			sand_step.play()
+			spawn_dust()
+		"grass": 
+			grass_step.play()
+			spawn_dust()
+		"water": 
+			water_step.play()
+			spawn_splash()
+		_: # default
+			dirt_step.play()  
+			spawn_dust()
 
 func get_surface_type() -> String:
 	var world_pos = global_position
@@ -109,6 +124,19 @@ func get_surface_type() -> String:
 			elif tile_data.get_custom_data("water"): return "water"
 
 	return "dirt"  # fallback
+
+
+func spawn_dust():
+	var dust = dust_effect_scene.instantiate()
+	get_parent().add_child(dust)
+	dust.global_position = global_position
+	dust.emitting = true
+
+func spawn_splash():
+	var splash = splash_effect_scene.instantiate()
+	get_parent().add_child(splash)
+	splash.global_position = global_position
+	splash.emitting = true
 
 
 func player():
