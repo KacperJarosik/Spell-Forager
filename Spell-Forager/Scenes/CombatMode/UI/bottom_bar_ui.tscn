@@ -1,9 +1,9 @@
 [gd_scene load_steps=5 format=3 uid="uid://bw6yph6bjvxtw"]
 
-[ext_resource type="Script" uid="uid://20vb1kl4o4om" path="res://Scenes/CombatMode/UI/bottom_bar_ui.gd" id="1_lc4wd"]
-[ext_resource type="Script" uid="uid://bwnwyg5mcdq4t" path="res://Scenes/CombatMode/UI/left_panel.gd" id="2_gxthh"]
-[ext_resource type="Script" uid="uid://2sbde83ekwl6" path="res://Scenes/CombatMode/UI/container.gd" id="3_rewfv"]
-[ext_resource type="Script" uid="uid://b54vethjjrpu4" path="res://Scenes/CombatMode/UI/right_panel.gd" id="4_rewfv"]
+[ext_resource type="Script" uid="uid://20vb1kl4o4om" path="res://Scripts/CombatMode/UI/bottom_bar_ui.gd" id="1_lc4wd"]
+[ext_resource type="Script" uid="uid://bwnwyg5mcdq4t" path="res://Scripts/CombatMode/UI/left_panel.gd" id="2_gxthh"]
+[ext_resource type="Script" uid="uid://2sbde83ekwl6" path="res://Scripts/CombatMode/UI/container.gd" id="3_rewfv"]
+[ext_resource type="Script" uid="uid://b54vethjjrpu4" path="res://Scripts/CombatMode/UI/right_panel.gd" id="4_rewfv"]
 
 [node name="BottomBarUI" type="Control"]
 layout_mode = 3

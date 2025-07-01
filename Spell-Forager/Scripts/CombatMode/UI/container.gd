@@ -3,7 +3,8 @@ class_name CardContainer
 
 signal card_play_request(card_ui: CardUI)
 
-@onready var entity_handler : EntityHandler = get_node("../../EntityHandler")
+@onready var flow_handler : FlowHandler = get_node("../../../../")
+@onready var entity_handler : EntityHandler = get_node("../../../../EntityHandler")
 
 func add_card(card_data: CardData) -> void:
 	if card_data == null:

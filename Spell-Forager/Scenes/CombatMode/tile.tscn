@@ -1,6 +1,6 @@
 [gd_scene load_steps=8 format=3 uid="uid://bv4l0552nahg3"]
 
-[ext_resource type="Script" uid="uid://cj4ph4jmplho8" path="res://Scripts/BattleScripts/tile.gd" id="1_xt8tt"]
+[ext_resource type="Script" uid="uid://cj4ph4jmplho8" path="res://Scripts/CombatMode/tile.gd" id="1_xt8tt"]
 [ext_resource type="Texture2D" uid="uid://bt2v1dgt2o0kh" path="res://Sprites/BattleSprites/TileSprites/CollisionTile.png" id="2_jpxvv"]
 [ext_resource type="Texture2D" uid="uid://bca3eut88l6qb" path="res://Sprites/BattleSprites/TileSprites/ProjectileTile.png" id="2_yno1x"]
 [ext_resource type="Texture2D" uid="uid://cr0oew3mf5myj" path="res://Sprites/BattleSprites/TileSprites/AreaTile.png" id="3_jpxvv"]
