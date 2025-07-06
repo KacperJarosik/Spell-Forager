@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bigvdfpf52xsr"
-path="res://.godot/imported/TurnDisplaySprite.png-f7d88c545629416b41e720c075925d3a.ctex"
+uid="uid://pimaobilj2ts"
+path="res://.godot/imported/poison.png-5abac33915b42076b64aade5a89512fb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/BattleSprites/BattleUiSprites/TurnDisplaySprite.png"
-dest_files=["res://.godot/imported/TurnDisplaySprite.png-f7d88c545629416b41e720c075925d3a.ctex"]
+source_file="res://Sprites/Combat/Efects/poison.png"
+dest_files=["res://.godot/imported/poison.png-5abac33915b42076b64aade5a89512fb.ctex"]
 
 [params]
 

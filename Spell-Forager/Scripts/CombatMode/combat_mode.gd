@@ -1,7 +1,7 @@
 extends Node2D
 
-@onready var intro = $"CombatBackground(1)"
-@onready var loop  = $"CombatBackground(2)"
+@onready var intro = $Intro
+@onready var loop  = $Loop
 
 func _ready() -> void:
 	# Upewnij się, że loop nie gra na starcie

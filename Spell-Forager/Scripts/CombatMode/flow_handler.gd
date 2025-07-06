@@ -12,7 +12,7 @@ signal battle_success(entities : Array[Entity])
 @onready var    top_bar_ui : Control = get_node("UI/TopBarUI")
 @onready var bottom_bar_ui : Control = get_node("UI/BottomBarUI")
 
-@onready var container : Container = get_node("UI/BottomBarUI/CenterPanel/Container")
+@onready var container : Container = get_node("UI/BottomBarUI/HBoxContainer/CenterPanel/Container")
 
 #@onready var  combat_info_ui : Control = get_node("UI/CombatInfoUI")
 #@onready var default_info_ui : Control = get_node("UI/DefaultInfoUI")

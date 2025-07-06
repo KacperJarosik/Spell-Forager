@@ -1,9 +1,25 @@
-[gd_scene load_steps=5 format=3 uid="uid://bw6yph6bjvxtw"]
+[gd_scene load_steps=9 format=3 uid="uid://bw6yph6bjvxtw"]
 
 [ext_resource type="Script" uid="uid://20vb1kl4o4om" path="res://Scripts/CombatMode/UI/bottom_bar_ui.gd" id="1_lc4wd"]
 [ext_resource type="Script" uid="uid://bwnwyg5mcdq4t" path="res://Scripts/CombatMode/UI/left_panel.gd" id="2_gxthh"]
+[ext_resource type="Texture2D" uid="uid://b0m5hvuhcfh7l" path="res://Sprites/Combat/UI/left_panel.png" id="2_kcfqn"]
 [ext_resource type="Script" uid="uid://2sbde83ekwl6" path="res://Scripts/CombatMode/UI/container.gd" id="3_rewfv"]
 [ext_resource type="Script" uid="uid://b54vethjjrpu4" path="res://Scripts/CombatMode/UI/right_panel.gd" id="4_rewfv"]
+[ext_resource type="Texture2D" uid="uid://b7g7alrs4osli" path="res://Sprites/Combat/UI/right_panel.png" id="5_vhnlu"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pwayh"]
+texture = ExtResource("2_kcfqn")
+expand_margin_left = 30.0
+expand_margin_top = 60.0
+expand_margin_right = 30.0
+expand_margin_bottom = 60.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rewfv"]
+texture = ExtResource("5_vhnlu")
+expand_margin_left = 30.0
+expand_margin_top = 60.0
+expand_margin_right = 30.0
+expand_margin_bottom = 60.0
 
 [node name="BottomBarUI" type="Control"]
 layout_mode = 3
@@ -15,65 +31,58 @@ grow_vertical = 2
 size_flags_horizontal = 4
 script = ExtResource("1_lc4wd")
 
-[node name="LeftPanel" type="Panel" parent="."]
-custom_minimum_size = Vector2(310, 216)
-layout_mode = 0
-offset_left = -955.0
-offset_top = -108.0
-offset_right = -645.0
-offset_bottom = 108.0
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="LeftPanel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_pwayh")
 script = ExtResource("2_gxthh")
 
-[node name="Button" type="Button" parent="LeftPanel"]
+[node name="Button" type="Button" parent="HBoxContainer/LeftPanel"]
 layout_mode = 0
-offset_left = 5.0
-offset_top = 5.0
-offset_right = 305.0
-offset_bottom = 36.0
+offset_left = 82.0
+offset_top = 55.0
+offset_right = 382.0
+offset_bottom = 86.0
 text = "Skip
 "
 
-[node name="Label" type="Label" parent="LeftPanel"]
-custom_minimum_size = Vector2(300, 170)
+[node name="Label" type="Label" parent="HBoxContainer/LeftPanel"]
 layout_mode = 0
-offset_left = 5.0
-offset_top = 41.0
-offset_right = 305.0
-offset_bottom = 211.0
+offset_left = 84.0
+offset_top = 86.0
+offset_right = 384.0
+offset_bottom = 148.0
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="CenterPanel" type="Panel" parent="."]
-custom_minimum_size = Vector2(1280, 216)
-layout_mode = 0
-offset_left = -640.0
-offset_top = -108.0
-offset_right = 640.0
-offset_bottom = 108.0
+[node name="CenterPanel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
 
-[node name="Container" type="Container" parent="CenterPanel"]
-custom_minimum_size = Vector2(1270, 216)
+[node name="Container" type="Container" parent="HBoxContainer/CenterPanel"]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -640.0
-offset_top = -108.0
-offset_right = 630.0
-offset_bottom = 108.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("3_rewfv")
 
-[node name="RightPanel" type="Panel" parent="."]
-custom_minimum_size = Vector2(310, 216)
-layout_mode = 0
-offset_left = 645.0
-offset_top = -108.0
-offset_right = 955.0
-offset_bottom = 108.0
+[node name="RightPanel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_rewfv")
 script = ExtResource("4_rewfv")
 
-[connection signal="pressed" from="LeftPanel/Button" to="LeftPanel" method="_on_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/LeftPanel/Button" to="HBoxContainer/LeftPanel" method="_on_button_pressed"]

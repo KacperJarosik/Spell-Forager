@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://1jvljw71ey2w"]
+[gd_scene load_steps=13 format=3 uid="uid://1jvljw71ey2w"]
 
 [ext_resource type="Script" uid="uid://d17x4e51jyb7y" path="res://Scenes/CardUI/card_ui.gd" id="1_vxiou"]
 [ext_resource type="Script" uid="uid://hnqojbwh2yq1" path="res://Scenes/CardUI/CardState/card_state_machine.gd" id="2_ba8y5"]
@@ -6,6 +6,10 @@
 [ext_resource type="Script" uid="uid://bpxeodcn2plo3" path="res://Scenes/CardUI/CardState/card_clicked_state.gd" id="4_hx05n"]
 [ext_resource type="Script" uid="uid://bxlqgee0vtn6q" path="res://Scenes/CardUI/CardState/card_dragging_state.gd" id="5_ebngb"]
 [ext_resource type="Script" uid="uid://b3u5a2am25grc" path="res://Scenes/CardUI/CardState/card_realised_state.gd" id="6_fdp7n"]
+[ext_resource type="Texture2D" uid="uid://i8g58e26ya1w" path="res://Sprites/Combat/Cards/base_frame.png" id="7_rog3d"]
+[ext_resource type="Texture2D" uid="uid://depocmarffc5t" path="res://Sprites/Combat/Cards/cost_frame.png" id="8_3oatg"]
+[ext_resource type="Texture2D" uid="uid://c2og2b3rv3b1r" path="res://Sprites/Combat/Cards/image/01.png" id="9_2frll"]
+[ext_resource type="FontFile" uid="uid://b8mqexisw5f7r" path="res://Sprites/Fonts/monogram-extended.ttf" id="10_3oatg"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_6u4wf"]
 font_color = Color(0.219608, 0.219608, 0.219608, 1)
@@ -19,6 +23,7 @@ anchors_preset = 0
 script = ExtResource("1_vxiou")
 
 [node name="CardBody" type="ColorRect" parent="."]
+visible = false
 custom_minimum_size = Vector2(125, 200)
 layout_mode = 0
 offset_right = 74.0
@@ -26,43 +31,14 @@ offset_bottom = 120.0
 mouse_filter = 2
 color = Color(0.821789, 0.821789, 0.821789, 1)
 
-[node name="CardCost" type="Label" parent="."]
-layout_mode = 0
-offset_right = 125.0
-offset_bottom = 23.0
-theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
-text = "card cost"
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="CardState" type="Label" parent="."]
+visible = false
 custom_minimum_size = Vector2(125, 200)
 layout_mode = 0
 offset_right = 125.0
 offset_bottom = 200.0
 text = "state"
 label_settings = SubResource("LabelSettings_6u4wf")
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="CardName" type="Label" parent="."]
-layout_mode = 0
-offset_top = 24.0
-offset_right = 125.0
-offset_bottom = 89.0
-theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
-text = "card name"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="CardDescription" type="Label" parent="."]
-layout_mode = 0
-offset_top = 110.0
-offset_right = 126.0
-offset_bottom = 200.0
-theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
-text = "card
-description"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -89,6 +65,60 @@ script = ExtResource("5_ebngb")
 
 [node name="CardRealisedState" type="Node" parent="CardStateMachine"]
 script = ExtResource("6_fdp7n")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+position = Vector2(68, 67)
+scale = Vector2(2, 2)
+texture = ExtResource("9_2frll")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(66, 94)
+scale = Vector2(2, 2)
+texture = ExtResource("7_rog3d")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(24, 15)
+scale = Vector2(2, 2)
+texture = ExtResource("8_3oatg")
+
+[node name="CardCost" type="Label" parent="."]
+layout_mode = 0
+offset_left = 19.0
+offset_right = 30.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
+theme_override_fonts/font = ExtResource("10_3oatg")
+theme_override_font_sizes/font_size = 30
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardName" type="Label" parent="."]
+layout_mode = 0
+offset_left = 13.0
+offset_top = -15.0
+offset_right = 138.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
+theme_override_fonts/font = ExtResource("10_3oatg")
+theme_override_font_sizes/font_size = 20
+text = "name"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardDescription" type="Label" parent="."]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 89.0
+offset_right = 131.0
+offset_bottom = 179.0
+theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
+theme_override_fonts/font = ExtResource("10_3oatg")
+theme_override_font_sizes/font_size = 20
+text = "card
+description"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="gui_input" from="." to="." method="_on_gui_input"]
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]

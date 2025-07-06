@@ -13,11 +13,14 @@ script = ExtResource("1_8iosf")
 
 [node name="Panel" type="Panel" parent="."]
 custom_minimum_size = Vector2(360, 48)
-layout_mode = 0
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
 offset_left = -180.0
-offset_top = -24.0
 offset_right = 180.0
-offset_bottom = 24.0
+offset_bottom = 48.0
+grow_horizontal = 2
 
 [node name="Label" type="Label" parent="."]
 custom_minimum_size = Vector2(360, 48)
