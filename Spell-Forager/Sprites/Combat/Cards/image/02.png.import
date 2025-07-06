@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7u8ytpfo8wv2"
-path="res://.godot/imported/download_7.jpg-18a68a8eea32c727bb8f9084b67a4953.ctex"
+uid="uid://343vt86co0om"
+path="res://.godot/imported/02.png-5e907b68df9d3395be6f642d86e50a26.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/Combat/Cards/image/download_7.jpg"
-dest_files=["res://.godot/imported/download_7.jpg-18a68a8eea32c727bb8f9084b67a4953.ctex"]
+source_file="res://Sprites/Combat/Cards/image/02.png"
+dest_files=["res://.godot/imported/02.png-5e907b68df9d3395be6f642d86e50a26.ctex"]
 
 [params]
 

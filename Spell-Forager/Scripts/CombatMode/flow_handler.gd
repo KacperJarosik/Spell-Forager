@@ -1,7 +1,6 @@
 class_name FlowHandler
 extends Node
 
-signal card_play_success
 signal skip_turn_success
 
 signal battle_success(entities : Array[Entity])
@@ -14,14 +13,12 @@ signal battle_success(entities : Array[Entity])
 
 @onready var container : Container = get_node("UI/BottomBarUI/HBoxContainer/CenterPanel/Container")
 
-#@onready var  combat_info_ui : Control = get_node("UI/CombatInfoUI")
-#@onready var default_info_ui : Control = get_node("UI/DefaultInfoUI")
-#@onready var  custom_info_ui : Control = get_node("UI/CustomInfoUI")
-
 @onready var card_pile_data : CardPileData  = CardPileData.new()
 @onready var card_hand_data : CardHandData  = CardHandData.new()
 
 var battle_status : bool = false
+
+var player_turn_status : bool = false
 
 func _ready() -> void:
 	if bottom_bar_ui.left_panel:
@@ -34,15 +31,18 @@ func _on_skip_turn_request() -> void:
 	skip_turn_success.emit()
 
 func _on_card_play_request(card_ui: CardUI) -> void:
+	if not player_turn_status:
+		container._on_reparent_request(card_ui)
+		return
+
 	var player = entity_handler.get_player()
 	if player.current_energy < card_ui.card_data.cost:
+		container._on_reparent_request(card_ui)
 		return
 
 	card_ui.card_data.play(card_ui.target)
 	container.remove_card(card_ui)
-	
-	card_play_success.emit(card_ui)
-	
+		
 	player.current_energy = player.current_energy - card_ui.card_data.cost
 	
 	if player.current_energy <= 0:
@@ -137,6 +137,8 @@ func load_card_pile(card_pile : Array) -> void:
 	for card in card_pile:
 		var card_data = CardData.new()
 		
+		card_data.image = card['image']
+	
 		card_data.cost = card['cost']
 		card_data.name = card['name']
 		card_data.description = card['description']
@@ -168,7 +170,9 @@ func start_battle() -> void:
 		await show_opponent_turn()
 
 		top_bar_ui.set_label_text("execute_player_turn")
+		player_turn_status = true
 		await execute_player_turn()
+		player_turn_status = false
 
 		await check_battle_end()
 		if not battle_status:

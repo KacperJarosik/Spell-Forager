@@ -1,10 +1,13 @@
-[gd_scene load_steps=9 format=3 uid="uid://bw6yph6bjvxtw"]
+[gd_scene load_steps=18 format=3 uid="uid://bw6yph6bjvxtw"]
 
 [ext_resource type="Script" uid="uid://20vb1kl4o4om" path="res://Scripts/CombatMode/UI/bottom_bar_ui.gd" id="1_lc4wd"]
 [ext_resource type="Script" uid="uid://bwnwyg5mcdq4t" path="res://Scripts/CombatMode/UI/left_panel.gd" id="2_gxthh"]
 [ext_resource type="Texture2D" uid="uid://b0m5hvuhcfh7l" path="res://Sprites/Combat/UI/left_panel.png" id="2_kcfqn"]
 [ext_resource type="Script" uid="uid://2sbde83ekwl6" path="res://Scripts/CombatMode/UI/container.gd" id="3_rewfv"]
+[ext_resource type="Texture2D" uid="uid://c56dy4l2aev4y" path="res://Sprites/Combat/UI/skip_button_highlight.png" id="4_pwayh"]
 [ext_resource type="Script" uid="uid://b54vethjjrpu4" path="res://Scripts/CombatMode/UI/right_panel.gd" id="4_rewfv"]
+[ext_resource type="Texture2D" uid="uid://dbeabdgybw1si" path="res://Sprites/Combat/UI/skip_button_pressed.png" id="5_1u2gm"]
+[ext_resource type="Texture2D" uid="uid://bto8qygwlbqd2" path="res://Sprites/Combat/UI/skip_button.png" id="5_taie0"]
 [ext_resource type="Texture2D" uid="uid://b7g7alrs4osli" path="res://Sprites/Combat/UI/right_panel.png" id="5_vhnlu"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pwayh"]
@@ -13,6 +16,24 @@ expand_margin_left = 30.0
 expand_margin_top = 60.0
 expand_margin_right = 30.0
 expand_margin_bottom = 60.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_taie0"]
+texture = ExtResource("4_pwayh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8tk7f"]
+texture = ExtResource("4_pwayh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rh8yp"]
+texture = ExtResource("4_pwayh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r0je0"]
+texture = ExtResource("4_pwayh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1u2gm"]
+texture = ExtResource("5_1u2gm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tm2ql"]
+texture = ExtResource("5_taie0")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rewfv"]
 texture = ExtResource("5_vhnlu")
@@ -49,14 +70,22 @@ script = ExtResource("2_gxthh")
 
 [node name="Button" type="Button" parent="HBoxContainer/LeftPanel"]
 layout_mode = 0
-offset_left = 82.0
-offset_top = 55.0
-offset_right = 382.0
-offset_bottom = 86.0
+offset_left = 88.0
+offset_top = 83.0
+offset_right = 388.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_taie0")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_8tk7f")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxTexture_rh8yp")
+theme_override_styles/hover = SubResource("StyleBoxTexture_r0je0")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_1u2gm")
+theme_override_styles/normal = SubResource("StyleBoxTexture_tm2ql")
 text = "Skip
 "
 
 [node name="Label" type="Label" parent="HBoxContainer/LeftPanel"]
+visible = false
 layout_mode = 0
 offset_left = 84.0
 offset_top = 86.0

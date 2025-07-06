@@ -1,7 +1,8 @@
-[gd_scene load_steps=11 format=3 uid="uid://smvlyjyosdym"]
+[gd_scene load_steps=12 format=3 uid="uid://smvlyjyosdym"]
 
 [ext_resource type="Script" uid="uid://dfay1qsemutet" path="res://Scripts/CombatMode/combat_handler.gd" id="1_7mcnd"]
 [ext_resource type="Script" uid="uid://bci82myc13bhf" path="res://Scripts/CombatMode/combat_mode.gd" id="1_e3jqh"]
+[ext_resource type="Texture2D" uid="uid://4uxg300pbpfl" path="res://Sprites/CombatBackground (1).png" id="2_3jyp2"]
 [ext_resource type="Script" uid="uid://bxt0fm188akab" path="res://Scripts/CombatMode/flow_handler.gd" id="2_e3jqh"]
 [ext_resource type="Script" uid="uid://bf06mp7voa6ux" path="res://Scripts/CombatMode/entity_handler.gd" id="3_3jyp2"]
 [ext_resource type="AudioStream" uid="uid://dnkkaeffct1w5" path="res://Sounds/Combat/combat_background (2).ogg" id="3_e3jqh"]
@@ -14,13 +15,18 @@
 [node name="CombatMode" type="Node2D"]
 script = ExtResource("1_e3jqh")
 
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(960, 539.5)
+scale = Vector2(5.05789, 5.99444)
+texture = ExtResource("2_3jyp2")
+
 [node name="Intro" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("8_nbr1x")
-volume_db = -2.0
+volume_db = -30.0
 
 [node name="Loop" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("3_e3jqh")
-volume_db = -2.0
+volume_db = -30.0
 parameters/looping = true
 
 [node name="CombatHandler" type="Node2D" parent="."]

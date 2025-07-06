@@ -2,6 +2,8 @@ extends Node
 
 const CARDS = {
 	'none' : {
+		'image' : '',
+
 		'cost' : 0,
 		
 		'name' : 'none',
@@ -13,6 +15,8 @@ const CARDS = {
 	},
 	
 	'up' : {
+		'image' : '',
+
 		'cost' : 1,
 		
 		'name' : 'up',
@@ -24,6 +28,8 @@ const CARDS = {
 	},
 	
 	'down' : {
+		'image' : '',
+
 		'cost' : 1,
 		
 		'name' : 'down',
@@ -35,6 +41,8 @@ const CARDS = {
 	},
 	
 	'left' : {
+		'image' : '',
+
 		'cost' : 1,
 		
 		'name' : 'left',
@@ -46,6 +54,8 @@ const CARDS = {
 	},
 	
 	'right' : {
+		'image' : '',
+
 		'cost' : 1,
 		
 		'name' : 'right',
@@ -57,6 +67,8 @@ const CARDS = {
 	},
 	
 	'freeze' : {
+		'image' : '',
+
 		'cost' : 2,
 		
 		'name' : 'freeze',
@@ -68,6 +80,8 @@ const CARDS = {
 	},
 	
 	'bleed' : {
+		'image' : '',
+
 		'cost' : 1,
 		
 		'name' : 'bleed',
@@ -79,6 +93,8 @@ const CARDS = {
 	},
 	
 	'poison' : {
+		'image' : '',
+	
 		'cost' : 1,
 		
 		'name' : 'poison',
@@ -90,6 +106,8 @@ const CARDS = {
 	},
 	
 	'burn' : {
+		'image' : '',
+	
 		'cost' : 1,
 		
 		'name' : 'burn',
@@ -101,6 +119,8 @@ const CARDS = {
 	},
 	
 	'frost' : {
+		'image' : '',
+	
 		'cost' : 2,
 		
 		'name' : 'frost',

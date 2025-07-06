@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8mecyaoj7mk4"
-path="res://.godot/imported/download_9.jpg-88c4baf1384a73296b49976efb4cb7fa.ctex"
+uid="uid://0drg48wg76h4"
+path="res://.godot/imported/bestiariusz.png-240df3c3c3612a6234be7204a7402cd0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/Combat/Cards/image/download_9.jpg"
-dest_files=["res://.godot/imported/download_9.jpg-88c4baf1384a73296b49976efb4cb7fa.ctex"]
+source_file="res://Sprites/zakladki/ikony/bestiariusz.png"
+dest_files=["res://.godot/imported/bestiariusz.png-240df3c3c3612a6234be7204a7402cd0.ctex"]
 
 [params]
 

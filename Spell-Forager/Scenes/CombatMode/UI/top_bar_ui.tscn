@@ -1,6 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://bw3bgwtwswsrr"]
+[gd_scene load_steps=4 format=3 uid="uid://bw3bgwtwswsrr"]
 
 [ext_resource type="Script" uid="uid://clsoy3207reia" path="res://Scripts/CombatMode/UI/top_bar_ui.gd" id="1_8iosf"]
+[ext_resource type="Texture2D" uid="uid://b38i88e8xuwh6" path="res://Sprites/Combat/UI/turn_bar.png" id="2_uiswk"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lm8em"]
+texture = ExtResource("2_uiswk")
 
 [node name="TopBarUI" type="Control"]
 layout_mode = 3
@@ -18,9 +22,11 @@ anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -180.0
+offset_top = 20.0
 offset_right = 180.0
-offset_bottom = 48.0
+offset_bottom = 68.0
 grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_lm8em")
 
 [node name="Label" type="Label" parent="."]
 custom_minimum_size = Vector2(360, 48)

@@ -10,6 +10,8 @@ signal play_card_request(card_ui: CardUI)
 @onready var color = $CardBody
 @onready var state = $CardState
 
+@onready var image = $CardImage
+
 @onready var        cost_label : Label = $CardCost
 @onready var        name_label : Label = $CardName
 @onready var description_label : Label = $CardDescription
@@ -28,6 +30,9 @@ func _set_card(input: CardData) -> void:
 		await ready
 		
 	card_data = input
+
+	image.texture = load(card_data.image)
+	
 	cost_label.text = str(card_data.cost)
 	name_label.text = card_data.name
 	description_label.text = card_data.description

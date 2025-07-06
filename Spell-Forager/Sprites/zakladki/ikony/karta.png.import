@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3ksguv0beq7v"
-path="res://.godot/imported/download_1.jpg-d530c65e8b19172734617535d03f0dd6.ctex"
+uid="uid://dwkvblwp8yhbx"
+path="res://.godot/imported/karta.png-3911da46ae2057bae8c1be77afec887d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/Combat/Cards/image/download_1.jpg"
-dest_files=["res://.godot/imported/download_1.jpg-d530c65e8b19172734617535d03f0dd6.ctex"]
+source_file="res://Sprites/zakladki/ikony/karta.png"
+dest_files=["res://.godot/imported/karta.png-3911da46ae2057bae8c1be77afec887d.ctex"]
 
 [params]
 

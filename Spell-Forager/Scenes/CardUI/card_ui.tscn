@@ -66,17 +66,17 @@ script = ExtResource("5_ebngb")
 [node name="CardRealisedState" type="Node" parent="CardStateMachine"]
 script = ExtResource("6_fdp7n")
 
-[node name="Sprite2D3" type="Sprite2D" parent="."]
+[node name="CardImage" type="Sprite2D" parent="."]
 position = Vector2(68, 67)
 scale = Vector2(2, 2)
 texture = ExtResource("9_2frll")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="CardBaseFrame" type="Sprite2D" parent="."]
 position = Vector2(66, 94)
 scale = Vector2(2, 2)
 texture = ExtResource("7_rog3d")
 
-[node name="Sprite2D2" type="Sprite2D" parent="."]
+[node name="CardCostFrame" type="Sprite2D" parent="."]
 position = Vector2(24, 15)
 scale = Vector2(2, 2)
 texture = ExtResource("8_3oatg")
