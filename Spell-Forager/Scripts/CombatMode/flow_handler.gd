@@ -40,7 +40,7 @@ func _on_card_play_request(card_ui: CardUI) -> void:
 		container._on_reparent_request(card_ui)
 		return
 
-	card_ui.card_data.play(card_ui.target)
+	card_ui.play_card(card_ui.target)
 	container.remove_card(card_ui)
 		
 	player.current_energy = player.current_energy - card_ui.card_data.cost

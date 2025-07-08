@@ -120,6 +120,7 @@ size_flags_horizontal = 4
 size_flags_vertical = 0
 
 [node name="BottomBarUI" parent="FlowHandler/UI" instance=ExtResource("7_npuw1")]
+scale = Vector2(0.997588, 1)
 
 [node name="ResetHandButton" type="Button" parent="FlowHandler/UI"]
 offset_left = 4.0

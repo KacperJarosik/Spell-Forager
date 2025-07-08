@@ -9,7 +9,6 @@ func _ready() -> void:
 	flow_handler.connect("battle_success", Callable(self, "_on_battle_success"))
 	
 func _on_battle_success(entities: Array[Entity]) -> void:
-	print("combat ended, reloading")
 	get_tree().reload_current_scene()
 
 func _on_reset_hand_button_pressed() -> void:
