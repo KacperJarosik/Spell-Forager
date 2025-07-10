@@ -18,11 +18,9 @@ config/icon="res://icon.svg"
 [autoload]
 
 EntityData="*res://Data/entity_data.gd"
-SettingsGlobals="*res://Data/Settings/settings_globals.gd"
 CraftingData="*res://Data/Crafting/crafting_data.gd"
 InitCardCrafting="*res://Scripts/CraftingScripts/init_card_crafting.gd"
 InventoryManager="*res://Scripts/Inventory/inventory_manager.gd"
-RoomData="*res://Data/room_data.gd"
 ActionData="*res://Data/action_data.gd"
 PredefinedCardData="*res://Data/predefined_card_data.gd"
 PredefinedCardPileData="*res://Data/predefined_card_pile_data.gd"
