@@ -66,6 +66,55 @@ Shader służy do tworzenia białego obramowania obiektów, z którymi można we
 <details>
 <summary>Shader Code</summary>
 
+## **Jakub Wiślicki**
+Role:
+1) Opracowanie ścieżki dźwiękowej
+2) Utrzymanie spójności koncepcji
+## Wykonane prace:
+Opracowanie ścieżki dźwiękowej
+### 1) Kompozycja, poprawa oraz mastering 4 utworów wraz z wersjami zapętlanymi w nieskończoność:
+Main Menu – utwór stworzony z myślą o menu głównym, lekki, nacechowany emocjami
+An Ambush – muzyka do walki, energiczna, motywująca do działania
+Night Veil – pierwotnie utwór do eksploracji w nocy, ostatecznie alternatywny utwór do spokojniejszej walki
+The Path – remix Night Veil, spokojniejsza wersja piosenki, stworzona pod eksplorację nocną
+### 2) Efekty dźwiękowe
+Do gry potrzebna była lista dźwięków, które zwiększą immersyjność rozgrywki, lista powstała we współpracy z całym zespołem, część składa się z dźwięków nagranych własnoręcznie, resztę stanowią zmodyfikowane dźwięki z serwisu pixabay.com.
+#### 2.1) Lista dźwięków
+acid - https://pixabay.com/sound-effects/acid-spell-cast-squish-ball-impact-01-286782/
+acid_rain - https://pixabay.com/sound-effects/steam-sfx-26907/
+bleed - https://pixabay.com/sound-effects/water-splash-46402/
+book_close - własny
+book_open - własny
+book_page_flip - własny
+bookmark - własny
+boulder_fall - https://pixabay.com/sound-effects/falling-pebbles-rocks-and-boulders-168593/
+burn - https://pixabay.com/sound-effects/lighter-click-fire-woosh-326482/
+card_destruction00X - własny
+change_battle_space - własny
+chest_close - własny
+chest_open - własny
+damage_taken00X - https://pixabay.com/sound-effects/suffering-damage-284365/
+dull_blow - własny
+earth_pillar_from_ground -  https://pixabay.com/sound-effects/falling-pebbles-rocks-and-boulders-168593/
+end_turn - własny
+enemy_detection - własny
+enemy_dying - https://pixabay.com/sound-effects/super-deep-growl-86749/
+growl - własny
+object_destruction - https://pixabay.com/sound-effects/falling-pebbles-rocks-and-boulders-168593/
+object_interaction - własny
+roar - własny
+room_enter - własny
+slash - https://pixabay.com/sound-effects/slash-21834
+smite - https://pixabay.com/sound-effects/lightening-bang-impact-40580
+split - własny
+step_dirt00X - https://pixabay.com/sound-effects/walk-on-dirt-1-291981
+step_grass00X -  https://pixabay.com/sound-effects/walk-on-grass-1-291984
+step_sand00X - https://pixabay.com/sound-effects/sand-step-95801
+step_stone00X - https://pixabay.com/sound-effects/foot-steps-sfx-182674
+step_wood00X - https://pixabay.com/sound-effects/walking-on-a-wooden-floor-72829
+stun - https://pixabay.com/sound-effects/bell-309549
+
+
 ```glsl
 shader_type canvas_item;
 
