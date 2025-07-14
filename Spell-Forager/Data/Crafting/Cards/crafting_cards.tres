@@ -3,63 +3,63 @@
 [ext_resource type="Script" path="res://Data/Crafting/crafting_card.gd" id="1_dk4i0"]
 [ext_resource type="Script" path="res://Data/Crafting/crafting_cards.gd" id="1_u4ae6"]
 [ext_resource type="Script" path="res://Data/Crafting/crafting_item.gd" id="2_xv5vl"]
-[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/shells.tres" id="3_j6ijo"]
-[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/vegetables.tres" id="4_j6ijo"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/berry.tres" id="3_j6ijo"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/pine_cone.tres" id="4_1mjkl"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/vegetables.tres" id="4_ilcp8"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Rare/golden_ingredients.tres" id="7_a1eha"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Rare/ice_shell.tres" id="7_yp003"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Rare/essence_of_life.tres" id="8_j6ijo"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Epic/void_essence.tres" id="9_kppwp"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Legendary/cornucopia.tres" id="10_kppwp"]
+[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/fish.tres" id="11_1mjkl"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Epic/deaths_breath.tres" id="12_j6ijo"]
-[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/pine_cone.tres" id="13_1mjkl"]
-[ext_resource type="Resource" path="res://Data/Crafting/Items/Common/berry.tres" id="13_ilcp8"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Rare/essence_of_death.tres" id="13_j6ijo"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Epic/endless_flame.tres" id="13_kppwp"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Epic/golden_scales.tres" id="14_1mjkl"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Common/leaves.tres" id="14_34kt4"]
 [ext_resource type="Resource" path="res://Data/Crafting/Items/Legendary/golden_ember.tres" id="15_ilcp8"]
 
-[sub_resource type="Resource" id="Resource_ilcp8"]
+[sub_resource type="Resource" id="Resource_j6ijo"]
 script = ExtResource("1_dk4i0")
 name = "Fireball"
-ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("3_j6ijo"), ExtResource("4_j6ijo"), ExtResource("7_a1eha")])
+ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("3_j6ijo"), ExtResource("11_1mjkl"), ExtResource("7_yp003")])
+
+[sub_resource type="Resource" id="Resource_ilcp8"]
+script = ExtResource("1_dk4i0")
+name = "Ice Lance"
+ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("4_ilcp8"), ExtResource("7_yp003"), ExtResource("13_j6ijo")])
 
 [sub_resource type="Resource" id="Resource_1mjkl"]
 script = ExtResource("1_dk4i0")
-name = "Ice Lance"
-ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("13_ilcp8"), ExtResource("7_a1eha"), ExtResource("7_yp003")])
+name = "Meteor"
+ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("8_j6ijo"), ExtResource("9_kppwp"), ExtResource("15_ilcp8")])
 
 [sub_resource type="Resource" id="Resource_r15en"]
 script = ExtResource("1_dk4i0")
-name = "Meteor"
-ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("7_yp003"), ExtResource("14_1mjkl"), ExtResource("10_kppwp")])
+name = "Heal"
+ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("4_1mjkl"), ExtResource("8_j6ijo"), ExtResource("12_j6ijo")])
 
 [sub_resource type="Resource" id="Resource_34kt4"]
 script = ExtResource("1_dk4i0")
-name = "Heal"
-ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("14_34kt4"), ExtResource("7_yp003"), ExtResource("12_j6ijo")])
+name = "Lightning Bolt"
+ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("14_34kt4"), ExtResource("13_j6ijo"), ExtResource("7_a1eha")])
 
 [sub_resource type="Resource" id="Resource_xi3wv"]
 script = ExtResource("1_dk4i0")
-name = "Lightning Bolt"
-ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("13_1mjkl"), ExtResource("8_j6ijo"), ExtResource("13_j6ijo")])
+name = "Sleep"
+ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("7_a1eha"), ExtResource("7_a1eha"), ExtResource("14_1mjkl")])
 
 [sub_resource type="Resource" id="Resource_heg87"]
 script = ExtResource("1_dk4i0")
-name = "Sleep"
-ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("8_j6ijo"), ExtResource("13_j6ijo"), ExtResource("13_kppwp")])
+name = "Earthquake"
+ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("8_j6ijo"), ExtResource("13_kppwp"), ExtResource("10_kppwp")])
 
 [sub_resource type="Resource" id="Resource_md7fx"]
-script = ExtResource("1_dk4i0")
-name = "Earthquake"
-ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("8_j6ijo"), ExtResource("9_kppwp"), ExtResource("15_ilcp8")])
-
-[sub_resource type="Resource" id="Resource_ordwx"]
 script = ExtResource("1_dk4i0")
 name = "Pyroclasm"
 ingredients = Array[ExtResource("2_xv5vl")]([ExtResource("13_j6ijo"), ExtResource("15_ilcp8"), ExtResource("10_kppwp")])
 
 [resource]
 script = ExtResource("1_u4ae6")
-cards = Array[ExtResource("1_dk4i0")]([SubResource("Resource_ilcp8"), SubResource("Resource_1mjkl"), SubResource("Resource_r15en"), SubResource("Resource_34kt4"), SubResource("Resource_xi3wv"), SubResource("Resource_heg87"), SubResource("Resource_md7fx"), SubResource("Resource_ordwx")])
+cards = Array[ExtResource("1_dk4i0")]([SubResource("Resource_j6ijo"), SubResource("Resource_ilcp8"), SubResource("Resource_1mjkl"), SubResource("Resource_r15en"), SubResource("Resource_34kt4"), SubResource("Resource_xi3wv"), SubResource("Resource_heg87"), SubResource("Resource_md7fx")])
 metadata/_custom_type_script = "uid://dcd2k31cirjyd"

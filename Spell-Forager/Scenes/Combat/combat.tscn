@@ -1,33 +1,16 @@
-[gd_scene load_steps=12 format=3 uid="uid://smvlyjyosdym"]
+[gd_scene load_steps=9 format=3 uid="uid://smvlyjyosdym"]
 
 [ext_resource type="Script" uid="uid://dfay1qsemutet" path="res://Scripts/Combat/combat_handler.gd" id="1_7mcnd"]
 [ext_resource type="Script" uid="uid://bci82myc13bhf" path="res://Scripts/Combat/combat.gd" id="1_e3jqh"]
-[ext_resource type="Texture2D" uid="uid://4uxg300pbpfl" path="res://Sprites/CombatBackground (1).png" id="2_3jyp2"]
 [ext_resource type="Script" uid="uid://bxt0fm188akab" path="res://Scripts/Combat/flow_handler.gd" id="2_e3jqh"]
 [ext_resource type="Script" uid="uid://bf06mp7voa6ux" path="res://Scripts/Combat/entity_handler.gd" id="3_3jyp2"]
-[ext_resource type="AudioStream" uid="uid://dnkkaeffct1w5" path="res://Sounds/Combat/combat_background (2).ogg" id="3_e3jqh"]
 [ext_resource type="Script" uid="uid://c7ani0f7n27rw" path="res://Scripts/Combat/tile_handler.gd" id="4_fvc04"]
 [ext_resource type="PackedScene" uid="uid://bv4l0552nahg3" path="res://Scenes/Combat/tile.tscn" id="5_ldb8d"]
 [ext_resource type="PackedScene" uid="uid://bw3bgwtwswsrr" path="res://Scenes/Combat/UI/top_bar_ui.tscn" id="6_qk06d"]
 [ext_resource type="PackedScene" uid="uid://bw6yph6bjvxtw" path="res://Scenes/Combat/UI/bottom_bar_ui.tscn" id="7_npuw1"]
-[ext_resource type="AudioStream" uid="uid://dc4ykd88nkouh" path="res://Sounds/Combat/combat_background (1).ogg" id="8_nbr1x"]
 
 [node name="Combat" type="Node2D"]
 script = ExtResource("1_e3jqh")
-
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(960, 539.5)
-scale = Vector2(5.05789, 5.99444)
-texture = ExtResource("2_3jyp2")
-
-[node name="Intro" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("8_nbr1x")
-volume_db = -30.0
-
-[node name="Loop" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("3_e3jqh")
-volume_db = -30.0
-parameters/looping = true
 
 [node name="CombatHandler" type="Node2D" parent="."]
 script = ExtResource("1_7mcnd")
@@ -118,61 +101,68 @@ script = ExtResource("3_3jyp2")
 [node name="TopBarUI" parent="FlowHandler/UI" instance=ExtResource("6_qk06d")]
 size_flags_horizontal = 4
 size_flags_vertical = 0
+mouse_filter = 2
 
 [node name="BottomBarUI" parent="FlowHandler/UI" instance=ExtResource("7_npuw1")]
 scale = Vector2(0.997588, 1)
+mouse_filter = 2
 
 [node name="ResetHandButton" type="Button" parent="FlowHandler/UI"]
-offset_left = 4.0
-offset_top = 5.0
-offset_right = 57.0
-offset_bottom = 36.0
+offset_left = 1577.0
+offset_top = 4.0
+offset_right = 1630.0
+offset_bottom = 35.0
 text = "Reset"
 
 [node name="DrawCardButton" type="Button" parent="FlowHandler/UI"]
-offset_left = 62.0
-offset_top = 5.0
-offset_right = 131.0
-offset_bottom = 36.0
+offset_left = 1635.0
+offset_top = 4.0
+offset_right = 1704.0
+offset_bottom = 35.0
 text = "Draw"
 
 [node name="DiscardCardButton" type="Button" parent="FlowHandler/UI"]
-offset_left = 62.0
-offset_top = 40.0
-offset_right = 131.0
-offset_bottom = 71.0
+offset_left = 1635.0
+offset_top = 39.0
+offset_right = 1704.0
+offset_bottom = 70.0
 text = "Discard
 "
 
 [node name="LoadCardPileButton" type="Button" parent="FlowHandler/UI"]
-offset_left = 136.0
-offset_top = 5.0
-offset_right = 246.0
-offset_bottom = 36.0
+offset_left = 1709.0
+offset_top = 4.0
+offset_right = 1819.0
+offset_bottom = 35.0
 text = "LoadCardPile
 "
 
 [node name="LoadPlayerButton" type="Button" parent="FlowHandler/UI"]
-offset_left = 136.0
-offset_top = 40.0
-offset_right = 245.0
-offset_bottom = 71.0
+offset_left = 1709.0
+offset_top = 39.0
+offset_right = 1818.0
+offset_bottom = 70.0
 text = "LoadPlayer
 "
 
 [node name="LoadRoomButton" type="Button" parent="FlowHandler/UI"]
-offset_left = 136.0
-offset_top = 75.0
-offset_right = 245.0
-offset_bottom = 106.0
+offset_left = 1709.0
+offset_top = 74.0
+offset_right = 1818.0
+offset_bottom = 105.0
 text = "LoadRoom"
 
 [node name="StartBattleButton" type="Button" parent="FlowHandler/UI"]
-offset_left = 251.0
-offset_top = 5.0
-offset_right = 343.0
-offset_bottom = 36.0
+offset_left = 1824.0
+offset_top = 4.0
+offset_right = 1916.0
+offset_bottom = 35.0
 text = "StartBattle"
+
+[node name="MusicPlayer" type="AudioStreamPlayer" parent="FlowHandler"]
+volume_db = -20.0
+
+[node name="SFXPlayer" type="AudioStreamPlayer" parent="FlowHandler"]
 
 [connection signal="pressed" from="FlowHandler/UI/ResetHandButton" to="CombatHandler" method="_on_reset_hand_button_pressed"]
 [connection signal="pressed" from="FlowHandler/UI/DrawCardButton" to="CombatHandler" method="_on_draw_card_button_pressed"]

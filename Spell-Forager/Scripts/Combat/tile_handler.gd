@@ -221,7 +221,7 @@ func execute_area_attack_action(side_position : Vector2i, side : EntityData.SIDE
 		if entity == null:
 			continue
 		
-		entity.health = entity.health - haracteristics['damage']
+		entity.current_health = entity.current_health - haracteristics['damage']
 		entity.update_health_bar()
 
 # 0 - no | 1 - yes #
@@ -313,7 +313,7 @@ func execute_move_action(side_position : Vector2i, side : EntityData.SIDE, move_
 			if new_tile_side_position.x < 0 or new_tile_side_position.x > 2 or new_tile_side_position.y < 0 or new_tile_side_position.y > 2:
 				var impact = haracteristics['impact']
 				if entity != null:
-					entity.health -= impact
+					entity.current_health -= impact
 					entity.update_health_bar()
 				continue
 				
@@ -325,10 +325,10 @@ func execute_move_action(side_position : Vector2i, side : EntityData.SIDE, move_
 				var impact = haracteristics['impact']
 				var next_entity = next_tile.get_entity()
 				if entity != null:
-					entity.health -= impact
+					entity.current_health -= impact
 					entity.update_health_bar()
 				if next_entity != null:
-					next_entity.health -= impact
+					next_entity.current_health -= impact
 					next_entity.update_health_bar()
 
 func get_all_entities_with_positions() -> Array:

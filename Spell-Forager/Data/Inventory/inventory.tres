@@ -69,17 +69,17 @@ quantity = 6
 [sub_resource type="Resource" id="Resource_026dx"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("12_8ho31")
-quantity = 198
+quantity = 365
 
 [sub_resource type="Resource" id="Resource_f1mvx"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("13_ogagj")
-quantity = 198
+quantity = 365
 
 [sub_resource type="Resource" id="Resource_dfrnh"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("14_026dx")
-quantity = 198
+quantity = 365
 
 [resource]
 script = ExtResource("2_of8tx")

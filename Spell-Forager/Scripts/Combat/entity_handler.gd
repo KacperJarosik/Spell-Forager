@@ -3,12 +3,14 @@ extends Node
 
 var player : Player
 
+var features  : Array[Feature]
 var opponents : Array[Opponent]
-var features : Array[Feature]
 
 var destroyed : Array[Entity]
 
 @onready var tile_handler : TileHandler = get_parent().get_node("TileHandler")
+
+signal entity_removed()
 
 func is_player_defeated() -> bool:
 	return player == null
@@ -18,6 +20,7 @@ func all_enemies_defeated() -> bool:
 	
 func set_player(_player : Player) -> void:
 	player = _player
+	player.connect("entity_died", Callable(self, "_on_entity_died"))
 	
 func set_opponents(_opponents : Array[Opponent]) -> void:
 	opponents = _opponents
@@ -32,12 +35,16 @@ func set_features(_features : Array[Feature]) -> void:
 func _on_entity_died(entity: Entity) -> void:
 	if entity == player:
 		player = null
-	elif entity in opponents:
+	
+	if entity in opponents:
 		opponents.erase(entity)
-	elif entity in features:
+	
+	if entity in features:
 		features.erase(entity)
-		
+	
 	destroyed.append(entity)
+	
+	entity_removed.emit()
 
 func get_player() -> Player:
 	return player
@@ -47,15 +54,3 @@ func get_opponents() -> Array[Opponent]:
 	
 func get_features() -> Array[Feature]:
 	return features
-
-func remove_entity(entity: Entity) -> void:
-	if entity in opponents:
-		opponents.erase(entity)
-		print('op')
-	elif entity == player:
-		player = null
-		print('pl')
-	elif entity in features:
-		features.erase(entity)
-		print('fe')
-	destroyed.append(entity)

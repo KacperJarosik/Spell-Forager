@@ -25,6 +25,18 @@ metadata/_edit_use_anchors_ = true
 [node name="Menu" parent="CanvasLayer" instance=ExtResource("3_du13b")]
 visible = false
 z_index = 1
+mouse_filter = 1
+
+[node name="EndNightButton" type="Button" parent="CanvasLayer"]
+offset_right = 82.0
+offset_bottom = 39.0
+text = "end night"
+
+[node name="EndCombatButton" type="Button" parent="CanvasLayer"]
+offset_left = 93.0
+offset_right = 175.0
+offset_bottom = 39.0
+text = "end combat"
 
 [node name="FadeRect" type="ColorRect" parent="CanvasLayer"]
 anchors_preset = 15

@@ -4,6 +4,9 @@ extends Node2D
 @onready var map  = $CanvasLayer/UiNight/HBoxContainer/Panel3/MarginContainer/NightMap
 @onready var menu = $CanvasLayer/Menu
 
+@onready var end_night_button = $CanvasLayer/EndNightButton
+@onready var end_combat_button = $CanvasLayer/EndCombatButton
+
 @onready var canvas_layer = $CanvasLayer
 @onready var fade_rect    = $CanvasLayer/FadeRect
 @onready var music_player = $MusicPlayer
@@ -39,8 +42,9 @@ var corridor_instance:     Node2D
 var room_tile_references = {}
 
 func _ready() -> void:
-	ui.quit_pressed.connect(_end_night)
-	ui.end_fight_pressed.connect(_end_combat)
+	end_night_button.pressed.connect(_end_night)
+	end_combat_button.pressed.connect(_end_combat)
+
 	ui.open_menu.connect(_on_menu_open)
 	map.clicked_room.connect(_on_map_room_clicked)
 
@@ -49,7 +53,7 @@ func _ready() -> void:
 	room_tile_references = map.room_center_tile_nodes
 
 	_on_room_entered(room_states[0][1])
-	_on_room_complition()
+	_on_room_completion()
 	
 	menu.z_index = 100
 	music_player.play()
@@ -77,7 +81,7 @@ func _on_map_room_clicked(target_room: Vector2):
 
 			corridor_instance = scene_corridor.instantiate()
 			corridor_instance.exited_corridor.connect(_on_corridor_exited)
-			corridor_instance.size = int(corridor_length / 3)
+			corridor_instance.corridor_length = int(corridor_length / 3)
 			
 			await _fade_to_black()
 			self.remove_child(current_room_instance)
@@ -100,7 +104,16 @@ func _on_corridor_exited(exit_side: int):
 	if exit_side == 1:
 		_on_room_entered(next_room)
 
-func _on_room_complition():
+func _on_encounter_started():
+	ui.visible = false
+	music_player.stop()
+
+func _on_encounter_ended():
+	ui.visible = true
+	music_player.play()
+	_on_room_completion()
+
+func _on_room_completion():
 	in_completed_room = true
 	for room in room_states:
 		if not room[0] and room[1] == current_room:
@@ -111,7 +124,8 @@ func _on_room_entered(room_position: Vector2):
 	current_room = room_position
 
 	current_room_instance = scene_room.instantiate()
-	current_room_instance.encounter_ended.connect(_on_room_complition)
+	current_room_instance.encounter_started.connect(_on_encounter_started)
+	current_room_instance.encounter_ended.connect(_on_encounter_ended)
 	current_room_instance.chest_opened.connect(_on_chest_opened)
 
 	for room in room_states:
@@ -171,3 +185,4 @@ func _fade_from_black():
 	var tween = get_tree().create_tween()
 	tween.tween_property(fade_rect, "color", Color(0, 0, 0, 0), 0.8)
 	await tween.finished
+	

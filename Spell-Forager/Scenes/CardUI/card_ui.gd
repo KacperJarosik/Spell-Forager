@@ -10,11 +10,11 @@ signal play_card_request(card_ui: CardUI)
 @onready var color = $CardBody
 @onready var state = $CardState
 
-@onready var image = $CardImage
+@onready var image = $SubViewport/CardVisual/CardImage
 
-@onready var        cost_label : Label = $CardCost
-@onready var        name_label : Label = $CardName
-@onready var description_label : Label = $CardDescription
+@onready var        cost_label : Label = $SubViewport/CardVisual/CardCost
+@onready var        name_label : Label = $SubViewport/CardVisual/CardName
+@onready var description_label : Label = $SubViewport/CardVisual/CardDescription
 
 @onready var card_state_machine: CardStateMachine = $CardStateMachine
 
@@ -22,8 +22,42 @@ signal play_card_request(card_ui: CardUI)
 
 @onready var target: Node = null
 
+@onready var card_viewport := $SubViewport as SubViewport
+@onready var render_target := $RenderTarget as TextureRect
+
+signal burn_finished(card_ui: CardUI)
+
+func burn_card_and_remove(direction: float) -> void:
+	var mat := render_target.material
+	if mat and mat is ShaderMaterial:
+		mat.set_shader_parameter("direction", direction)
+		var tween := create_tween()
+		tween.tween_method(
+			func(value): mat.set_shader_parameter("progress", value),
+			-1.5, 1.5, 1.0
+		)
+		tween.connect("finished", Callable(self, "_on_burn_tween_finished"))
+	else:
+		# Fallback: just remove if no material
+		_on_burn_tween_finished()
+
+func _on_burn_tween_finished():
+	burn_finished.emit(self)
+
 func _ready() -> void:
-	pass
+	# Setup the viewport texture on the TextureRect
+	render_target.texture = card_viewport.get_texture()
+	
+	# Optional: Apply shader material here
+	var shader = preload("res://Sprites/Shaders/card_destructruction.gdshader")
+	var mat = ShaderMaterial.new()
+	mat.shader = shader
+	mat.set_shader_parameter("burnColor", Color(0.5, 0.5, 0.5, 0.2)) # Translucent grey
+	mat.set_shader_parameter("borderWidth", 0.02)
+	mat.set_shader_parameter("noiseForce", 0.2)
+	mat.set_shader_parameter("noiseTexture", preload("res://Sprites/Shaders/noise.png"))
+	render_target.material = mat
+
 
 func _set_card(input: CardData) -> void:
 	if not is_node_ready():

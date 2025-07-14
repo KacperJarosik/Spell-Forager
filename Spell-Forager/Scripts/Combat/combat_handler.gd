@@ -1,16 +1,13 @@
 class_name CombatHandler
 extends Node
 
-signal battle_success(entities: Array[Entity])
-
 @onready var   flow_handler: FlowHandler   = get_node("../FlowHandler")
 
-func _ready() -> void:
-	flow_handler.connect("battle_success", Callable(self, "_on_battle_success"))
-	
-func _on_battle_success(entities: Array[Entity]) -> void:
-	get_tree().reload_current_scene()
+signal battle_ended()
 
+func _ready() -> void:
+	pass
+	
 func _on_reset_hand_button_pressed() -> void:
 	get_tree().reload_current_scene()
 
@@ -21,7 +18,7 @@ func _on_load_player_button_pressed() -> void:
 	flow_handler.load_player()
  
 func _on_load_room_button_pressed() -> void:
-	flow_handler.load_room(PredefinedRoomData.ROOMS.none)
+	flow_handler.generate_room(RoomGlobals.region.forrest, RoomGlobals.difficulty.easy)
 	
 func _on_start_battle_button_pressed() -> void:
 	flow_handler.start_battle()

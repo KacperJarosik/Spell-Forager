@@ -1,19 +1,19 @@
 extends Node2D
 
-@onready var intro = $Intro
-@onready var loop  = $Loop
+@onready var   flow_handler: FlowHandler = $FlowHandler
+
+signal battle_ended()
 
 func _ready() -> void:
-	# Upewnij się, że loop nie gra na starcie
-	loop.stop()
-	loop.stream_paused = true
+	flow_handler.load_player()
+	flow_handler.generate_room(RoomGlobals.region.forrest, RoomGlobals.difficulty.easy)
 
-	# Odtwarzanie intro
-	intro.play()
+	flow_handler.load_card_pile(PredefinedCardPileData.CARD_PILES.none)
+
+	flow_handler.play_music()
 	
-	# Po zakończeniu intro, uruchom loop
-	intro.connect("finished", _on_intro_finished)
+	flow_handler.start_battle()
+	pass
 
-func _on_intro_finished() -> void:
-	loop.stream_paused = false
-	loop.play()
+func _process(delta: float) -> void:
+	pass

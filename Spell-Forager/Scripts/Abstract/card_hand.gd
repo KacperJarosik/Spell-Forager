@@ -14,3 +14,6 @@ func add_card(card: CardData) -> void:
 
 func remove_card(card_to_remove: CardData) -> void:
 	cards.erase(card_to_remove)
+
+func size() -> int:
+	return cards.size()

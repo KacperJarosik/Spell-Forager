@@ -15,3 +15,6 @@ func add_card(card: CardData) -> void:
 func remove_card() -> CardData:
 	var card : CardData = cards.pop_front()
 	return card
+
+func size() -> int:
+	return cards.size()

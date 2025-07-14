@@ -10,7 +10,8 @@ signal entity_died(entity)
 @onready var poison_indicator = $PoisonIndicator
 @onready var bleed_indicator  = $BleedIndicator
 
-@onready var health
+@onready var base_health   
+@onready var current_health
 
 @onready var resistances : Dictionary = {
 	'frost' : {
@@ -53,14 +54,14 @@ signal entity_died(entity)
 }
 
 func _ready() -> void:
-	health_bar.max_value = health
-	health_bar.value = health
+	health_bar.max_value = base_health
+	health_bar.value = current_health
 
 func update_health_bar() -> void:
 	if health_bar:
-		health_bar.value = clamp(health, 0, health_bar.max_value)
-		
-	if health <= 0:
+		health_bar.value = clamp(current_health, 0, health_bar.max_value)
+
+	if current_health <= 0:
 		die()
 
 func die() -> void:

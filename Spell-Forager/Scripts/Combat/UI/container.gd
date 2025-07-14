@@ -21,8 +21,22 @@ func add_card(card_data: CardData) -> void:
 	_update_cards()
 
 func remove_card(card_ui: CardUI) -> void:
+	# Connect to burn finished signal
+	card_ui.burn_finished.connect(_on_card_burn_finished)
+	
+	# Start burn animation with a random direction (or fixed if you want)
+	var rng = RandomNumberGenerator.new()
+	rng.randomize()
+	var direction = rng.randf_range(0.0, 360.0)
+	
+	card_ui.burn_card_and_remove(direction)
+	
+func _on_card_burn_finished(card_ui: CardUI) -> void:
 	card_ui.queue_free()
 	_update_cards()
+
+func _on_burn_finished() -> void:
+	emit_signal("burn_finished", self)
 
 func _on_card_play_request(card_ui: CardUI) -> void:
 	card_play_request.emit(card_ui)
