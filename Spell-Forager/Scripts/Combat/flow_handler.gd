@@ -252,6 +252,7 @@ func execute_opponent_turn() -> void:
 			elif effect["type"] == ActionData.TYPES.area_effect:
 				tile_handler.execute_area_effect_action(absolute_target, side, effect["pattern"], effect["haracteristics"])
 
+
 func apply_player_effects() -> void:
 	var player = entity_handler.get_player()
 	if not player:
@@ -260,6 +261,8 @@ func apply_player_effects() -> void:
 	for effect_name in player.effects.keys():
 		var effect = player.effects[effect_name]
 		if effect.duration > 0:
+			await player.apply_shader(effect_name)
+			await get_tree().create_timer(1.5).timeout
 			player.current_health -= effect.damage
 			player.update_health_bar()
 			effect.duration -= 1
@@ -269,8 +272,14 @@ func apply_opponent_effects() -> void:
 	
 	for opponent in opponents:
 		for effect_name in opponent.effects.keys():
+			if opponent == null:
+				break
 			var effect = opponent.effects[effect_name]
 			if effect.duration > 0:
+				await opponent.apply_shader(effect_name)
+				await get_tree().create_timer(1.5).timeout
+				if opponent == null:
+					break
 				opponent.current_health -= effect.damage
 				opponent.update_health_bar()
 				effect.duration -= 1
@@ -282,6 +291,8 @@ func apply_feature_effects() -> void:
 		for effect_name in feature.effects.keys():
 			var effect = feature.effects[effect_name]
 			if effect.duration > 0:
+				await feature.apply_shader(effect_name)
+				await get_tree().create_timer(1.5).timeout
 				feature.current_health -= effect.damage
 				feature.update_health_bar()
 				effect.duration -= 1
