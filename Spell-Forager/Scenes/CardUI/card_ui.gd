@@ -32,30 +32,31 @@ func burn_card_and_remove(direction: float) -> void:
 	if mat and mat is ShaderMaterial:
 		mat.set_shader_parameter("direction", direction)
 		var tween := create_tween()
-		tween.tween_method(
-			func(value): mat.set_shader_parameter("progress", value),
-			-1.5, 1.5, 1.0
-		)
+		tween.tween_method(func(value): mat.set_shader_parameter("progress", value), -1.1, 1.1, 1.0).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 		tween.connect("finished", Callable(self, "_on_burn_tween_finished"))
 	else:
-		# Fallback: just remove if no material
 		_on_burn_tween_finished()
 
 func _on_burn_tween_finished():
 	burn_finished.emit(self)
 
+func _process(delta: float) -> void:
+	var mat := render_target.material
+	if mat and mat is ShaderMaterial:
+		mat.set_shader_parameter("time", Time.get_ticks_msec() / 1000.0)
+
 func _ready() -> void:
-	# Setup the viewport texture on the TextureRect
 	render_target.texture = card_viewport.get_texture()
 	
-	# Optional: Apply shader material here
-	var shader = preload("res://Sprites/Shaders/card_destructruction.gdshader")
 	var mat = ShaderMaterial.new()
+	var shader = preload("res://Sprites/Shaders/card_destructruction.gdshader")
+	
 	mat.shader = shader
-	mat.set_shader_parameter("burnColor", Color(0.5, 0.5, 0.5, 0.2)) # Translucent grey
-	mat.set_shader_parameter("borderWidth", 0.02)
-	mat.set_shader_parameter("noiseForce", 0.2)
+
+	mat.set_shader_parameter("progress", -1.1)
+	
 	mat.set_shader_parameter("noiseTexture", preload("res://Sprites/Shaders/noise.png"))
+	
 	render_target.material = mat
 
 

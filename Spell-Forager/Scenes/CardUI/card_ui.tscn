@@ -16,9 +16,9 @@
 shader = ExtResource("1_2frll")
 shader_parameter/progress = -0.37
 shader_parameter/noiseForce = 0.2
-shader_parameter/burnColor = Color(0, 0, 0, 1)
 shader_parameter/borderWidth = 0.0
 shader_parameter/direction = 180.0
+shader_parameter/time = 0.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_6u4wf"]
 font_color = Color(0.219608, 0.219608, 0.219608, 1)
