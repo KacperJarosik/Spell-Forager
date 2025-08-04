@@ -357,10 +357,10 @@ void fragment() {
 #### Karty:
 #### Znalezienie odpowiadających ramek i ich dostosowanie do koncepcji
 
-### Zaprogramowane animacje:
+### 3) Zaprogramowane animacje:
 #### Animacja flinch przy otrzymaniu obrażeń (reakcja postaci na cios)
 
-### Shader:
+### 4) Shader:
 #### Shader do efektów statusowych w walce — wizualne przedstawienie nałożonych efektów na przeciwnika lub gracza (Bleed, Burn, Poison, Stun)
 
 <details>
