@@ -1,4 +1,7 @@
 # PG2D_lato_2025_stacjonarne_Midnight_Pixels
+
+<img width="720" height="341" alt="image" src="https://github.com/user-attachments/assets/cde44a1e-4776-4b01-b9aa-254a1ffebb98" />
+
 ## **Kacper Jarosik**
 Role:
 1) Game Developer/Programmer
@@ -105,16 +108,6 @@ void fragment() {
 ```
 </details>
 
-## Wykorzystane assety:
-
-- [Tileset Topdown Demo – narehop](https://narehop.itch.io/tileset-topdown-demo)
-- [16x16 Puny World – merchant-shade](https://merchant-shade.itch.io/16x16-puny-world)
-- [Hana Caraka: Farming & Foraging – otterisk](https://otterisk.itch.io/hana-caraka-farming-foraging)
-- [Hana Caraka: Topdown Tileset – otterisk](https://otterisk.itch.io/hana-caraka-topdown-tileset)
-- [Hana Caraka: Livestock & Fish – otterisk](https://otterisk.itch.io/hana-caraka-livestock-fish)
-- [Pixel Art Top Down Basic – cainos](https://cainos.itch.io/pixel-art-top-down-basic)
-
-
 ## **Jakub Wiślicki**
 Role:
 1) Opracowanie ścieżki dźwiękowej
@@ -134,7 +127,7 @@ acid_rain - https://pixabay.com/sound-effects/steam-sfx-26907/ <br>
 bleed - https://pixabay.com/sound-effects/water-splash-46402/ <br>
 book_close - własny <br>
 book_open - własny <br>
-book_page_flip - własny <br>
+book_page_flip - własny <br>Opponent
 bookmark - własny <br>
 boulder_fall - https://pixabay.com/sound-effects/falling-pebbles-rocks-and-boulders-168593/ <br>
 burn - https://pixabay.com/sound-effects/lighter-click-fire-woosh-326482/ <br>
@@ -165,6 +158,156 @@ stun - https://pixabay.com/sound-effects/bell-309549 <br>
 ### 3) Utrzymanie spójności koncepcji
 Podczas tworzenia projektu ważnym było utrzymanie spójniej koncepcji, zarówno w kwestii gameplay'u jak i audiowizualnej, dlatego nadzorowałem utrzymanie oryginalnego zamysłu, a w razie istotnych zmian naciskałem, o grupowe podejmowanie decyzji.
 ---
+
+## **Jakub Jaworski**
+## Role:
+1) Game Developer/Programmer
+2) Level Designer
+
+## Wykonane prace:
+### 0) Udział w opracowaniu koncepcji
+
+### 1) Projektowanie 'combat system, file system'
+
+#### 2.1 Projektowanie Mapy
+- Opracowanie układu mapy, rozmieszczenia obiektów, interakcji
+
+#### 2.2 Projektowanie Kart
+- Opracowanie systemu zarządzania kartami
+
+#### 2.3 Projektowanie Walki
+- Opracowanie przebiegu walki
+
+#### 2.4 Projektowanie UI
+- Opracowanie układu interfejsu, interakcji
+
+### 2) Implementacja 'combat system'
+
+#### 2.1 Implementacja Mapy
+- Utworzenie układu mapy, rozmieszczenia obiektów, interakcji
+
+#### 2.2 Implementacja Entity
+- Utworzenie systemu zarządzania obiektami [player, feature, opponent]
+
+#### 2.3 Implementacja Kart
+- Utworzenie systemu zarządzania kartami
+
+#### 2.4 Implementacja Walki
+- Utworzenie przebiegu walki
+
+<details>
+<summary>combat_loop</summary>
+<img width="423" height="685" alt="image" src="https://github.com/user-attachments/assets/fcba03e9-1a50-420c-a3f5-b5c3257e51e0" />
+</details>
+
+#### 2.5 Implementacja UI
+- Utworzenie interfejsu
+
+<details>
+<summary>top_bar_ui</summary>
+<img width="970" height="540" alt="image" src="https://github.com/user-attachments/assets/18fe040d-b663-4d28-9188-b45334c84e67" />
+</details>
+
+<details>
+<summary>bottom_bar_ui</summary>
+<img width="970" height="540" alt="image" src="https://github.com/user-attachments/assets/661405eb-a258-4adb-8a11-2dc5c79e616e" />
+</details>
+
+#### 2.6 Efekty Audio
+- Integracja audio [tasowanie, dobieranie, tło muzyczne]
+
+#### 2.7 Połączenie
+- Integracja 'combat system' z innymi elementami projektu ['night system']
+
+### 3) Stworzenie grafiki 'card'
+
+<details>
+<summary>cost_frame</summary>
+    <img width="22" height="21" alt="cost_frame" src="https://github.com/user-attachments/assets/9ef13721-1937-4f8c-9438-5aae0f1e2678" />
+</details>
+
+<details>
+<summary>base_frame</summary>
+    <img width="62" height="94" alt="base_frame" src="https://github.com/user-attachments/assets/7123407a-d7bf-4c3b-9219-822567c4641b" />
+</details>
+
+<details>
+<summary>full card</summary>
+    <img width="62" height="96" alt="image" src="https://github.com/user-attachments/assets/5312b8b7-c603-4aeb-ab0c-60d4bd401a3f" />
+</details>
+
+### 4) Uporzątkowanie 'night system, combat system, file system'
+
+### 5) Stworzenie shadera
+
+<details>
+<summary>animation</summary>
+    ![animation](https://github.com/user-attachments/assets/2b2d6472-bb05-4140-b117-3f166b01782e)
+</details>
+
+<details>
+<summary>code</summary>
+
+```glsl
+shader_type canvas_item;
+
+uniform float progress = -1.0;
+uniform float noiseForce = 0.2;
+uniform sampler2D noiseTexture;
+uniform float borderWidth = 0.06;
+uniform float direction = 180.0;
+uniform float time = 0.0;
+
+vec3 fire_gradient(float t) {
+    return mix(vec3(1.0, 0.5, 0.0), vec3(1.0, 0.0, 0.0), clamp(t, 0.0, 1.0));
+}
+
+vec2 degreesToPerpendicular() {
+    return vec2(cos(radians(direction)), -sin(radians(direction)));
+}
+
+void fragment() {
+    vec2 normUV = UV * 2.0 - 1.0;
+
+	float wrappedTime = mod(time, 20.0);
+
+    float n1 = texture(noiseTexture, UV * 0.4 + vec2(wrappedTime * 0.05)).r;
+    float n2 = texture(noiseTexture, UV * 1.2 + vec2(0.0, wrappedTime * 0.03)).g;
+    float noise_val = (n1 + n2 * 0.5) * noiseForce;
+
+    float burnLine = dot(normUV, degreesToPerpendicular()) + normUV.y * 0.1 + noise_val;
+
+    float edge_t = smoothstep(progress, progress + borderWidth, burnLine);
+
+    vec3 color_out;
+    float alpha_out;
+
+    if (burnLine < progress) {
+        color_out = vec3(0.0);
+        alpha_out = 0.0;
+    } else if (burnLine < progress + borderWidth) {
+        vec3 fireColor = fire_gradient(1.0 - edge_t);
+        color_out = mix(COLOR.rgb, fireColor, 1.0 - 0.4 * edge_t);
+        alpha_out = mix(COLOR.a, 0.0, 1.0 - edge_t);
+    } else {
+        color_out = COLOR.rgb;
+        alpha_out = COLOR.a;
+    }
+
+    COLOR.rgb = color_out;
+    COLOR.a = alpha_out;
+}
+```
+</details>
+
+## Wykorzystane assety:
+
+- [Tileset Topdown Demo – narehop](https://narehop.itch.io/tileset-topdown-demo)
+- [16x16 Puny World – merchant-shade](https://merchant-shade.itch.io/16x16-puny-world)
+- [Hana Caraka: Farming & Foraging – otterisk](https://otterisk.itch.io/hana-caraka-farming-foraging)
+- [Hana Caraka: Topdown Tileset – otterisk](https://otterisk.itch.io/hana-caraka-topdown-tileset)
+- [Hana Caraka: Livestock & Fish – otterisk](https://otterisk.itch.io/hana-caraka-livestock-fish)
+- [Pixel Art Top Down Basic – cainos](https://cainos.itch.io/pixel-art-top-down-basic)
 
 ## Badges
 
