@@ -157,6 +157,10 @@ step_wood00X - https://pixabay.com/sound-effects/walking-on-a-wooden-floor-72829
 stun - https://pixabay.com/sound-effects/bell-309549 <br>
 ### 3) Utrzymanie spójności koncepcji
 Podczas tworzenia projektu ważnym było utrzymanie spójniej koncepcji, zarówno w kwestii gameplay'u jak i audiowizualnej, dlatego nadzorowałem utrzymanie oryginalnego zamysłu, a w razie istotnych zmian naciskałem, o grupowe podejmowanie decyzji.
+### 4) Stworzenie poniższego shadera
+Własny Shader:
+
+Shader służy do wizualizacji "śmierci" entity podczas walki.
 ---
 
 ## **Jakub Jaworski**
