@@ -320,42 +320,38 @@ void fragment() {
 
 ### 2) Stworzone autorskie grafiki:
 #### Tła:
-#### Grafika tła nocnego
-#### Grafika korytarza
-#### Grafika wnętrza wagonu
+- Grafika tła nocnego
+- Grafika korytarza
+- Grafika wnętrza wagonu
 #### Menu:
-#### Grafika do menu głównego
-#### Logo gry do menu głównego
+- Grafika do menu głównego
+- Logo gry do menu głównego
 #### UI i HUD:
-#### Animowany pasek craftingu
-#### Przyciski do menu oraz HUD
-#### Holdery (ramki, kontenery) dla menu i HUD
+- Animowany pasek craftingu
+- Przyciski do menu oraz HUD
+- Holdery (ramki, kontenery) dla menu i HUD
 #### Walka:
-#### Kratki do systemu walki:
-#### Kratka podstawowa
-#### Indykator ruchu
-#### Indykator zderzenia
-#### Kratka zaznaczenia
-#### Kratka ataku
+- Kratki do systemu walki: Kratka podstawowa, Indykator ruchu, Indykator zderzenia, Kratka zaznaczenia, Kratka ataku
 #### Ikony efektów statusowych:
-#### Bleed, Burn, Poison, Stun
+- Bleed,
+- Burn,
+- Poison,
+- Stun
 #### Książka:
-#### Ikony do interfejsu książki
-#### Dostosowywanie książki 
-#### Crafting:
-#### Składniki craftingowe (ikony):
-#### Cornucopia
-#### Death’s Breath
-#### Endless Flame
-#### Essence of Death
-#### Essence of Life
-#### Golden Ember
-#### Golden Ingredients
-#### Golden Scales
-#### Ice Shell
-#### Void Essence
-#### Karty:
-#### Znalezienie odpowiadających ramek i ich dostosowanie do koncepcji
+- Ikony do interfejsu książki
+- Dostosowywanie książki 
+#### Crafting składniki:
+- Cornucopia
+- Death’s Breath
+- Endless Flame
+- Essence of Death
+- Essence of Life
+- Golden Ember
+- Golden Ingredients
+- Golden Scales
+- Ice Shell
+- Void Essence
+#### Karty: Znalezienie odpowiadających ramek i ich dostosowanie do koncepcji
 
 ### 3) Zaprogramowane animacje:
 #### Animacja flinch przy otrzymaniu obrażeń (reakcja postaci na cios)
