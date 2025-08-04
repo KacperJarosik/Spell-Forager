@@ -9,6 +9,11 @@ var shader_duration := 1.5
 var current_effect := ""
 
 @onready var shader = preload("res://Sprites/Shaders/combat_effects.gdshader")
+
+@onready var death_shader = preload("res://Sprites/Shaders/death_pixel_dissolve.gdshader")
+var death_shader_time := 0.0
+var is_dying := false
+
 @onready var sprite = $Sprite2D
 
 @onready var health_bar       = $HealthBar
@@ -66,6 +71,15 @@ func _ready() -> void:
 	health_bar.value = current_health
 
 func _process(delta: float) -> void:
+	if is_dying:
+		death_shader_time += delta
+		if sprite.material != null:
+			sprite.material.set_shader_parameter("death_time", death_shader_time)
+		if death_shader_time >= shader_duration:
+			queue_free()
+		emit_signal("entity_died", self)
+		return 
+
 	if sprite.material is ShaderMaterial:
 		shader_time += delta
 		shader_timer += delta
@@ -75,13 +89,16 @@ func _process(delta: float) -> void:
 		if shader_timer >= shader_duration:
 			sprite.material = null
 			current_effect = ""
+			
+		
+
 
 func update_health_bar() -> void:
 	if health_bar:
 		health_bar.value = clamp(current_health, 0, health_bar.max_value)
 
-	if current_health <= 0:
-		die()
+	if current_health <= 0 and not is_dying:
+		start_death_effect()
 
 func die() -> void:
 	emit_signal("entity_died", self)
@@ -161,5 +178,21 @@ func apply_shader(effect_name: String):
 	shader_timer = 0.0
 	self.flinch_move()
 
+func start_death_effect():
+	var death_material = ShaderMaterial.new()
+	death_material.shader = death_shader
+	sprite.material = death_material
+	death_shader_time = 0.0
+	is_dying = true
+
+	for key in effects.keys():
+		effects[key]["duration"] = 0
+		effects[key]["damage"] = 0
+
+	health_bar.visible = false
+	frost_indicator.visible = false
+	burn_indicator.visible = false
+	poison_indicator.visible = false
+	bleed_indicator.visible = false
 		
 		
