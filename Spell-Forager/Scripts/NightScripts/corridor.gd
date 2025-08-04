@@ -1,34 +1,42 @@
 extends Node2D
 
-@onready var playerInstance = preload("res://Scenes/NightScenes/player_night.tscn").instantiate()
+@onready var player_instance = preload("res://Scenes/NightScenes/player_night.tscn").instantiate()
 
-@onready var rightWall = $RightWall
-@export var size = 2
+@onready var right_wall = $RightWall
+
+@export var corridor_length = 2
 
 signal exited_corridor(side: int)
 
+const PLAYER_START_POSITION = Vector2(400, 800)
+const PLAYER_CAMERA_LIMIT = 1920
+const LEFT_EXIT_OFFSET = 100
+const RIGHT_EXIT_OFFSET = 100
 
 func _ready() -> void:
-	playerInstance.cameraLimit = 1920 * size
-	playerInstance.position = Vector2(400, 800)
-	self.add_child(playerInstance)
+	_setup_player()
+	_update_right_wall()
 
+func _setup_player():
+	player_instance.cameraLimit = PLAYER_CAMERA_LIMIT * corridor_length
+	player_instance.position = PLAYER_START_POSITION
+	add_child(player_instance)
+
+func _update_right_wall():
+	var shape = right_wall.get_node("CollisionShape2D").shape
+	if shape is SegmentShape2D:
+		shape.a = Vector2(corridor_length * PLAYER_CAMERA_LIMIT, 0)
+		shape.b = Vector2(corridor_length * PLAYER_CAMERA_LIMIT, 1080)
 
 func _process(delta: float) -> void:
-	move_right_wall(size)
-	if Input.is_action_just_pressed("space"):
-		if playerInstance.position.x < 100:
-			exited_corridor.emit(0)
-		elif playerInstance.position.x > 1920 * size - 100:
-			exited_corridor.emit(1)
-	
-	
-func move_right_wall(corridorSize: int):
-	var shape = rightWall.get_node("CollisionShape2D").shape
-	if shape is SegmentShape2D:
-		shape.a = Vector2(corridorSize * 1920, 0)
-		shape.b = Vector2(corridorSize * 1920, 1080)
+	_check_exit_conditions()
 
+func _check_exit_conditions():
+	if Input.is_action_just_pressed("ui_accept"):
+		if player_instance.position.x < LEFT_EXIT_OFFSET:
+			exited_corridor.emit(0)
+		elif player_instance.position.x > (corridor_length * PLAYER_CAMERA_LIMIT - RIGHT_EXIT_OFFSET):
+			exited_corridor.emit(1)
 
 func _on_end_combat():
 	pass

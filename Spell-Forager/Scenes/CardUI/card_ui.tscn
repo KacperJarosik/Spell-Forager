@@ -1,11 +1,24 @@
-[gd_scene load_steps=9 format=3 uid="uid://1jvljw71ey2w"]
+[gd_scene load_steps=15 format=3 uid="uid://1jvljw71ey2w"]
 
+[ext_resource type="Shader" uid="uid://dp8vu01cyla6l" path="res://Sprites/Shaders/card_destructruction.gdshader" id="1_2frll"]
 [ext_resource type="Script" uid="uid://d17x4e51jyb7y" path="res://Scenes/CardUI/card_ui.gd" id="1_vxiou"]
 [ext_resource type="Script" uid="uid://hnqojbwh2yq1" path="res://Scenes/CardUI/CardState/card_state_machine.gd" id="2_ba8y5"]
 [ext_resource type="Script" uid="uid://dw4qesnhpw3hv" path="res://Scenes/CardUI/CardState/card_base_state.gd" id="3_lp0xi"]
 [ext_resource type="Script" uid="uid://bpxeodcn2plo3" path="res://Scenes/CardUI/CardState/card_clicked_state.gd" id="4_hx05n"]
 [ext_resource type="Script" uid="uid://bxlqgee0vtn6q" path="res://Scenes/CardUI/CardState/card_dragging_state.gd" id="5_ebngb"]
 [ext_resource type="Script" uid="uid://b3u5a2am25grc" path="res://Scenes/CardUI/CardState/card_realised_state.gd" id="6_fdp7n"]
+[ext_resource type="Texture2D" uid="uid://i8g58e26ya1w" path="res://Sprites/Combat/Cards/base_frame.png" id="7_rog3d"]
+[ext_resource type="Texture2D" uid="uid://depocmarffc5t" path="res://Sprites/Combat/Cards/cost_frame.png" id="8_3oatg"]
+[ext_resource type="Texture2D" uid="uid://c2og2b3rv3b1r" path="res://Sprites/Combat/Cards/image/01.png" id="9_2frll"]
+[ext_resource type="FontFile" uid="uid://b8mqexisw5f7r" path="res://Sprites/Fonts/monogram-extended.ttf" id="10_3oatg"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2frll"]
+shader = ExtResource("1_2frll")
+shader_parameter/progress = -0.37
+shader_parameter/noiseForce = 0.2
+shader_parameter/borderWidth = 0.0
+shader_parameter/direction = 180.0
+shader_parameter/time = 0.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_6u4wf"]
 font_color = Color(0.219608, 0.219608, 0.219608, 1)
@@ -13,56 +26,103 @@ font_color = Color(0.219608, 0.219608, 0.219608, 1)
 [sub_resource type="CircleShape2D" id="CircleShape2D_p60uk"]
 
 [node name="CardUI" type="Control"]
+material = SubResource("ShaderMaterial_2frll")
 custom_minimum_size = Vector2(125, 200)
 layout_mode = 3
 anchors_preset = 0
+offset_right = 125.0
+offset_bottom = 200.0
 script = ExtResource("1_vxiou")
 
+[node name="SubViewport" type="SubViewport" parent="."]
+transparent_bg = true
+size = Vector2i(125, 200)
+
+[node name="CardVisual" type="Control" parent="SubViewport"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CardImage" type="Sprite2D" parent="SubViewport/CardVisual"]
+position = Vector2(65, 74)
+scale = Vector2(2, 2)
+texture = ExtResource("9_2frll")
+
+[node name="CardBaseFrame" type="Sprite2D" parent="SubViewport/CardVisual"]
+position = Vector2(63, 101)
+scale = Vector2(2, 2)
+texture = ExtResource("7_rog3d")
+
+[node name="CardCostFrame" type="Sprite2D" parent="SubViewport/CardVisual"]
+position = Vector2(21, 22)
+scale = Vector2(2, 2)
+texture = ExtResource("8_3oatg")
+
+[node name="CardCost" type="Label" parent="SubViewport/CardVisual"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 7.0
+offset_right = 27.0
+offset_bottom = 31.0
+theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
+theme_override_fonts/font = ExtResource("10_3oatg")
+theme_override_font_sizes/font_size = 30
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardName" type="Label" parent="SubViewport/CardVisual"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = -8.0
+offset_right = 135.0
+offset_bottom = 57.0
+theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
+theme_override_fonts/font = ExtResource("10_3oatg")
+theme_override_font_sizes/font_size = 20
+text = "name"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardDescription" type="Label" parent="SubViewport/CardVisual"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 96.0
+offset_right = 128.0
+offset_bottom = 186.0
+theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
+theme_override_fonts/font = ExtResource("10_3oatg")
+theme_override_font_sizes/font_size = 20
+text = "card
+description"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RenderTarget" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(125, 200)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 2
+
 [node name="CardBody" type="ColorRect" parent="."]
+visible = false
 custom_minimum_size = Vector2(125, 200)
 layout_mode = 0
 offset_right = 74.0
 offset_bottom = 120.0
 mouse_filter = 2
-color = Color(0.821789, 0.821789, 0.821789, 1)
-
-[node name="CardCost" type="Label" parent="."]
-layout_mode = 0
-offset_right = 125.0
-offset_bottom = 23.0
-theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
-text = "card cost"
-horizontal_alignment = 1
-vertical_alignment = 1
 
 [node name="CardState" type="Label" parent="."]
+visible = false
 custom_minimum_size = Vector2(125, 200)
 layout_mode = 0
 offset_right = 125.0
 offset_bottom = 200.0
 text = "state"
 label_settings = SubResource("LabelSettings_6u4wf")
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="CardName" type="Label" parent="."]
-layout_mode = 0
-offset_top = 24.0
-offset_right = 125.0
-offset_bottom = 89.0
-theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
-text = "card name"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="CardDescription" type="Label" parent="."]
-layout_mode = 0
-offset_top = 110.0
-offset_right = 126.0
-offset_bottom = 200.0
-theme_override_colors/font_color = Color(0.176471, 0.176471, 0.176471, 1)
-text = "card
-description"
 horizontal_alignment = 1
 vertical_alignment = 1
 

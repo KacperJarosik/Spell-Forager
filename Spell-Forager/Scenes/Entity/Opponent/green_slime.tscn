@@ -3,10 +3,10 @@
 [ext_resource type="Texture2D" uid="uid://c1jh6wkjb15ss" path="res://Sprites/BattleSprites/EntitySprites/EnemySprites/greenSlimeSprite.png" id="1_16yug"]
 [ext_resource type="Script" uid="uid://bsab0ecb5kotn" path="res://Scripts/Entity/opponent.gd" id="1_hi4ec"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pw128"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yhkpn"]
 bg_color = Color(0, 0, 0, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yhkpn"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pyxu2"]
 bg_color = Color(0.99205, 0.0996375, 7.70092e-07, 1)
 
 [node name="greenSlime" type="Node2D"]
@@ -22,8 +22,8 @@ offset_top = -36.0
 offset_right = 25.0
 offset_bottom = -31.0
 size_flags_horizontal = 4
-theme_override_styles/background = SubResource("StyleBoxFlat_pw128")
-theme_override_styles/fill = SubResource("StyleBoxFlat_yhkpn")
+theme_override_styles/background = SubResource("StyleBoxFlat_yhkpn")
+theme_override_styles/fill = SubResource("StyleBoxFlat_pyxu2")
 show_percentage = false
 
 [node name="FrostIndicator" type="ColorRect" parent="."]

@@ -1,5 +1,5 @@
 class_name Player
 extends Entity
 
-var base_energy    : int
-var current_energy : int
+@onready var base_energy    
+@onready var current_energy 

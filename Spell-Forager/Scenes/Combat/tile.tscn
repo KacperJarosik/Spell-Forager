@@ -1,0 +1,47 @@
+[gd_scene load_steps=8 format=3 uid="uid://bv4l0552nahg3"]
+
+[ext_resource type="Script" uid="uid://cj4ph4jmplho8" path="res://Scripts/Combat/tile.gd" id="1_xt8tt"]
+[ext_resource type="Texture2D" uid="uid://h645x7k5b8hh" path="res://Sprites/Combat/Tiles/colision.png" id="2_jpxvv"]
+[ext_resource type="Texture2D" uid="uid://bca3eut88l6qb" path="res://Sprites/BattleSprites/TileSprites/ProjectileTile.png" id="2_yno1x"]
+[ext_resource type="Texture2D" uid="uid://dwpfboi5ab21s" path="res://Sprites/Combat/Tiles/area.png" id="4_lwh5f"]
+[ext_resource type="Texture2D" uid="uid://dcub3j42gdg6a" path="res://Sprites/Combat/Tiles/move.png" id="5_jdd3o"]
+[ext_resource type="Texture2D" uid="uid://ckquc3rgrpk24" path="res://Sprites/Combat/Tiles/base.png" id="6_svslh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p0eib"]
+size = Vector2(100, 100)
+
+[node name="Tile" type="Node2D"]
+script = ExtResource("1_xt8tt")
+
+[node name="TileCollisionSprite" type="Sprite2D" parent="."]
+visible = false
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("2_jpxvv")
+
+[node name="TileProjectileSprite" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("2_yno1x")
+
+[node name="TileAreaSprite" type="Sprite2D" parent="."]
+visible = false
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("4_lwh5f")
+
+[node name="TileMoveSprite" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-3.8147e-06, -3.8147e-06)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("5_jdd3o")
+
+[node name="TileBaseSprite" type="Sprite2D" parent="."]
+position = Vector2(-1.90735e-06, -1.90735e-06)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("6_svslh")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("RectangleShape2D_p0eib")
+
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]

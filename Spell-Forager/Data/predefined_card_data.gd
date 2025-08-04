@@ -2,6 +2,8 @@ extends Node
 
 const CARDS = {
 	'none' : {
+		'image' : "res://Sprites/Combat/Cards/image/none.png",
+
 		'cost' : 0,
 		
 		'name' : 'none',
@@ -13,6 +15,8 @@ const CARDS = {
 	},
 	
 	'up' : {
+		'image' : "res://Sprites/Combat/Cards/image/none.png",
+
 		'cost' : 1,
 		
 		'name' : 'up',
@@ -24,6 +28,8 @@ const CARDS = {
 	},
 	
 	'down' : {
+		'image' : "res://Sprites/Combat/Cards/image/none.png",
+
 		'cost' : 1,
 		
 		'name' : 'down',
@@ -35,6 +41,8 @@ const CARDS = {
 	},
 	
 	'left' : {
+		'image' : "res://Sprites/Combat/Cards/image/none.png",
+
 		'cost' : 1,
 		
 		'name' : 'left',
@@ -46,6 +54,8 @@ const CARDS = {
 	},
 	
 	'right' : {
+		'image' : "res://Sprites/Combat/Cards/image/none.png",
+
 		'cost' : 1,
 		
 		'name' : 'right',
@@ -57,6 +67,8 @@ const CARDS = {
 	},
 	
 	'freeze' : {
+		'image' : "res://Sprites/Combat/Cards/image/none.png",
+
 		'cost' : 2,
 		
 		'name' : 'freeze',
@@ -68,6 +80,8 @@ const CARDS = {
 	},
 	
 	'bleed' : {
+		'image' : "res://Sprites/Combat/Cards/image/none.png",
+
 		'cost' : 1,
 		
 		'name' : 'bleed',
@@ -79,6 +93,8 @@ const CARDS = {
 	},
 	
 	'poison' : {
+		'image' : "res://Sprites/Combat/Cards/image/none.png",
+	
 		'cost' : 1,
 		
 		'name' : 'poison',
@@ -90,6 +106,8 @@ const CARDS = {
 	},
 	
 	'burn' : {
+		'image' : "res://Sprites/Combat/Cards/image/none.png",
+	
 		'cost' : 1,
 		
 		'name' : 'burn',
@@ -101,6 +119,8 @@ const CARDS = {
 	},
 	
 	'frost' : {
+		'image' : "res://Sprites/Combat/Cards/image/none.png",
+	
 		'cost' : 2,
 		
 		'name' : 'frost',

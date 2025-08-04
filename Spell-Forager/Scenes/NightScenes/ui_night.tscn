@@ -1,9 +1,8 @@
-[gd_scene load_steps=21 format=3 uid="uid://bs5hxulkh2lnf"]
+[gd_scene load_steps=20 format=3 uid="uid://bs5hxulkh2lnf"]
 
 [ext_resource type="PackedScene" uid="uid://cpxbd0pp1lrrl" path="res://Scenes/NightScenes/night_map.tscn" id="1_teymk"]
 [ext_resource type="Script" uid="uid://bg2r81s0r5fej" path="res://Scripts/NightScripts/ui_night.gd" id="1_y7d5d"]
-[ext_resource type="Texture2D" uid="uid://c3ecbmlvarar1" path="res://Sprites/NightSprites/Ui/Map/1.png" id="2_345tu"]
-[ext_resource type="Texture2D" uid="uid://dy0vc0n455bfq" path="res://Sprites/NightSprites/Ui/Player/1.png" id="2_r7yjv"]
+[ext_resource type="Texture2D" uid="uid://b0m5hvuhcfh7l" path="res://Sprites/Combat/UI/left_panel.png" id="2_o8r3l"]
 [ext_resource type="PackedScene" uid="uid://cxvu0m6wcvte8" path="res://Scenes/NightScenes/player_avatar.tscn" id="3_dki6v"]
 [ext_resource type="Texture2D" uid="uid://njt1j54chsxj" path="res://Sprites/NightSprites/Ui/Player/7.png" id="4_ve744"]
 [ext_resource type="Texture2D" uid="uid://bqylxsfpqtdbl" path="res://Sprites/NightSprites/Ui/Player/2.png" id="5_mfee8"]
@@ -12,12 +11,14 @@
 [ext_resource type="Texture2D" uid="uid://4627y548v6op" path="res://Sprites/NightSprites/Ui/Player/sdfsdf.png" id="7_o8r3l"]
 [ext_resource type="Texture2D" uid="uid://dtcho1ihnjb5w" path="res://Sprites/NightSprites/Ui/Player/18.png" id="8_o8r3l"]
 [ext_resource type="Texture2D" uid="uid://cthtvn7vg6dfm" path="res://Sprites/NightSprites/Ui/Player/19.png" id="9_ju701"]
+[ext_resource type="Texture2D" uid="uid://b7g7alrs4osli" path="res://Sprites/Combat/UI/right_panel.png" id="11_ju701"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nt3op"]
-texture = ExtResource("2_r7yjv")
-expand_margin_left = 40.0
-expand_margin_top = 75.0
-expand_margin_bottom = 65.0
+texture = ExtResource("2_o8r3l")
+expand_margin_left = 30.0
+expand_margin_top = 60.0
+expand_margin_right = 30.0
+expand_margin_bottom = 60.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_ju701"]
 font_color = Color(0, 0, 0, 1)
@@ -34,14 +35,12 @@ texture = ExtResource("8_o8r3l")
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_saj2d"]
 texture = ExtResource("9_ju701")
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6uacx"]
-
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r7yjv"]
-texture = ExtResource("2_345tu")
-expand_margin_left = 45.0
-expand_margin_top = 50.0
-expand_margin_right = 25.0
-expand_margin_bottom = 50.0
+texture = ExtResource("11_ju701")
+expand_margin_left = 30.0
+expand_margin_top = 60.0
+expand_margin_right = 30.0
+expand_margin_bottom = 60.0
 
 [node name="UiNight" type="Control"]
 custom_minimum_size = Vector2(1920, 1080)
@@ -158,7 +157,7 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_saj2d")
 [node name="Panel2" type="Panel" parent="HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/panel = SubResource("StyleBoxEmpty_6uacx")
+size_flags_stretch_ratio = 2.0
 
 [node name="Panel3" type="PanelContainer" parent="HBoxContainer"]
 layout_mode = 2
@@ -172,16 +171,3 @@ theme_override_constants/margin_top = 40
 
 [node name="NightMap" parent="HBoxContainer/Panel3/MarginContainer" instance=ExtResource("1_teymk")]
 layout_mode = 2
-
-[node name="Quit" type="Button" parent="."]
-layout_mode = 0
-offset_right = 59.0
-offset_bottom = 39.0
-text = "end night"
-
-[node name="EndFight" type="Button" parent="."]
-layout_mode = 0
-offset_left = 93.0
-offset_right = 175.0
-offset_bottom = 39.0
-text = "end fight"
