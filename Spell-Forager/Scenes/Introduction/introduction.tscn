@@ -1,0 +1,162 @@
+[gd_scene load_steps=14 format=3 uid="uid://b0nhmrkbx3d2j"]
+
+[ext_resource type="Script" uid="uid://ijhn34idy4lk" path="res://Scenes/Introduction/introduction.gd" id="1_uetny"]
+[ext_resource type="Texture2D" uid="uid://dqyy8v3yplhi4" path="res://Sprites/arrow.png" id="1_w3rp1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uetny"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7mpy0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ojjxf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2peib"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6ymuw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_41bou"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2i7ey"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_epxg1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xbo70"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_um8of"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_42oqf"]
+
+[node name="Introduction" type="Node2D"]
+script = ExtResource("1_uetny")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="UI"]
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0, 0, 0, 1)
+
+[node name="ContinueButton" type="Button" parent="UI"]
+offset_left = 1626.0
+offset_top = 817.0
+offset_right = 1867.0
+offset_bottom = 1039.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_uetny")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_7mpy0")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_ojjxf")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_2peib")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_6ymuw")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_41bou")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_2i7ey")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_epxg1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_xbo70")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_um8of")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_42oqf")
+icon = ExtResource("1_w3rp1")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BackstoryLabel1" type="Label" parent="UI"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -604.5
+offset_top = -322.5
+offset_right = 604.5
+offset_bottom = 322.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "In a quiet alchemist’s workshop, a single mistake changes everything. 
+
+As an eager apprentice, you reached too far, mixed too hastily, and spilled a forbidden potion upon yourself. 
+
+Its magic seeps into your very being, twisting fate…"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="BackstoryLabel2" type="Label" parent="UI"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -641.0
+offset_top = -322.5
+offset_right = 641.0
+offset_bottom = 322.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "in five days and five nights, the curse will claim you—unless you find the legendary Cornucopia, said to heal any wound and undo any hex. "
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="BackstoryLabel3" type="Label" parent="UI"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -650.5
+offset_top = -322.5
+offset_right = 650.5
+offset_bottom = 322.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "Armed only with your wits, scraps of parchment, and the shimmering cards 
+you conjure from gathered herbs, crystals, and essences. 
+
+You venture into a world now teeming with hostile creatures. 
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="BackstoryLabel4" type="Label" parent="UI"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -604.5
+offset_top = -322.5
+offset_right = 604.5
+offset_bottom = 322.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "By day, you scour the land for ingredients. By night, you battle monsters born of shadow and hunger. The clock is ticking. Your craft is your weapon. And only the Cornucopia can save you.
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="BackstoryLabel5" type="Label" parent="UI"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -604.5
+offset_top = -322.5
+offset_right = 604.5
+offset_bottom = 322.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "The clock is ticking.
+
+Your craft is your weapon.
+
+And only the Cornucopia can save you."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

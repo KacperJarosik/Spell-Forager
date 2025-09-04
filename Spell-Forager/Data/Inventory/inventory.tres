@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Inventory" load_steps=29 format=3 uid="uid://crip0xflsboi2"]
+[gd_resource type="Resource" script_class="Inventory" load_steps=29 format=3 uid="uid://cw3440faslup1"]
 
 [ext_resource type="Script" uid="uid://c0300bl7ercvj" path="res://Data/Inventory/inventory_item.gd" id="1_qvnmv"]
 [ext_resource type="Resource" uid="uid://b5uwg12af3bea" path="res://Data/Crafting/Items/Common/berry.tres" id="2_edp78"]
@@ -69,17 +69,17 @@ quantity = 6
 [sub_resource type="Resource" id="Resource_026dx"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("12_8ho31")
-quantity = 462
+quantity = 520
 
 [sub_resource type="Resource" id="Resource_f1mvx"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("13_ogagj")
-quantity = 462
+quantity = 520
 
 [sub_resource type="Resource" id="Resource_dfrnh"]
 script = ExtResource("1_qvnmv")
 item = ExtResource("14_026dx")
-quantity = 462
+quantity = 520
 
 [resource]
 script = ExtResource("2_of8tx")

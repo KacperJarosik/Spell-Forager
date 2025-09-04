@@ -4,6 +4,10 @@ extends Node2D
 @onready var loop = $Loop
 
 func _ready() -> void:
+	# Upewnij się, że intro nie gra na starcie
+	intro.stop()
+	intro.stream_paused = true
+
 	# Upewnij się, że loop nie gra na starcie
 	loop.stop()
 	loop.stream_paused = true
