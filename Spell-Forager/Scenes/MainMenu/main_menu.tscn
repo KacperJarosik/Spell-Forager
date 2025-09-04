@@ -1,0 +1,133 @@
+[gd_scene load_steps=27 format=3 uid="uid://brvnx8mrek0at"]
+
+[ext_resource type="Script" uid="uid://3jory7ctadln" path="res://Scenes/MainMenu/main_menu.gd" id="1_qgdf6"]
+[ext_resource type="Texture2D" uid="uid://shfjdbdgyewq" path="res://Sprites/MainMenu/title_screen.jpg" id="2_0qgbs"]
+[ext_resource type="Texture2D" uid="uid://dorbf01pb2a2j" path="res://Sprites/MainMenu/title_name.png" id="3_adu2g"]
+[ext_resource type="FontFile" uid="uid://caajmhk8aahrp" path="res://Sprites/Fonts/NicerNightie.ttf" id="4_0qgbs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_adu2g"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0l8wx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n5jej"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2r307"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_omq0y"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_agesy"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mdp32"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rlg4b"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w5buf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6c6cs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fo6ee"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0qgbs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nqd6t"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_43m2q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xt57n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_os7au"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n0kcp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_37xt4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mdh17"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_x3jur"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sixgq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bjx7c"]
+
+[node name="MainMenu" type="Node2D"]
+script = ExtResource("1_qgdf6")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Background" type="Sprite2D" parent="UI"]
+position = Vector2(957.5, 540)
+scale = Vector2(2.50654, 2.10938)
+texture = ExtResource("2_0qgbs")
+
+[node name="Title" type="Sprite2D" parent="UI"]
+position = Vector2(508, 349.5)
+texture = ExtResource("3_adu2g")
+
+[node name="PlayButton" type="Button" parent="UI"]
+offset_left = 148.0
+offset_top = 542.5
+offset_right = 398.0
+offset_bottom = 692.5
+theme_override_colors/font_disabled_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/icon_normal_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/font_outline_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/font_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/font_focus_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_0qgbs")
+theme_override_font_sizes/font_size = 150
+theme_override_styles/focus = SubResource("StyleBoxEmpty_adu2g")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_0l8wx")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_n5jej")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_2r307")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_omq0y")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_agesy")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_mdp32")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_rlg4b")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_w5buf")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_6c6cs")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_fo6ee")
+text = "Play"
+
+[node name="ControlsButton" type="Button" parent="UI"]
+offset_left = 148.0
+offset_top = 724.5
+offset_right = 586.0
+offset_bottom = 874.5
+theme_override_colors/font_disabled_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/icon_normal_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/font_outline_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/font_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/font_focus_color = Color(0.560784, 0.466667, 0.556863, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_0qgbs")
+theme_override_font_sizes/font_size = 150
+theme_override_styles/focus = SubResource("StyleBoxEmpty_0qgbs")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_nqd6t")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_43m2q")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_xt57n")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_os7au")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_n0kcp")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_37xt4")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_mdh17")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_x3jur")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_sixgq")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_bjx7c")
+text = "Controls"
+
+[connection signal="pressed" from="UI/PlayButton" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="UI/ControlsButton" to="." method="_on_game_controls_pressed"]
