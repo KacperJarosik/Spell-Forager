@@ -14,10 +14,10 @@
 [ext_resource type="FontFile" uid="uid://b8mqexisw5f7r" path="res://Sprites/Fonts/monogram-extended.ttf" id="6_2lp7u"]
 [ext_resource type="Texture2D" uid="uid://db78wwjoa8aqr" path="res://Sprites/Combat/UI/energy_bar.png" id="6_tx4fm"]
 [ext_resource type="Texture2D" uid="uid://ch2pvmsf55j7c" path="res://Sprites/Combat/Efects/stun.png" id="7_47j8d"]
-[ext_resource type="Texture2D" uid="uid://cuemm7fk3t4dv" path="res://Sprites/NightSprites/Ui/Player/3.png" id="7_tx4fm"]
-[ext_resource type="Texture2D" uid="uid://bvebhbixe60mq" path="res://Sprites/NightSprites/Ui/Player/16.png" id="8_47j8d"]
+[ext_resource type="Texture2D" uid="uid://cy84qh8cdxto6" path="res://Sprites/Combat/UI/ramka.png" id="8_01arm"]
 [ext_resource type="Texture2D" uid="uid://pimaobilj2ts" path="res://Sprites/Combat/Efects/poison.png" id="8_l4frv"]
 [ext_resource type="Texture2D" uid="uid://dk5wnfdv1vag0" path="res://Sprites/Combat/Efects/burn.png" id="9_5n8cu"]
+[ext_resource type="Texture2D" uid="uid://rf48pmb06xwg" path="res://Sprites/Combat/UI/player.png" id="9_pmlcd"]
 [ext_resource type="Texture2D" uid="uid://bv1v270b7p2j1" path="res://Sprites/Combat/Efects/bleed.png" id="10_mve7h"]
 [ext_resource type="Texture2D" uid="uid://b7g3b2f4ngoms" path="res://Sprites/Combat/UI/book_icon.png" id="14_mve7h"]
 [ext_resource type="Texture2D" uid="uid://cwhktssdlbiud" path="res://Sprites/Combat/UI/card_icon.png" id="15_6j6mr"]
@@ -177,13 +177,13 @@ grow_vertical = 2
 [node name="Background" type="TextureRect" parent="HBoxContainer/LeftPanel/Panel/Panel/CenterContainer"]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
-texture = ExtResource("7_tx4fm")
+texture = ExtResource("8_01arm")
 expand_mode = 1
 
 [node name="Avatar" type="TextureRect" parent="HBoxContainer/LeftPanel/Panel/Panel/CenterContainer"]
-custom_minimum_size = Vector2(80, 80)
+custom_minimum_size = Vector2(50, 70)
 layout_mode = 2
-texture = ExtResource("8_47j8d")
+texture = ExtResource("9_pmlcd")
 expand_mode = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/LeftPanel"]
