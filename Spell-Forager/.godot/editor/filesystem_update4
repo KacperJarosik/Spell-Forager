@@ -21,3 +21,11 @@ res://Scenes/NightScenes/night.tscn
 res://Scenes/NightScenes/chest.tscn
 res://Scripts/NightScripts/chest.gd
 res://Sprites/Shaders/chest_shining.gdshader
+res://Scenes/NightScenes/player_night.tscn
+res://Sprites/Shaders/player_encounter.gdshader
+res://Scenes/NightScenes/player_avatar.tscn
+res://Scenes/NightScenes/room.tscn
+res://Scripts/NightScripts/room.gd
+res://Scripts/NightScripts/enemy_night.gd
+res://Scripts/NightScripts/player_night.gd
+res://Scenes/NightScenes/enemy_night.tscn
