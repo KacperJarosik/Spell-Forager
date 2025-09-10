@@ -30,17 +30,13 @@ void fragment() {
       discard;
     }
 
-    // Generate two noise values to construct a random direction.
     float nx = noise(uv * noise_scale + vec2(TIME * noise_speed, 0.0));
     float ny = noise(uv * noise_scale + vec2(0.0, TIME * noise_speed));
-    // Map [0,1] to [-1,1]
     vec2 rand_dir = normalize(vec2(nx * 2.0 - 1.0, ny * 2.0 - 1.0));
 
-    // Use another noise value to determine the jitter amplitude sign.
     float n = noise(uv * noise_scale + vec2(TIME * noise_speed));
     float off = (n * 2.0 - 1.0) * amplitude;
 
-    // Offset along a random direction
     vec2 uv2 = uv + rand_dir * off * TEXTURE_PIXEL_SIZE;
     COLOR = texture(TEXTURE, uv2);
   }
