@@ -489,6 +489,8 @@ void fragment() {
 
 ```
 
+</details>
+
 ## Marek Koprek
 ## Role:  
 1) Game Developer / Programmer  
@@ -551,3 +553,5 @@ void fragment() {
 }
 
 ```
+
+</details>
