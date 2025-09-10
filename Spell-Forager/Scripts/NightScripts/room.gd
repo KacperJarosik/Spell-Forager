@@ -41,6 +41,11 @@ func _check_for_enemy() -> void:
 			enemy_found = true
 
 func _on_encounter():
+	enemy_instance.stoped = true
+	player_instance.stoped = true
+	await get_tree().create_timer(1.0).timeout
+	enemy_instance.stoped = false
+	player_instance.stoped = false
 	chest_instance.visible  = false
 	enemy_instance.visible  = false
 	player_instance.visible = false

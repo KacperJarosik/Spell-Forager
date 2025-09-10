@@ -411,3 +411,147 @@ void fragment() {
 ## Badges
 
 [![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
+
+## Daniel Szymczak  
+## Role:  
+1) Game Designer  
+2) Grafik  
+
+## Wykonane prace:  
+
+### 1) Game Design  
+- Opracowanie dokumentów projektowych i elementów koncepcji gry  
+- Stworzenie koncepcji **systemu walki**  
+- Stworzenie koncepcji **systemu craftingu i surowców**  
+- Opracowanie koncepcji **muzycznej**  
+
+### 2) Grafika  
+- Wykonanie **renderów 3D** konwertowanych następnie do animacji 2D:  
+  - Postać bohaterki – animacje używane w walce oraz w trybie nocy  
+  - Potwór slime – wraz z animacjami w walce  
+  - Potwór ghoul – wraz z animacjami w walce  
+- Stworzenie renderów obiektów używanych w walce i w trybie nocy:  
+  - **Głaz**  
+  - **Pień**  
+  - **Skrzynia** wraz z animacją otwierania  
+
+### 4) Shader:
+#### Shader graficzny używany podczas przejścia do sceny walki — efekt dynamicznego rozmycia postaci w momencie napotkania przeciwnika
+
+<details>
+<summary>code</summary>
+
+```glsl
+
+shader_type canvas_item;
+
+uniform bool shaking       = true;
+uniform float amplitude    = 1.0;
+uniform float noise_scale  = 20.0;
+uniform float noise_speed  = 20.0;
+
+float hash(vec2 p) {
+  return fract(sin(dot(p, vec2(127.1,311.7))) * 43758.5453123);
+}
+
+float noise(vec2 p) {
+  vec2 i = floor(p);
+  vec2 f = fract(p);
+  float a = hash(i + vec2(0.0,0.0));
+  float b = hash(i + vec2(1.0,0.0));
+  float c = hash(i + vec2(0.0,1.0));
+  float d = hash(i + vec2(1.0,1.0));
+  vec2 u = f*f*(3.0-2.0*f);
+  return mix(a, b, u.x) +
+  (c - a) * u.y * (1.0 - u.x) +
+  (d - b) * u.x * u.y;
+}
+
+void fragment() {
+  if (shaking) {
+    vec2 uv = UV;
+    vec4 orig = texture(TEXTURE, uv);
+    if (orig.a <= 0.0) {
+      discard;
+    }
+
+    float nx = noise(uv * noise_scale + vec2(TIME * noise_speed, 0.0));
+    float ny = noise(uv * noise_scale + vec2(0.0, TIME * noise_speed));
+    vec2 rand_dir = normalize(vec2(nx * 2.0 - 1.0, ny * 2.0 - 1.0));
+
+    float n = noise(uv * noise_scale + vec2(TIME * noise_speed));
+    float off = (n * 2.0 - 1.0) * amplitude;
+
+    vec2 uv2 = uv + rand_dir * off * TEXTURE_PIXEL_SIZE;
+    COLOR = texture(TEXTURE, uv2);
+  }
+}
+
+```
+
+</details>
+
+## Marek Koprek
+## Role:  
+1) Game Developer / Programmer  
+2) Level Designer
+
+## Wykonane prace:  
+
+### 1. Implementacja **sceny pokoju**  
+### 2. Implementacja **sceny korytarza**  
+### 3. Generowanie mapy z **pokojami i korytarzami** w scenie nocy  
+### 4. Stworzenie **UI sceny nocy**  
+### 5. Implementacja **menu**:  
+   - **Bestiariusz**  
+   - **Ekwipunek z przedmiotami**  
+   - **Ekwipunek kart**  
+### 6. System **ekwipunku**  
+### 7. System **craftingu kart** 
+
+### 8. Shader:
+#### Shader graficzny nakładany na skrzynie do momentu jej otworzenia — efekt błysku przechodzącego po obiekcie
+
+<details>
+<summary>code</summary>
+
+```glsl
+
+shader_type canvas_item;
+
+uniform sampler2D vertical_gradient;
+uniform sampler2D color_gradient;
+uniform float size_effect: hint_range(-5.0, 5.0, 0.05) = 0.1;
+uniform float speed = 0.8;
+uniform float highlight_strength: hint_range(-4.0, 4.0, 0.05) = 0.5;
+uniform bool color_mode_toggle = false;
+uniform bool is_horizontal = false;
+uniform float pause_duration = 0.5;
+
+void fragment() {
+	vec4 old_color = COLOR;
+	float time = TIME * abs(speed);
+	float effect_cycle_duration = 1.0 + pause_duration;
+	float mod_time = mod(time, effect_cycle_duration);
+	float progress = mod_time / (1.0);
+	if (mod_time > 1.0) {
+		progress = 1.0;
+	}
+	if (speed < 0.0) {
+		progress = 1.0 - progress;
+	}
+	float current_time = mix(0.0 - size_effect, 1.0 + size_effect, progress);
+	float effect_lower_bound = current_time - size_effect;
+	float effect_upper_bound = current_time + size_effect;
+	float position_value = (is_horizontal) ? UV.x : UV.y;
+	float effect_distance = smoothstep(effect_lower_bound, current_time, position_value) - smoothstep(current_time, effect_upper_bound, position_value);
+	float inner_effect_position = smoothstep(effect_lower_bound, effect_upper_bound, position_value);
+	vec2 color_position = (color_mode_toggle) ? vec2(UV.x, inner_effect_position) : vec2(progress);
+	vec4 new_color = vec4(texture(color_gradient, color_position));
+	new_color = mix(old_color, new_color, vec4(texture(vertical_gradient, vec2(progress))));
+	COLOR.rgb = mix(old_color.rgb, new_color.rgb, vec3(effect_distance * highlight_strength));
+}
+
+```
+
+</details>
