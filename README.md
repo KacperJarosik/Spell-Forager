@@ -329,9 +329,10 @@ void fragment() {
 #### Znajdowanie oraz selekcja materiałów graficznych potrzebnych do gry.
 #### Tworzenie i dobór odpowiednich czcionek zgodnych z klimatem gry.
 #### Bieżąca edycja, dostosowywanie i opisywanie grafik na potrzeby projektu.
-#### Udział w planowaniu rozkładu UI:
-#### Menu głównego i książki
-#### Interfejs HUD, w tym przyciski i panele
+#### Zaplanowanie rozkładu UI:
+#### - Menu głównego, menu kończącego grę (win i lose), ekranu sterowania i książki
+#### - Interfejs HUD, w tym przyciski i panele
+#### Dostosowanie ikony gracza (UI i noc)
 
 ### 2) Stworzone autorskie grafiki:
 #### Tła:
@@ -340,11 +341,11 @@ void fragment() {
 - Grafika wnętrza wagonu
 #### Menu:
 - Grafika do menu głównego
-- Logo gry do menu głównego
+- Logo gry
 #### UI i HUD:
 - Animowany pasek craftingu
-- Przyciski do menu oraz HUD
-- Holdery (ramki, kontenery) dla menu i HUD
+- Przyciski
+- Holdery (ramki, kontenery)
 #### Walka:
 - Kratki do systemu walki: Kratka podstawowa, Indykator ruchu, Indykator zderzenia, Kratka zaznaczenia, Kratka ataku
 #### Ikony efektów statusowych:
@@ -366,12 +367,14 @@ void fragment() {
 - Golden Scales
 - Ice Shell
 - Void Essence
+#### Grafiki do ekranu sterowania (przyciski i myszka)
 #### Karty: Znalezienie odpowiadających ramek i ich dostosowanie do koncepcji
 
 ### 3) Zaprogramowane animacje:
 #### Animacja flinch przy otrzymaniu obrażeń (reakcja postaci na cios)
+### 4) Rozpisanie historii – wstęp i podsumowanie
 
-### 4) Shader:
+### 5) Shader:
 #### Shader do efektów statusowych w walce — wizualne przedstawienie nałożonych efektów na przeciwnika lub gracza (Bleed, Burn, Poison, Stun)
 
 <details>
@@ -413,11 +416,69 @@ void fragment() {
 ## Wykorzystane assety:
 
 - [Tileset Topdown Demo – narehop](https://narehop.itch.io/tileset-topdown-demo)
+(Use the assets in commercial and non-commercial video games and personal projects and related promotional materials. Edit the assets as much as you like for use in projects. Publish work using these assets on websites relating to art, games, and similar)
 - [16x16 Puny World – merchant-shade](https://merchant-shade.itch.io/16x16-puny-world)
+(LICENSE (CC0))
 - [Hana Caraka: Farming & Foraging – otterisk](https://otterisk.itch.io/hana-caraka-farming-foraging)
+(Let me know if you're using this asset for your project (I'll share it on my Itch page) Use these assets in any commercial or non-commercial project. Modify the assets as much as you like.Credit is not necessary, but greatly appreciated)
 - [Hana Caraka: Topdown Tileset – otterisk](https://otterisk.itch.io/hana-caraka-topdown-tileset)
+(Let me know if you're using this asset for your project (I'll share it on my Itch page) Use these assets in any commercial or non-commercial project. Modify the assets as much as you like.Credit is not necessary, but greatly appreciated)
 - [Hana Caraka: Livestock & Fish – otterisk](https://otterisk.itch.io/hana-caraka-livestock-fish)
+(Let me know if you're using this asset for your project (I'll share it on my Itch page) Use these assets in any commercial or non-commercial project. Modify the assets as much as you like.Credit is not necessary, but greatly appreciated)
 - [Pixel Art Top Down Basic – cainos](https://cainos.itch.io/pixel-art-top-down-basic)
+(LICENCE
+This asset pack can be used in both free and commercial projects. 
+You can modify it to suit your own needs. 
+Credit is not needed but appreciated.  
+You may not redistribute it or resell it.)
+- https://liberatedpixelcup.github.io/Universal-LPC-Spritesheet-Character-Generator/#?body=Body_color_light&head=Human_male_light&sex=female
+(body/bodies/female/light.png
+	- Note: see details at https://opengameart.org/content/lpc-character-bases
+	- Licenses:
+		- OGA-BY 3.0
+		- CC-BY-SA 3.0
+		- GPL 3.0
+	- Authors:
+		- Benjamin K. Smith (BenCreating)
+		- bluecarrot16
+		- TheraHedwig
+		- Evert
+		- MuffinElZangano
+		- Durrani
+		- Pierre Vigier (pvigier)
+		- ElizaWy
+		- Matthew Krohn (makrohn)
+		- Johannes Sjölund (wulax)
+		- Stephen Challener (Redshrike)
+	- Links:
+		-https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles)
+- https://humblepixel.itch.io/super-asset-bundle-2-adventure-time
+(License
+: CAN BE USED :
+You can only use these assets in commercial & non-commercial projects.
+You can modify these assets.
+: CAN NOT BE USED :
+You can not redistribute or resale, even if modified.
+Credits are needed but not Required.)
+- https://batareya.itch.io/pixel-art-ccg-like-frames
+(License:
+    This asset pack can be used in free and commercial projects.
+    You can modify it to suit your own needs.
+    Credit is not necessary, but appreciated.
+    You may not redistribute it or resell it.)
+
+
+
+### Czcionki:
+-	https://unfilledflag.itch.io/nicer-nightie
+(free for free projects)
+-	https://datagoblin.itch.io/monogram
+(CC0)
+-	https://valiegraphie.itch.io/darinia-medieval-pixel-font
+(The Darinia font is licensed for personal and commercial use. 
+You can use, study and modify the font for commercial or non-commercial works of yours. You can not distribute or sell this font without any substantial modifications.
+Crediting is appreciated but not required.)
+
 
 ## Badges
 
