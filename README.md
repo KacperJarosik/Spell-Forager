@@ -372,7 +372,7 @@ void fragment() {
 
 ### 3) Zaprogramowane animacje:
 #### Animacja flinch przy otrzymaniu obrażeń (reakcja postaci na cios)
-### 4) Rozpisanie historii – wstęp i podsumowanie
+### 4) Zaplanowanie zarysu fabuły. Napisanie wstępu fabularnego i zakończenia gry.
 
 ### 5) Shader:
 #### Shader do efektów statusowych w walce — wizualne przedstawienie nałożonych efektów na przeciwnika lub gracza (Bleed, Burn, Poison, Stun)
