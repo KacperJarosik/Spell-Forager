@@ -47,6 +47,6 @@ func declare_action_next(position) -> void:
 	else:
 		next_action = {
 			"side": side,
-			"target_offset": rel_target,  # ← Relative to self
+			"target_offset": rel_target,
 			"effects": effects
 		}

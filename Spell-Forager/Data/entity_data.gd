@@ -3,26 +3,12 @@ extends Node
 enum SIDE { player, opponent }
 enum REGION { forrest }
 enum DIFFICULTY { easy, normal, hard }
-enum OPPONENT_NAME { green_slime, blue_slime }
 enum FEATURE_NAME { rock }
+enum OPPONENT_NAME { green_slime, blue_slime }
 
 const ENTITIES = {
-	"player"    : PLAYER,
 	"opponents" : OPPONENTS_BY_REGION,
 	"featurets" : FEATURES_BY_REGION
-}
-
-const PLAYER = {
-	'scene' : "res://Scenes/Entity/Player/player.tscn",
-	
-	'spawn' : ActionData.AREA_PATTERNS[1],
-	
-	'health' : 20,
-	
-	'resistances' : {
-					},
-	
-	'energy' : 4
 }
 
 

@@ -1,0 +1,293 @@
+[gd_scene load_steps=33 format=3 uid="uid://bw6yph6bjvxtw"]
+
+[ext_resource type="Script" uid="uid://20vb1kl4o4om" path="res://Scripts/Combat/UI/bottom_bar_ui.gd" id="1_lc4wd"]
+[ext_resource type="Script" uid="uid://bwnwyg5mcdq4t" path="res://Scripts/Combat/UI/left_panel.gd" id="2_gxthh"]
+[ext_resource type="Texture2D" uid="uid://b0m5hvuhcfh7l" path="res://Sprites/Combat/UI/left_panel.png" id="2_kcfqn"]
+[ext_resource type="Script" uid="uid://2sbde83ekwl6" path="res://Scripts/Combat/UI/container.gd" id="3_rewfv"]
+[ext_resource type="Texture2D" uid="uid://cr3ft1k8wq05s" path="res://Sprites/Combat/UI/progress_bar.png" id="4_8qgpq"]
+[ext_resource type="Texture2D" uid="uid://c56dy4l2aev4y" path="res://Sprites/Combat/UI/skip_button_highlight.png" id="4_pwayh"]
+[ext_resource type="Script" uid="uid://b54vethjjrpu4" path="res://Scripts/Combat/UI/right_panel.gd" id="4_rewfv"]
+[ext_resource type="Texture2D" uid="uid://dbeabdgybw1si" path="res://Sprites/Combat/UI/skip_button_pressed.png" id="5_1u2gm"]
+[ext_resource type="Texture2D" uid="uid://pt4xw21k6qkr" path="res://Sprites/Combat/UI/health_bar.png" id="5_koxcu"]
+[ext_resource type="Texture2D" uid="uid://bto8qygwlbqd2" path="res://Sprites/Combat/UI/skip_button.png" id="5_taie0"]
+[ext_resource type="Texture2D" uid="uid://b7g7alrs4osli" path="res://Sprites/Combat/UI/right_panel.png" id="5_vhnlu"]
+[ext_resource type="FontFile" uid="uid://b8mqexisw5f7r" path="res://Sprites/Fonts/monogram-extended.ttf" id="6_2lp7u"]
+[ext_resource type="Texture2D" uid="uid://db78wwjoa8aqr" path="res://Sprites/Combat/UI/energy_bar.png" id="6_tx4fm"]
+[ext_resource type="Texture2D" uid="uid://ch2pvmsf55j7c" path="res://Sprites/Combat/Efects/stun.png" id="7_47j8d"]
+[ext_resource type="Texture2D" uid="uid://cy84qh8cdxto6" path="res://Sprites/Combat/UI/ramka.png" id="8_01arm"]
+[ext_resource type="Texture2D" uid="uid://pimaobilj2ts" path="res://Sprites/Combat/Efects/poison.png" id="8_l4frv"]
+[ext_resource type="Texture2D" uid="uid://dk5wnfdv1vag0" path="res://Sprites/Combat/Efects/burn.png" id="9_5n8cu"]
+[ext_resource type="Texture2D" uid="uid://rf48pmb06xwg" path="res://Sprites/Combat/UI/player.png" id="9_pmlcd"]
+[ext_resource type="Texture2D" uid="uid://bv1v270b7p2j1" path="res://Sprites/Combat/Efects/bleed.png" id="10_mve7h"]
+[ext_resource type="Texture2D" uid="uid://b7g3b2f4ngoms" path="res://Sprites/Combat/UI/book_icon.png" id="14_mve7h"]
+[ext_resource type="Texture2D" uid="uid://cwhktssdlbiud" path="res://Sprites/Combat/UI/card_icon.png" id="15_6j6mr"]
+[ext_resource type="FontFile" uid="uid://bckyfr2e1ekhw" path="res://Sprites/Fonts/Darinia.ttf" id="16_ockig"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pwayh"]
+texture = ExtResource("2_kcfqn")
+expand_margin_left = 30.0
+expand_margin_top = 60.0
+expand_margin_right = 30.0
+expand_margin_bottom = 60.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mve7h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l4frv"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_taie0"]
+texture = ExtResource("4_pwayh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8tk7f"]
+texture = ExtResource("4_pwayh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rh8yp"]
+texture = ExtResource("4_pwayh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r0je0"]
+texture = ExtResource("4_pwayh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1u2gm"]
+texture = ExtResource("5_1u2gm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tm2ql"]
+texture = ExtResource("5_taie0")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rewfv"]
+texture = ExtResource("5_vhnlu")
+expand_margin_left = 30.0
+expand_margin_top = 60.0
+expand_margin_right = 30.0
+expand_margin_bottom = 60.0
+
+[node name="BottomBarUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+mouse_filter = 1
+script = ExtResource("1_lc4wd")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="LeftPanel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_pwayh")
+script = ExtResource("2_gxthh")
+
+[node name="Panel" type="Panel" parent="HBoxContainer/LeftPanel"]
+layout_mode = 0
+offset_left = 41.0
+offset_top = 37.0
+offset_right = 309.0
+offset_bottom = 117.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxEmpty_mve7h")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/LeftPanel/Panel"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -23.0
+offset_bottom = 23.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HP" type="TextureProgressBar" parent="HBoxContainer/LeftPanel/Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+max_value = 20.0
+value = 8.0
+nine_patch_stretch = true
+stretch_margin_left = 1
+stretch_margin_top = 1
+stretch_margin_right = 1
+stretch_margin_bottom = 1
+texture_under = ExtResource("4_8qgpq")
+texture_progress = ExtResource("5_koxcu")
+
+[node name="HPLabel" type="Label" parent="HBoxContainer/LeftPanel/Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_fonts/font = ExtResource("6_2lp7u")
+theme_override_font_sizes/font_size = 16
+text = "  8/20"
+vertical_alignment = 1
+
+[node name="MP" type="TextureProgressBar" parent="HBoxContainer/LeftPanel/Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+max_value = 12.0
+value = 4.0
+nine_patch_stretch = true
+stretch_margin_left = 1
+stretch_margin_top = 1
+stretch_margin_right = 1
+stretch_margin_bottom = 1
+texture_under = ExtResource("4_8qgpq")
+texture_progress = ExtResource("6_tx4fm")
+
+[node name="MPLabel" type="Label" parent="HBoxContainer/LeftPanel/Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_fonts/font = ExtResource("6_2lp7u")
+theme_override_font_sizes/font_size = 16
+text = "  4/12"
+vertical_alignment = 1
+
+[node name="Panel" type="Panel" parent="HBoxContainer/LeftPanel/Panel"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -40.0
+offset_right = 80.0
+offset_bottom = 40.0
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxEmpty_l4frv")
+
+[node name="CenterContainer" type="CenterContainer" parent="HBoxContainer/LeftPanel/Panel/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="HBoxContainer/LeftPanel/Panel/Panel/CenterContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+texture = ExtResource("8_01arm")
+expand_mode = 1
+
+[node name="Avatar" type="TextureRect" parent="HBoxContainer/LeftPanel/Panel/Panel/CenterContainer"]
+custom_minimum_size = Vector2(50, 70)
+layout_mode = 2
+texture = ExtResource("9_pmlcd")
+expand_mode = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/LeftPanel"]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 34.0
+offset_right = 404.0
+offset_bottom = 50.0
+theme_override_constants/separation = 35
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/LeftPanel/HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("14_mve7h")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/LeftPanel/HBoxContainer"]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/LeftPanel/HBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(17, 16)
+layout_mode = 2
+texture = ExtResource("15_6j6mr")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="HBoxContainer/LeftPanel/HBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_fonts/font = ExtResource("6_2lp7u")
+text = "x4"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="HBoxContainer/LeftPanel"]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 62.0
+offset_right = 460.0
+offset_bottom = 94.0
+scale = Vector2(0.8, 0.8)
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/LeftPanel/HBoxContainer2"]
+layout_mode = 2
+texture = ExtResource("7_47j8d")
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer/LeftPanel/HBoxContainer2"]
+layout_mode = 2
+texture = ExtResource("8_l4frv")
+
+[node name="TextureRect3" type="TextureRect" parent="HBoxContainer/LeftPanel/HBoxContainer2"]
+layout_mode = 2
+texture = ExtResource("9_5n8cu")
+
+[node name="TextureRect4" type="TextureRect" parent="HBoxContainer/LeftPanel/HBoxContainer2"]
+layout_mode = 2
+texture = ExtResource("10_mve7h")
+
+[node name="Button" type="Button" parent="HBoxContainer/LeftPanel"]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 134.0
+offset_right = 389.0
+offset_bottom = 165.0
+theme_override_colors/font_disabled_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/font_hover_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/icon_disabled_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/icon_hover_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/icon_pressed_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/icon_focus_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/icon_normal_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/font_outline_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/font_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/font_focus_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_colors/font_pressed_color = Color(0.345098, 0.309804, 0.258824, 1)
+theme_override_fonts/font = ExtResource("16_ockig")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_taie0")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_8tk7f")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxTexture_rh8yp")
+theme_override_styles/hover = SubResource("StyleBoxTexture_r0je0")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_1u2gm")
+theme_override_styles/normal = SubResource("StyleBoxTexture_tm2ql")
+text = "Skip
+"
+
+[node name="CenterPanel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+mouse_filter = 1
+
+[node name="Container" type="Container" parent="HBoxContainer/CenterPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_rewfv")
+
+[node name="RightPanel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxTexture_rewfv")
+script = ExtResource("4_rewfv")
+
+[connection signal="pressed" from="HBoxContainer/LeftPanel/Button" to="HBoxContainer/LeftPanel" method="_on_button_pressed"]
