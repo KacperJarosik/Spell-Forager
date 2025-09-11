@@ -199,6 +199,17 @@ Shader służy do wizualizacji "śmierci" entity podczas walki.
 #### 2.4 Implementacja Walki
 - Utworzenie przebiegu walki
 
+### 3) Implementacja 'main menu'
+
+#### 3.1 Implementacja Menu
+- Utworzenie układu, rozmieszczenia obiektów, interakcji
+
+#### 3.2 Implementacja Controls
+- Utworzenie układu, rozmieszczenia obiektów, interakcji
+
+#### 3.3 Implementacja Introduction
+- Utworzenie układu, rozmieszczenia obiektów, interakcji
+
 <details>
 <summary>combat_loop</summary>
 <img width="423" height="685" alt="image" src="https://github.com/user-attachments/assets/fcba03e9-1a50-420c-a3f5-b5c3257e51e0" />
