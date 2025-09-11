@@ -329,10 +329,14 @@ void fragment() {
 #### Znajdowanie oraz selekcja materiałów graficznych potrzebnych do gry.
 #### Tworzenie i dobór odpowiednich czcionek zgodnych z klimatem gry.
 #### Bieżąca edycja, dostosowywanie i opisywanie grafik na potrzeby projektu.
-#### Zaplanowanie rozkładu UI:
-#### - Menu głównego, menu kończącego grę (win i lose), ekranu sterowania i książki
-#### - Interfejs HUD, w tym przyciski i panele
 #### Dostosowanie ikony gracza (UI i noc)
+#### Zaplanowanie rozkładu ekranów:
+#### - Menu głównego
+#### - menu kończącego grę (win i lose),
+#### - ekranu sterowania,
+#### - książki,
+#### - Interfejs HUD, w tym przyciski i panele
+#### - Nocy i walki
 
 ### 2) Stworzone autorskie grafiki:
 #### Tła:
