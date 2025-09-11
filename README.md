@@ -467,7 +467,10 @@ Credits are needed but not Required.)
     Credit is not necessary, but appreciated.
     You may not redistribute it or resell it.)
 
-
+- https://clockworkraven.itch.io/raven-fantasy-icons
+(Licence: https://drive.google.com/drive/folders/121s8vaEk2h2Y-3cHDlfkKcwojsySYh3q)
+- https://clockworkraven.itch.io/rpg-icon-pack-400-skills-and-spells-clockwork-raven-studios
+(Licence: https://drive.google.com/drive/folders/121s8vaEk2h2Y-3cHDlfkKcwojsySYh3q)
 
 ### Czcionki:
 -	https://unfilledflag.itch.io/nicer-nightie
