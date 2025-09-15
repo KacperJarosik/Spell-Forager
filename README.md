@@ -115,10 +115,10 @@ Role:
 ## Wykonane prace:
 Opracowanie ścieżki dźwiękowej
 ### 1) Kompozycja, poprawa oraz mastering 4 utworów wraz z wersjami zapętlanymi w nieskończoność:
-Main Menu – utwór stworzony z myślą o menu głównym, lekki, nacechowany emocjami <br>
-An Ambush – muzyka do walki, energiczna, motywująca do działania <br>
-Night Veil – pierwotnie utwór do eksploracji w nocy, ostatecznie alternatywny utwór do spokojniejszej walki <br>
-The Path – remix Night Veil, spokojniejsza wersja piosenki, stworzona pod eksplorację nocną <br>
+[Main Menu](https://soundcloud.com/jakub-wi-licki/spell-forager-ost-main-menu) – utwór stworzony z myślą o menu głównym, lekki, nacechowany emocjami <br>
+[An Ambush](https://soundcloud.com/jakub-wi-licki/spell-forager-ost-an-ambush) – muzyka do walki, energiczna, motywująca do działania <br>
+[Night Veil](https://soundcloud.com/jakub-wi-licki/spell-forager-ost-night-veil) – pierwotnie utwór do eksploracji w nocy, ostatecznie alternatywny utwór do spokojniejszej walki <br>
+[The Path](https://soundcloud.com/jakub-wi-licki/spell_forager_ost_the_path) – remix Night Veil, spokojniejsza wersja piosenki, stworzona pod eksplorację nocną <br>
 ### 2) Efekty dźwiękowe
 Do gry potrzebna była lista dźwięków, które zwiększą immersyjność rozgrywki, lista powstała we współpracy z całym zespołem, część składa się z dźwięków nagranych własnoręcznie, resztę stanowią zmodyfikowane dźwięki z serwisu pixabay.com.
 #### 2.1) Lista dźwięków
